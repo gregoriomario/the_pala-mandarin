@@ -257,16 +257,6 @@ $tpr_active = 'resort';   // sesuaikan per halaman
 </section>
 <!-- =========== END SECTION 2: 度假村平面图 =========== -->
 
-
-<!-- ============= SECTION 3: 别墅内的服务 (WITHIN YOUR VILLA) =============
-     Perbedaan dari versi Inggris:
-     - TIDAK ada <link> ke fonts.googleapis.com
-     - Foto memakai <img> (bukan CSS background-image) supaya
-       loading="lazy" bisa bekerja.
-     - Ditambah judul Mandarin: eyebrow Latin kecil saja kurang kuat
-       sebagai penanda section bagi pembaca Tiongkok.
-     - Di mobile, foto muncul di ATAS teks (diatur lewat CSS order).
-     ======================================================================= -->
 <section class="pala-wv" aria-labelledby="pala-wv-title">
 
   <div class="pala-wv__content">
@@ -296,17 +286,6 @@ $tpr_active = 'resort';   // sesuaikan per halaman
 </section>
 <!-- =========== END SECTION 3: 别墅内的服务 =========== -->
 
-
-<!-- ============= SECTION 4: 庄园周边体验 (AROUND THE ESTATE) =============
-     Perbedaan dari versi Inggris:
-     - TIDAK ada <link> ke fonts.googleapis.com
-     - Foto kartu memakai <img> (bukan CSS background-image) supaya
-       loading="lazy" bekerja. Enam foto besar sekaligus terlalu berat
-       untuk koneksi lewat GFW.
-     - onclick="" dihapus; listener dipasang dari script.js.
-     - Semua tautan mengarah ke experiences.php karena halaman detail
-       tiap pengalaman belum dibuat versi Mandarinnya.
-     ======================================================================= -->
 <section class="pala-ae" aria-labelledby="pala-ae-title">
 
   <!-- ---------- Header ---------- -->
@@ -339,7 +318,7 @@ $tpr_active = 'resort';   // sesuaikan per halaman
   <!-- ---------- Kartu ---------- -->
   <div class="pala-ae__track" data-ae-track tabindex="0" role="group" aria-label="体验列表">
 
-    <a class="pala-ae__card" href="<?php echo tpr_url('experiences'); ?>">
+<a class="pala-ae__card" href="<?php echo tpr_url('experiences/cooking-class'); ?>">
       <div class="pala-ae__media">
         <img src="<?php echo TPR_BASE; ?>/assets/resort/slider/1.png" alt="巴厘料理课"
              width="700" height="520" loading="lazy" decoding="async">
@@ -351,7 +330,7 @@ $tpr_active = 'resort';   // sesuaikan per halaman
       </div>
     </a>
 
-    <a class="pala-ae__card" href="<?php echo tpr_url('experiences'); ?>">
+<a class="pala-ae__card" href="<?php echo tpr_url('experiences/rice-field'); ?>">
       <div class="pala-ae__media">
         <img src="<?php echo TPR_BASE; ?>/assets/resort/slider/2.jpg" alt="稻田体验"
              width="700" height="520" loading="lazy" decoding="async">
@@ -363,7 +342,7 @@ $tpr_active = 'resort';   // sesuaikan per halaman
       </div>
     </a>
 
-    <a class="pala-ae__card" href="<?php echo tpr_url('experiences'); ?>">
+    <a class="pala-ae__card" href="<?php echo tpr_url('experiences/balinese-offering-making'); ?>">
       <div class="pala-ae__media">
         <img src="<?php echo TPR_BASE; ?>/assets/resort/slider/3.jpg" alt="供品制作"
              width="700" height="520" loading="lazy" decoding="async">
@@ -375,7 +354,7 @@ $tpr_active = 'resort';   // sesuaikan per halaman
       </div>
     </a>
 
-    <a class="pala-ae__card" href="<?php echo tpr_url('experiences'); ?>">
+    <a class="pala-ae__card" href="<?php echo tpr_url('experiences/balinese-dance-performance'); ?>">
       <div class="pala-ae__media">
         <img src="<?php echo TPR_BASE; ?>/assets/resort/slider/4.webp" alt="巴厘舞蹈表演"
              width="700" height="520" loading="lazy" decoding="async">
@@ -387,7 +366,7 @@ $tpr_active = 'resort';   // sesuaikan per halaman
       </div>
     </a>
 
-    <a class="pala-ae__card" href="<?php echo tpr_url('experiences'); ?>">
+    <a class="pala-ae__card" href="<?php echo tpr_url('experiences/sound-healing'); ?>">
       <div class="pala-ae__media">
         <img src="<?php echo TPR_BASE; ?>/assets/resort/slider/5.png" alt="颂钵疗愈"
              width="700" height="520" loading="lazy" decoding="async">
@@ -399,7 +378,7 @@ $tpr_active = 'resort';   // sesuaikan per halaman
       </div>
     </a>
 
-    <a class="pala-ae__card" href="<?php echo tpr_url('experiences'); ?>">
+    <a class="pala-ae__card" href="<?php echo tpr_url('experiences/goa-garba'); ?>">
       <div class="pala-ae__media">
         <img src="<?php echo TPR_BASE; ?>/assets/resort/slider/6.jpeg" alt="果阿加尔巴古迹"
              width="700" height="520" loading="lazy" decoding="async">
@@ -421,17 +400,6 @@ $tpr_active = 'resort';   // sesuaikan per halaman
 </section>
 <!-- =========== END SECTION 4: 庄园周边体验 =========== -->
 
-<!-- ============= SECTION 5: 河畔时光 (BY THE RIVERSIDE) =============
-     Perbedaan dari versi Inggris:
-     - TIDAK ada <link> ke fonts.googleapis.com
-     - Foto memakai <img> (bukan CSS background-image) supaya
-       loading="lazy" bekerja.
-     - Nama kelas di-scope .pala-rv- : versi Elementor memakai
-       .block-eyebrow / .block-subtitle / .service-item yang PERSIS
-       sama dengan section 3, jadi kalau digabung akan saling menimpa.
-     - id="riverside" dipasang supaya titik 河畔草坪 di peta bisa
-       diarahkan ke section ini.
-     ================================================================= -->
 <section class="pala-rv" id="riverside" aria-labelledby="pala-rv-title">
 
   <!-- ---------- Kiri: foto ---------- -->
