@@ -1,7 +1,4 @@
 <?php
-/* Terms & Conditions — halaman sementara.
-   Hapus file ini dan ganti dengan halaman asli saat sudah siap. */
-
 $tpr_page_latin = 'Terms & Conditions';
 $tpr_page_title = '条款与条件';
 $tpr_page_note  = '预订条款与取消政策正在最终确认中。';

@@ -81,3 +81,40 @@ const TPR_VILLAS = [
     ['slug' => 'sanghyang', 'type' => '家庭别墅', 'name_cn' => '桑香', 'name_latin' => 'Sanghyang', 'url' => 'villas/sanghyang'],
     ['slug' => 'agung', 'type' => '尊尚别墅', 'name_cn' => '阿贡', 'name_latin' => 'Agung', 'url' => 'villas/agung'],
 ];
+
+define('TPR_VENUES', [
+   [
+      'slug'      => 'main-agung',
+      'url'       => 'venues/main-agung',
+      'place_cn'  => '阿贡别墅',
+      'name_cn'   => '主草坪',
+      'capacity'  => 200,
+      'area'      => 360,
+   ],
+   [
+      'slug'      => 'rooftop-deck',
+      'url'       => 'venues/rooftop-deck',
+      'place_cn'  => '桑扬别墅',
+      'name_cn'   => '屋顶露台',
+      'capacity'  => 45,
+      'area'      => 220,
+   ],
+   [
+      'slug'      => 'hura-restaurant',
+      'url'       => 'venues/hura-restaurant',
+      'place_cn'  => 'HURA 餐厅',
+      'name_cn'   => '餐厅与草坪',
+      'capacity'  => 60,
+      'area'      => 240,
+   ],
+   [
+      'slug'      => 'riverside',
+      'url'       => 'venues/riverside',
+      'place_cn'  => '森林河畔',
+      'name_cn'   => '河畔草坪',
+      'capacity'  => 60,
+      'area'      => 270,
+   ],
+]);
+
+define('TPR_FACTSHEET', 'assets/docs/the-pala-ubud-factsheet-2026-08.pdf');

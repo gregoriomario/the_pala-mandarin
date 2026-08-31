@@ -173,7 +173,7 @@ $tpr_active = 'wedding';   // sesuaikan per halaman
                 专业厨房与独立服务通道。
               </p>
 
-              <a class="pala-vn__cta" href="<?php echo tpr_url('contact'); ?>">查看场地详情</a>
+              <a class="pala-vn__cta" href="<?php echo tpr_url('weddings/venues/main-agung'); ?>">查看场地详情</a>
             </div>
           </div>
         </div>

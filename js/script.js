@@ -2404,3 +2404,85 @@ document.addEventListener("DOMContentLoaded", () => {
     if (Math.abs(dx) > 45) show(dx < 0 ? index + 1 : index - 1);
   }, { passive: true });
 });
+
+
+(function () {
+   'use strict';
+
+   /* ------------------------------------------------------
+      1. GALERI
+      ------------------------------------------------------ */
+   function initVenueGallery() {
+      var gal = document.querySelector('[data-vn-gal]');
+      if (!gal) return;
+
+      var track = gal.querySelector('[data-vn-gal-track]');
+      var prev = gal.querySelector('[data-vn-gal-prev]');
+      var next = gal.querySelector('[data-vn-gal-next]');
+      if (!track || !prev || !next) return;
+
+      // Geser sejauh satu gambar, bukan nilai tetap — supaya tetap
+      // benar di semua ukuran layar.
+      function step() {
+         var item = track.querySelector('.pala-vn-gal__item');
+         if (!item) return track.clientWidth;
+         var gap = parseFloat(getComputedStyle(track).gap) || 0;
+         return item.getBoundingClientRect().width + gap;
+      }
+
+      function sync() {
+         var max = track.scrollWidth - track.clientWidth;
+         // toleransi 2px: sebagian browser menyisakan pecahan piksel
+         prev.disabled = track.scrollLeft <= 2;
+         next.disabled = track.scrollLeft >= max - 2;
+      }
+
+      prev.addEventListener('click', function () {
+         track.scrollBy({ left: -step(), behavior: 'smooth' });
+      });
+
+      next.addEventListener('click', function () {
+         track.scrollBy({ left: step(), behavior: 'smooth' });
+      });
+
+      track.addEventListener('scroll', sync, { passive: true });
+      window.addEventListener('resize', sync);
+      sync();
+   }
+
+   /* ------------------------------------------------------
+      2. BAR MELAYANG
+      ------------------------------------------------------ */
+   function initVenueBar() {
+      var bar = document.querySelector('[data-vn-bar]');
+      var hero = document.querySelector('.pala-vn-hero');
+      if (!bar || !hero) return;
+
+      bar.hidden = false;
+
+      // IntersectionObserver dipakai daripada listener scroll:
+      // tidak menjalankan kode di setiap frame gulir.
+      if (!('IntersectionObserver' in window)) {
+         bar.classList.add('is-shown');
+         return;
+      }
+
+      var io = new IntersectionObserver(function (entries) {
+         // hero masih terlihat → bar disembunyikan
+         bar.classList.toggle('is-shown', !entries[0].isIntersecting);
+      }, { rootMargin: '-40px 0px 0px 0px' });
+
+      io.observe(hero);
+   }
+
+   function init() {
+      initVenueGallery();
+      initVenueBar();
+   }
+
+   if (document.readyState === 'loading') {
+      document.addEventListener('DOMContentLoaded', init);
+   } else {
+      init();
+   }
+})();

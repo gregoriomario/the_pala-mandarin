@@ -9460,3 +9460,839 @@ a.pala-cm__item:focus-visible { outline: 2px solid #cdb88a; outline-offset: 3px;
       font-size: 11px;
    }
 }
+
+/* =========================================================
+   TAMBAHAN untuk style.css — halaman detail venue
+   Dipakai oleh semua halaman di /cn/weddings/venues/
+
+   Token warna, ukuran, padding dan breakpoint di bawah disalin
+   dari CSS halaman venue versi Inggris supaya kedua sisi identik.
+
+   PENTING — full bleed:
+   Section venue TIDAK memakai max-width. Lebarnya 100% dengan
+   padding 60px (desktop) / 20px (mobile), sama seperti navigasi.
+   Jangan menambahkan max-width di sini; itu akan membuat sisi
+   kiri-kanan menyisakan ruang kosong di layar lebar.
+
+   Tipografi Mandarin:
+   Versi Inggris memakai font-style:italic untuk subtitle, meta,
+   dan tag "Ideal For". Di sini semuanya normal — Hanzi tidak punya
+   bentuk italic asli, dan browser akan memiringkannya secara paksa.
+   Kontrasnya dipindah ke warna dan letter-spacing.
+   ========================================================= */
+
+.pala-vn-hero,
+.pala-vn-head,
+.pala-vn-spec,
+.pala-vn-lede,
+.pala-vn-feat,
+.pala-vn-gal,
+.pala-vn-more,
+.pala-vn-bar {
+   --vn-bg: #faf8f5;
+   --vn-line: #e0d8ce;
+   --vn-line-soft: #f0ebe4;
+   --vn-ink: #2a2520;
+   --vn-soft: #7a7068;
+   --vn-body: #5a5248;
+   --vn-gold: #8b6b4a;
+   --vn-label: #a89080;
+
+   /* Padding sisi — satu variabel, dipakai semua section.
+      Diubah sekali di media query mobile. */
+   --vn-pad: 60px;
+
+   /* Cormorant Garamond dan Jost tidak punya glif Hanzi, jadi
+      font Mandarin harus dirangkai di belakangnya. Latin tetap
+      memakai font versi Inggris, Hanzi jatuh ke font berikutnya. */
+   --vn-serif: "Cormorant Garamond", var(--tpr-serif-cn,
+         "Noto Serif SC"), "Source Han Serif SC", "Songti SC", serif;
+   --vn-sans: "Jost", var(--tpr-sans-cn,
+         "Noto Sans SC"), "Source Han Sans SC", "PingFang SC", sans-serif;
+}
+
+.pala-vn-hero *,
+.pala-vn-head *,
+.pala-vn-spec *,
+.pala-vn-lede *,
+.pala-vn-feat *,
+.pala-vn-gal *,
+.pala-vn-more *,
+.pala-vn-bar * {
+   box-sizing: border-box;
+}
+
+.pala-vn-head,
+.pala-vn-spec,
+.pala-vn-lede,
+.pala-vn-feat,
+.pala-vn-gal,
+.pala-vn-more {
+   width: 100%;
+   background: var(--vn-bg);
+   border-bottom: 1px solid var(--vn-line);
+}
+
+/* --------------------------------------------------------
+   1. HERO
+   -------------------------------------------------------- */
+
+.pala-vn-hero img {
+   display: block;
+   width: 100%;
+   height: clamp(320px, 52vw, 660px);
+   object-fit: cover;
+}
+
+/* --------------------------------------------------------
+   2. JUDUL
+   -------------------------------------------------------- */
+
+.pala-vn-head__inner {
+   width: 100%;
+   padding: 30px var(--vn-pad);
+   display: grid;
+   grid-template-columns: 1fr 1fr;
+   align-items: end;
+}
+
+.pala-vn-place {
+   margin: 0 0 14px;
+   font-family: var(--vn-sans);
+   font-size: 16px;
+   letter-spacing: .22em;
+   text-transform: uppercase;
+   color: var(--vn-gold);
+}
+
+.pala-vn-name {
+   margin: 0;
+   font-family: var(--vn-serif);
+   font-weight: 300;
+   font-size: clamp(40px, 5vw, 80px);
+   line-height: .9;
+   color: var(--vn-ink);
+}
+
+.pala-vn-tagline {
+   justify-self: end;
+   max-width: 350px;
+   margin: 0;
+   font-family: var(--vn-serif);
+   font-size: 20px;
+   line-height: 1.6;
+   letter-spacing: .06em;
+   text-align: right;
+   color: var(--vn-soft);
+}
+
+/* --------------------------------------------------------
+   3. SPESIFIKASI
+   -------------------------------------------------------- */
+
+.pala-vn-spec__inner {
+   width: 100%;
+   padding: 24px var(--vn-pad);
+   display: flex;
+   align-items: flex-start;
+   gap: 40px;
+}
+
+.pala-vn-spec__figures {
+   display: flex;
+   gap: 40px;
+   margin: 0;
+}
+
+.pala-vn-spec__item {
+   padding-right: 40px;
+   border-right: 1px solid var(--vn-line);
+}
+
+.pala-vn-spec__item dt {
+   margin-bottom: 4px;
+   font-family: var(--vn-sans);
+   font-size: 13px;
+   letter-spacing: .18em;
+   color: var(--vn-label);
+}
+
+.pala-vn-spec__item dd {
+   margin: 0;
+}
+
+.pala-vn-spec__item dd b {
+   display: block;
+   font-family: var(--vn-serif);
+   font-size: 32px;
+   font-weight: 400;
+   line-height: 1;
+   color: var(--vn-ink);
+}
+
+.pala-vn-spec__item dd span {
+   display: block;
+   margin-top: 2px;
+   font-family: var(--vn-sans);
+   font-size: 13px;
+   color: var(--vn-soft);
+}
+
+.pala-vn-spec__ideal {
+   margin-left: auto;
+   text-align: right;
+}
+
+.pala-vn-spec__ideal-label {
+   margin: 0 0 4px;
+   font-family: var(--vn-sans);
+   font-size: 13px;
+   letter-spacing: .18em;
+   color: var(--vn-label);
+}
+
+.pala-vn-spec__ideal ul {
+   display: flex;
+   flex-wrap: wrap;
+   justify-content: flex-end;
+   align-items: center;
+   gap: 0;
+   margin: 0;
+   padding: 0;
+   list-style: none;
+}
+
+.pala-vn-spec__ideal li {
+   display: flex;
+   align-items: center;
+   font-family: var(--vn-serif);
+   font-size: 18px;
+   letter-spacing: .06em;
+   color: var(--vn-soft);
+}
+
+/* Pemisah titik antar item, tanpa elemen tambahan di markup */
+.pala-vn-spec__ideal li:not(:last-child)::after {
+   content: "·";
+   margin: 0 12px;
+   font-size: 14px;
+   color: var(--vn-line);
+}
+
+/* --------------------------------------------------------
+   4. PENGANTAR
+   -------------------------------------------------------- */
+
+.pala-vn-lede__inner {
+   width: 100%;
+   padding: 45px var(--vn-pad);
+}
+
+.pala-vn-lede p {
+   /* Batas lebar dipasang di teksnya, bukan di container —
+      container tetap full bleed agar padding sisi tetap sejajar. */
+   max-width: 680px;
+   margin: 0;
+   font-family: var(--vn-sans);
+   font-size: 16px;
+   font-weight: 300;
+   line-height: 1.8;
+   color: var(--vn-body);
+}
+
+.pala-vn-lede p+p {
+   margin-top: .6em;
+}
+
+/* --------------------------------------------------------
+   5. 场地特色
+   -------------------------------------------------------- */
+
+.pala-vn-feat__inner {
+   width: 100%;
+   padding: 2rem var(--vn-pad);
+}
+
+.pala-vn-feat__label {
+   margin: 0 0 2rem;
+   font-family: var(--vn-sans);
+   font-size: 13px;
+   letter-spacing: .16em;
+   color: var(--vn-label);
+}
+
+.pala-vn-feat__list {
+   margin: 0;
+}
+
+.pala-vn-feat__row {
+   display: grid;
+   grid-template-columns: 280px 1fr;
+   align-items: flex-start;
+   padding: 1rem 0;
+   border-top: .5px solid var(--vn-line-soft);
+}
+
+.pala-vn-feat__row:first-child {
+   border-top: none;
+}
+
+.pala-vn-feat__row:last-child {
+   border-bottom: .5px solid var(--vn-line-soft);
+}
+
+.pala-vn-feat__row dt {
+   margin: 0;
+   padding-right: 2rem;
+   font-family: var(--vn-serif);
+   font-size: 18px;
+   font-weight: 700;
+   line-height: 1.4;
+   color: var(--vn-ink);
+}
+
+.pala-vn-feat__row dd {
+   margin: 0;
+   font-family: var(--vn-sans);
+   font-size: 15px;
+   font-weight: 300;
+   line-height: 1.8;
+   color: var(--vn-soft);
+}
+
+/* --------------------------------------------------------
+   6. GALERI
+   -------------------------------------------------------- */
+
+.pala-vn-gal {
+   padding-top: 24px;
+}
+
+.pala-vn-gal__head {
+   display: flex;
+   align-items: center;
+   justify-content: space-between;
+   width: 100%;
+   padding: 0 var(--vn-pad) 20px;
+}
+
+.pala-vn-gal__label {
+   margin: 0;
+   font-family: var(--vn-sans);
+   font-size: 13px;
+   letter-spacing: .18em;
+   text-transform: uppercase;
+   color: var(--vn-label);
+}
+
+.pala-vn-gal__nav {
+   display: flex;
+   gap: 12px;
+}
+
+.pala-vn-gal__nav button {
+   width: 44px;
+   height: 44px;
+   padding: 0;
+   border: 1px solid var(--vn-line);
+   border-radius: 50%;
+   background: none;
+   color: var(--vn-ink);
+   cursor: pointer;
+   transition: border-color .2s ease, color .2s ease;
+}
+
+.pala-vn-gal__nav button:hover {
+   border-color: var(--vn-gold);
+   color: var(--vn-gold);
+}
+
+.pala-vn-gal__nav button[disabled] {
+   opacity: .3;
+   cursor: default;
+}
+
+.pala-vn-gal__nav svg {
+   width: 18px;
+   height: 18px;
+}
+
+/* Track sengaja full bleed tanpa padding — gambar memotong
+   sampai tepi layar, sama seperti versi Inggris. */
+.pala-vn-gal__track {
+   display: flex;
+   gap: 4px;
+   overflow-x: auto;
+   scroll-snap-type: x mandatory;
+   scroll-behavior: smooth;
+   scrollbar-width: none;
+}
+
+.pala-vn-gal__track::-webkit-scrollbar {
+   display: none;
+}
+
+.pala-vn-gal__item {
+   flex: 0 0 auto;
+   width: min(56vw, 900px);
+   margin: 0;
+   scroll-snap-align: start;
+}
+
+.pala-vn-gal__item img {
+   display: block;
+   width: 100%;
+   height: clamp(260px, 34vw, 480px);
+   object-fit: cover;
+}
+
+.pala-vn-more__inner {
+   width: 100%;
+   margin: auto;
+   padding: 60px var(--vn-pad);
+   display: grid;
+   grid-template-columns: 1fr 340px;
+   gap: 60px;
+   padding-bottom: 160px;
+}
+
+.pala-vn-more__label {
+   margin: 0 0 24px;
+   font-family: var(--vn-sans);
+   font-size: 13px;
+   letter-spacing: .18em;
+   text-transform: uppercase;
+   color: var(--vn-soft);
+}
+
+.pala-vn-more__grid {
+   display: flex;
+   justify-content: flex-start;
+}
+
+.pala-vn-more__card {
+   flex: 0 0 200px;
+   display: block;
+   text-decoration: none;
+   color: var(--vn-ink);
+}
+
+.pala-vn-more__card img {
+   display: block;
+   width: 70%;
+   height: 105px;
+   object-fit: cover;
+   margin-bottom: 6px;
+   border-radius: 1px;
+}
+
+.pala-vn-more__place {
+   display: block;
+   font-family: var(--vn-sans);
+   font-size: 10.5px;
+   letter-spacing: .14em;
+   text-transform: uppercase;
+   color: var(--vn-gold);
+}
+
+.pala-vn-more__name {
+   display: block;
+   font-family: var(--vn-serif);
+   font-size: 20px;
+   line-height: 1.1;
+   color: var(--vn-ink);
+}
+
+.pala-vn-more__meta {
+   display: block;
+   font-family: var(--vn-serif);
+   font-size: 14px;
+   letter-spacing: .04em;
+   color: var(--vn-soft);
+}
+
+/* --------------------------- KOLOM CTA --------------------------- */
+
+.pala-vn-plan {
+   display: flex;
+   flex-direction: column;
+   align-items: flex-end;
+   justify-content: flex-start;
+   padding-left: 60px;
+   border-left: 1px solid var(--vn-line);
+}
+
+.pala-vn-plan__title {
+   margin: 0 0 12px;
+   font-family: var(--vn-serif);
+   font-weight: 400;
+   font-size: 32px;
+   line-height: 1.1;
+   text-align: right;
+   color: var(--vn-ink);
+}
+
+.pala-vn-plan__sub {
+   margin: 0 0 24px;
+   font-family: var(--vn-serif);
+   font-size: 18px;
+   line-height: 1.4;
+   letter-spacing: .08em;
+   text-align: right;
+   color: var(--vn-soft);
+}
+
+.pala-vn-plan__link {
+   padding-bottom: 4px;
+   border-bottom: 1px solid var(--vn-gold);
+   font-family: var(--vn-sans);
+   font-size: 10px;
+   letter-spacing: .18em;
+   text-transform: uppercase;
+   color: var(--vn-gold);
+   text-decoration: none;
+   transition: opacity .3s;
+}
+
+.pala-vn-plan__link:hover {
+   opacity: .6;
+}
+
+/* Garis vertikal pemisah antar dua tautan.
+   Versi Inggris memakai <div class="agung-cta-divider">; di sini
+   dibuat sebagai pseudo-element supaya markup tetap bersih. */
+.pala-vn-plan__link+.pala-vn-plan__link {
+   position: relative;
+   margin-top: 26px;
+}
+
+.pala-vn-plan__link+.pala-vn-plan__link::before {
+   content: "";
+   position: absolute;
+   right: 0;
+   top: -20px;
+   width: 1px;
+   height: 14px;
+   background: var(--vn-line);
+}
+
+
+/* =========================================================
+   PENGGANTI bagian "--- VENUE LAIN ---" di dalam
+   @media (max-width: 768px)
+   ========================================================= */
+
+@media (max-width: 768px) {
+
+   .pala-vn-more__inner {
+      grid-template-columns: 1fr;
+      gap: 50px;
+      padding-top: 40px;
+      /* ruang ekstra supaya bar melayang tidak menutup konten */
+      padding-bottom: 180px;
+   }
+
+   /* Di ponsel kartu kembali selebar penuh dan ditumpuk */
+   .pala-vn-more__grid {
+      flex-direction: column;
+      gap: 30px;
+   }
+
+   .pala-vn-more__card {
+      flex: 1 1 100%;
+   }
+
+   .pala-vn-more__card img {
+      width: 100%;
+      height: 200px;
+   }
+
+   .pala-vn-plan {
+      align-items: flex-start;
+      padding-left: 0;
+      padding-top: 40px;
+      border-left: none;
+      border-top: 1px solid var(--vn-line);
+   }
+
+   .pala-vn-plan__title {
+      font-size: 30px;
+      text-align: left;
+   }
+
+   .pala-vn-plan__sub {
+      font-size: 16px;
+      text-align: left;
+   }
+
+   /* Garis pemisah pindah ke kiri mengikuti perataan teks */
+   .pala-vn-plan__link+.pala-vn-plan__link::before {
+      right: auto;
+      left: 0;
+   }
+}
+
+/* --------------------------------------------------------
+   8. BAR MELAYANG
+   -------------------------------------------------------- */
+
+.pala-vn-bar {
+   position: fixed;
+   left: 0;
+   right: 0;
+   bottom: 0;
+   z-index: 40;
+   background: var(--vn-bg);
+   border-top: 1px solid var(--vn-line);
+   transform: translateY(100%);
+   transition: transform .3s ease;
+}
+
+.pala-vn-bar.is-shown {
+   transform: translateY(0);
+}
+
+.pala-vn-bar__inner {
+   display: flex;
+   align-items: center;
+   justify-content: space-between;
+   gap: 24px;
+   width: 100%;
+   padding: 16px var(--vn-pad);
+}
+
+.pala-vn-bar__name {
+   margin: 0;
+   font-family: var(--vn-serif);
+   font-size: 22px;
+   line-height: 1.2;
+   color: var(--vn-ink);
+}
+
+.pala-vn-bar__meta {
+   margin: 4px 0 0;
+   font-family: var(--vn-sans);
+   font-size: 12px;
+   font-weight: 300;
+   color: var(--vn-soft);
+}
+
+.pala-vn-bar__actions {
+   display: flex;
+   gap: 12px;
+   flex-shrink: 0;
+}
+
+.pala-vn-bar__btn {
+   padding: 14px 26px;
+   border: 1px solid var(--vn-line);
+   font-family: var(--vn-sans);
+   font-size: 11px;
+   letter-spacing: .18em;
+   text-transform: uppercase;
+   color: var(--vn-ink);
+   text-decoration: none;
+   white-space: nowrap;
+   transition: opacity .2s ease;
+}
+
+.pala-vn-bar__btn--solid {
+   border-color: var(--vn-gold);
+   background: var(--vn-gold);
+   color: #fff;
+}
+
+.pala-vn-bar__btn:hover {
+   opacity: .85;
+}
+
+/* --------------------------------------------------------
+   MOBILE — breakpoint 768px, sama dengan section lain
+   -------------------------------------------------------- */
+
+@media (max-width: 768px) {
+
+   /* Satu baris ini menggeser padding SEMUA section sekaligus */
+   .pala-vn-hero,
+   .pala-vn-head,
+   .pala-vn-spec,
+   .pala-vn-lede,
+   .pala-vn-feat,
+   .pala-vn-gal,
+   .pala-vn-more,
+   .pala-vn-bar {
+      --vn-pad: 20px;
+   }
+
+   /* --- JUDUL --- */
+   .pala-vn-head__inner {
+      grid-template-columns: 1fr;
+      gap: 24px;
+      padding-top: 40px;
+      padding-bottom: 40px;
+   }
+
+   .pala-vn-name {
+      font-size: 48px;
+      line-height: 1;
+   }
+
+   .pala-vn-tagline {
+      justify-self: start;
+      max-width: 100%;
+      font-size: 18px;
+      text-align: left;
+   }
+
+   /* --- SPESIFIKASI --- */
+   .pala-vn-spec__inner {
+      flex-direction: column;
+      gap: 20px;
+      padding-top: 30px;
+      padding-bottom: 30px;
+   }
+
+   .pala-vn-spec__figures {
+      flex-direction: column;
+      gap: 0;
+      width: 100%;
+   }
+
+   .pala-vn-spec__item {
+      width: 100%;
+      padding-right: 0;
+      padding-bottom: 15px;
+      margin-bottom: 15px;
+      border-right: none;
+      border-bottom: 1px solid var(--vn-line);
+   }
+
+   .pala-vn-spec__item:last-child {
+      margin-bottom: 0;
+   }
+
+   .pala-vn-spec__item dd b {
+      font-size: 28px;
+   }
+
+   .pala-vn-spec__ideal {
+      margin-left: 0;
+      padding-top: 5px;
+      text-align: left;
+   }
+
+   .pala-vn-spec__ideal ul {
+      justify-content: flex-start;
+   }
+
+   .pala-vn-spec__ideal li {
+      font-size: 16px;
+   }
+
+   .pala-vn-spec__ideal li:not(:last-child)::after {
+      margin: 0 8px;
+   }
+
+   /* --- PENGANTAR --- */
+   .pala-vn-lede__inner {
+      padding-top: 40px;
+      padding-bottom: 40px;
+   }
+
+   .pala-vn-lede p {
+      font-size: 15px;
+      line-height: 1.7;
+   }
+
+   /* --- 场地特色 --- */
+   .pala-vn-feat__inner {
+      padding-top: 2.5rem;
+      padding-bottom: 2.5rem;
+   }
+
+   .pala-vn-feat__row {
+      grid-template-columns: 1fr;
+      gap: 15px;
+      padding: 1.5rem 0;
+   }
+
+   .pala-vn-feat__row dt {
+      padding-right: 0;
+      font-size: 20px;
+   }
+
+   /* <br> di judul fitur hanya untuk desktop — di ponsel
+      pemenggalannya jatuh di tempat yang janggal. */
+   .pala-vn-feat__row dt br {
+      display: none;
+   }
+
+   .pala-vn-feat__row dd {
+      font-size: 14px;
+      line-height: 1.7;
+   }
+
+   /* --- GALERI --- */
+   .pala-vn-gal__item {
+      width: 86vw;
+   }
+
+   /* --- VENUE LAIN --- */
+   .pala-vn-more__inner {
+      grid-template-columns: 1fr;
+      gap: 50px;
+      padding-top: 40px;
+      /* ruang ekstra supaya bar melayang tidak menutup konten */
+      padding-bottom: 180px;
+   }
+
+   .pala-vn-more__grid {
+      grid-template-columns: 1fr;
+      gap: 30px;
+   }
+
+   .pala-vn-more__card img {
+      aspect-ratio: 16 / 9;
+   }
+
+   .pala-vn-plan {
+      align-items: flex-start;
+      padding-left: 0;
+      padding-top: 40px;
+      border-left: none;
+      border-top: 1px solid var(--vn-line);
+   }
+
+   .pala-vn-plan__title {
+      font-size: 28px;
+      text-align: left;
+   }
+
+   .pala-vn-plan__sub {
+      font-size: 16px;
+      text-align: left;
+   }
+
+   /* --- BAR MELAYANG --- */
+   .pala-vn-bar__inner {
+      flex-direction: column;
+      align-items: stretch;
+      gap: 12px;
+      padding-top: 14px;
+      padding-bottom: 14px;
+   }
+
+   .pala-vn-bar__name {
+      font-size: 17px;
+   }
+
+   .pala-vn-bar__actions {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+   }
+
+   .pala-vn-bar__btn {
+      padding: 13px 10px;
+      text-align: center;
+   }
+}
