@@ -16,6 +16,13 @@ $venue = [
    'area'        => 360,
    'dimension'   => '20 × 18',
 
+      /* Dipakai section spesifikasi — urutannya mengikuti versi Inggris */
+   'figures' => [
+      ['label' => '容纳人数', 'value' => '200',     'unit' => '位宾客'],
+      ['label' => '面积',     'value' => '360',     'unit' => 'm²'],
+      ['label' => '尺寸',     'value' => '20 × 18', 'unit' => '米'],
+   ],
+
    'ideal_for'   => ['婚礼', '晚宴', '企业峰会', '庆典'],
 
    'hero'        => 'assets/wedding-events/images/hero-wedding-events.png',

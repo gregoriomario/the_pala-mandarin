@@ -74,36 +74,33 @@ $venue_enquire = 'mailto:enquiry@thepalaubudresort.com'
       </div>
    </section>
 
-   <!-- ==================== 3. SPESIFIKASI ==================== -->
-   <section class="pala-vn-spec" aria-label="场地规格">
-      <div class="pala-vn-spec__inner">
+      <!-- ==================== 3. SPESIFIKASI ==================== -->
+      <section class="pala-vn-spec" aria-label="场地规格">
+         <div class="pala-vn-spec__inner">
 
-         <dl class="pala-vn-spec__figures">
-            <div class="pala-vn-spec__item">
-               <dt>容纳人数</dt>
-               <dd><b><?php echo $venue['capacity']; ?></b><span>位宾客</span></dd>
-            </div>
-            <div class="pala-vn-spec__item">
-               <dt>面积</dt>
-               <dd><b><?php echo $venue['area']; ?></b><span>m²</span></dd>
-            </div>
-            <div class="pala-vn-spec__item">
-               <dt>尺寸</dt>
-               <dd><b><?php echo $venue['dimension']; ?></b><span>米</span></dd>
-            </div>
-         </dl>
-
-         <div class="pala-vn-spec__ideal">
-            <p class="pala-vn-spec__ideal-label">适合场合</p>
-            <ul>
-               <?php foreach ($venue['ideal_for'] as $item): ?>
-                  <li><?php echo $item; ?></li>
+            <dl class="pala-vn-spec__figures">
+               <?php foreach ($venue['figures'] as $fig): ?>
+                  <div class="pala-vn-spec__item">
+                     <dt><?php echo $fig['label']; ?></dt>
+                     <dd>
+                        <b><?php echo $fig['value']; ?></b>
+                        <span><?php echo $fig['unit']; ?></span>
+                     </dd>
+                  </div>
                <?php endforeach; ?>
-            </ul>
-         </div>
+            </dl>
 
-      </div>
-   </section>
+            <div class="pala-vn-spec__ideal">
+               <p class="pala-vn-spec__ideal-label">适合场合</p>
+               <ul>
+                  <?php foreach ($venue['ideal_for'] as $item): ?>
+                     <li><?php echo $item; ?></li>
+                  <?php endforeach; ?>
+               </ul>
+            </div>
+
+         </div>
+      </section>
 
    <!-- ==================== 4. PENGANTAR ==================== -->
    <section class="pala-vn-lede">
@@ -176,7 +173,7 @@ $venue_enquire = 'mailto:enquiry@thepalaubudresort.com'
             <div class="pala-vn-more__grid">
                <?php foreach ($venue_others as $v): ?>
                   <a class="pala-vn-more__card" href="<?php echo tpr_url($v['url']); ?>">
-                     <img src="<?php echo tpr_file('assets/venues/other/' . $v['slug'] . '.webp'); ?>"
+                     <img src="<?php echo tpr_file($v['img']); ?>"
                         alt="<?php echo $v['place_cn'] . $v['name_cn']; ?>"
                         width="480" height="360" loading="lazy" decoding="async">
                      <span class="pala-vn-more__place"><?php echo $v['place_cn']; ?></span>
@@ -210,12 +207,15 @@ $venue_enquire = 'mailto:enquiry@thepalaubudresort.com'
          </div>
          <div class="pala-vn-bar__actions">
             <a class="pala-vn-bar__btn" href="<?php echo tpr_file(TPR_FACTSHEET); ?>" download>场地资料</a>
-            <a class="pala-vn-bar__btn pala-vn-bar__btn--solid" href="<?php echo $venue_enquire; ?>">立即咨询</a>
+            <button class="pala-vn-bar__btn pala-vn-bar__btn--solid pala-mod-open" type="button">立即咨询</button>
          </div>
       </div>
    </div>
 
+   <?php require __DIR__ . '/_venue-modal.php'; ?>
+
    <script src="<?php echo tpr_asset('js/script.js'); ?>"></script>
+</body>
 </body>
 
 </html>

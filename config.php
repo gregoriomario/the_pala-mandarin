@@ -85,7 +85,8 @@ const TPR_VILLAS = [
 define('TPR_VENUES', [
    [
       'slug'      => 'main-agung',
-      'url'       => 'venues/main-agung',
+      'url'       => 'weddings/venues/main-agung',
+      'img'       => 'assets/wedding-events/images/main-lawn-agung.png',
       'place_cn'  => '阿贡别墅',
       'name_cn'   => '主草坪',
       'capacity'  => 200,
@@ -93,7 +94,8 @@ define('TPR_VENUES', [
    ],
    [
       'slug'      => 'rooftop-deck',
-      'url'       => 'venues/rooftop-deck',
+      'url'       => 'weddings/venues/rooftop-deck',
+      'img'       => 'assets/wedding-events/images/rooftop-deck.jpg',
       'place_cn'  => '桑扬别墅',
       'name_cn'   => '屋顶露台',
       'capacity'  => 45,
@@ -101,7 +103,8 @@ define('TPR_VENUES', [
    ],
    [
       'slug'      => 'hura-restaurant',
-      'url'       => 'venues/hura-restaurant',
+      'url'       => 'weddings/venues/hura-restaurant',
+      'img'       => 'assets/wedding-events/images/hura.png',
       'place_cn'  => 'HURA 餐厅',
       'name_cn'   => '餐厅与草坪',
       'capacity'  => 60,
@@ -109,7 +112,8 @@ define('TPR_VENUES', [
    ],
    [
       'slug'      => 'riverside',
-      'url'       => 'venues/riverside',
+      'url'       => 'weddings/venues/riverside',
+      'img'       => 'assets/wedding-events/images/riverside.jpg',
       'place_cn'  => '森林河畔',
       'name_cn'   => '河畔草坪',
       'capacity'  => 60,

@@ -2486,3 +2486,266 @@ document.addEventListener("DOMContentLoaded", () => {
       init();
    }
 })();
+
+/* =========================================================
+   TAMBAHAN untuk js/script.js — modal formulir咨询
+
+   Perilaku:
+   - Terbuka otomatis 3 detik setelah halaman dimuat
+   - Hanya sekali per sesi browser (sessionStorage), supaya
+     pengunjung yang membuka empat halaman venue tidak melihat
+     modal yang sama empat kali
+   - Bisa dibuka lagi lewat tombol mana pun ber-class .pala-mod-open
+   - Ditutup lewat tombol ×, klik di luar kotak, atau Esc
+
+   Aman di halaman tanpa modal: langsung berhenti kalau elemennya
+   tidak ada.
+   ========================================================= */
+
+(function () {
+   'use strict';
+
+   var AUTO_DELAY = 3000;
+   var SEEN_KEY = 'pala_enquiry_seen';
+
+   function init() {
+      var modal = document.querySelector('[data-mod]');
+      if (!modal) return;
+
+      var box = modal.querySelector('[data-mod-box]');
+      var form = document.getElementById('palaInquiryForm');
+      var formWrap = modal.querySelector('[data-mod-form-wrap]');
+      var done = modal.querySelector('[data-mod-done]');
+      var submitBtn = modal.querySelector('[data-mod-submit]');
+      var btnText = modal.querySelector('[data-mod-btn-text]');
+      var btnLoad = modal.querySelector('[data-mod-btn-load]');
+
+      var lastFocused = null;
+
+      /* ---------------------------------------------- buka/tutup */
+
+      function open() {
+         lastFocused = document.activeElement;
+         modal.hidden = false;
+         // paksa satu frame supaya transisi opacity ikut berjalan
+         requestAnimationFrame(function () {
+            modal.classList.add('is-open');
+         });
+         document.body.style.overflow = 'hidden';
+
+         var first = modal.querySelector('select, input, button');
+         if (first) first.focus({ preventScroll: true });
+      }
+
+      function close() {
+         modal.classList.remove('is-open');
+         document.body.style.overflow = '';
+         if (lastFocused) lastFocused.focus({ preventScroll: true });
+
+         // tunggu transisi selesai sebelum benar-benar disembunyikan
+         setTimeout(function () {
+            if (!modal.classList.contains('is-open')) modal.hidden = true;
+         }, 400);
+      }
+
+      /* ------------------------------------------------- pemicu */
+
+      document.querySelectorAll('.pala-mod-open').forEach(function (btn) {
+         btn.addEventListener('click', function (e) {
+            e.preventDefault();
+            open();
+         });
+      });
+
+      modal.querySelectorAll('[data-mod-close]').forEach(function (btn) {
+         btn.addEventListener('click', function () {
+            close();
+            resetToForm();
+         });
+      });
+
+      // klik di area gelap, bukan di dalam kotak
+      modal.addEventListener('click', function (e) {
+         if (e.target === modal) close();
+      });
+
+      document.addEventListener('keydown', function (e) {
+         if (e.key === 'Escape' && modal.classList.contains('is-open')) close();
+      });
+
+      // Tab tidak boleh keluar dari modal saat terbuka
+      modal.addEventListener('keydown', function (e) {
+         if (e.key !== 'Tab') return;
+         var items = box.querySelectorAll(
+            'a[href], button:not([disabled]), input, select, textarea'
+         );
+         if (!items.length) return;
+         var first = items[0];
+         var last = items[items.length - 1];
+         if (e.shiftKey && document.activeElement === first) {
+            e.preventDefault();
+            last.focus();
+         } else if (!e.shiftKey && document.activeElement === last) {
+            e.preventDefault();
+            first.focus();
+         }
+      });
+
+      /* ------------------------------------------- buka otomatis */
+
+      var seen = false;
+      try {
+         seen = sessionStorage.getItem(SEEN_KEY) === '1';
+      } catch (err) {
+         // mode privat memblokir sessionStorage — anggap belum pernah
+      }
+
+      if (!seen) {
+         setTimeout(function () {
+            // jangan menyela kalau pengunjung sudah membukanya sendiri
+            if (modal.classList.contains('is-open')) return;
+            open();
+            try {
+               sessionStorage.setItem(SEEN_KEY, '1');
+            } catch (err) { }
+         }, AUTO_DELAY);
+      }
+
+      /* --------------------------------------------------- form */
+
+      if (!form) return;
+
+      function fieldOf(el) {
+         return el.closest('.pala-mod__group');
+      }
+
+      function clearError(el) {
+         var g = fieldOf(el);
+         if (!g) return;
+         g.classList.remove('has-error');
+         var msg = g.querySelector('.pala-mod__error');
+         if (msg) msg.remove();
+      }
+
+      function setError(el, text) {
+         var g = fieldOf(el);
+         if (!g) return;
+         clearError(el);
+         g.classList.add('has-error');
+         var msg = document.createElement('p');
+         msg.className = 'pala-mod__error';
+         msg.textContent = text;
+         g.appendChild(msg);
+      }
+
+      function validEmail(v) {
+         return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v);
+      }
+
+      var el = {
+         venue: document.getElementById('pala-venue'),
+         event: document.getElementById('pala-event'),
+         name: document.getElementById('pala-name'),
+         phone: document.getElementById('pala-phone'),
+         email: document.getElementById('pala-email'),
+         date: document.getElementById('pala-date'),
+         guest: document.getElementById('pala-guest'),
+         notes: document.getElementById('pala-notes')
+      };
+
+      // tanggal paling awal = hari ini
+      if (el.date) {
+         el.date.min = new Date().toISOString().split('T')[0];
+      }
+
+      // hanya angka, + dan spasi
+      if (el.phone) {
+         el.phone.addEventListener('input', function () {
+            this.value = this.value.replace(/[^0-9+ ]/g, '');
+         });
+      }
+
+      // pesan galat hilang begitu pengguna memperbaikinya
+      Object.keys(el).forEach(function (k) {
+         if (!el[k] || k === 'venue') return;
+         el[k].addEventListener('input', function () { clearError(this); });
+         el[k].addEventListener('change', function () { clearError(this); });
+      });
+
+      function validate() {
+         var ok = true;
+
+         function fail(node, msg) {
+            setError(node, msg);
+            ok = false;
+         }
+
+         if (!el.event.value) fail(el.event, '请选择活动类型');
+         if (el.name.value.trim().length < 2) fail(el.name, '请填写您的姓名');
+         if (el.phone.value.replace(/\D/g, '').length < 8) fail(el.phone, '请填写有效的联系电话');
+         if (!validEmail(el.email.value.trim())) fail(el.email, '请填写有效的电子邮箱');
+         if (!el.date.value) fail(el.date, '请选择希望日期');
+         if (!el.guest.value || Number(el.guest.value) < 2) fail(el.guest, '预计人数至少为 2 位');
+         if (el.notes.value.trim().length < 5) fail(el.notes, '请简单描述您的活动设想');
+
+         if (!ok) {
+            var firstBad = form.querySelector('.has-error input, .has-error select, .has-error textarea');
+            if (firstBad) firstBad.focus();
+         }
+         return ok;
+      }
+
+      function loading(state) {
+         submitBtn.disabled = state;
+         btnText.hidden = state;
+         btnLoad.hidden = !state;
+      }
+
+      function resetToForm() {
+         if (!done.hidden) {
+            form.reset();
+            done.hidden = true;
+            formWrap.hidden = false;
+         }
+      }
+
+      form.addEventListener('submit', function (e) {
+         e.preventDefault();
+         if (!validate()) return;
+
+         loading(true);
+
+         emailjs.send('tpur12345', 'template_qn0w6lm', {
+            // Tambahkan {{venue}} ke template EmailJS agar nilai ini
+            // muncul di email yang masuk.
+            venue: el.venue ? el.venue.value : '',
+            event: el.event.value,
+            name: el.name.value.trim(),
+            phone: el.phone.value.trim(),
+            email: el.email.value.trim(),
+            date: el.date.value,
+            guest: el.guest.value,
+            notes: el.notes.value.trim()
+         }).then(function () {
+            // jeda pendek saja — versi Inggris menahan 5 detik
+            // setelah pengiriman sebenarnya sudah selesai
+            setTimeout(function () {
+               loading(false);
+               formWrap.hidden = true;
+               done.hidden = false;
+               box.scrollTop = 0;
+            }, 600);
+         }).catch(function (err) {
+            loading(false);
+            setError(el.notes, '提交失败，请稍后重试，或直接邮件联系我们。');
+            console.error('EmailJS:', err);
+         });
+      });
+   }
+
+   if (document.readyState === 'loading') {
+      document.addEventListener('DOMContentLoaded', init);
+   } else {
+      init();
+   }
+})();

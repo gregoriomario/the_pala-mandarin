@@ -10296,3 +10296,328 @@ a.pala-cm__item:focus-visible { outline: 2px solid #cdb88a; outline-offset: 3px;
       text-align: center;
    }
 }
+
+/* =========================================================
+   TAMBAHAN untuk style.css — modal formulir咨询
+   Dipakai di semua halaman /cn/weddings/venues/
+   ========================================================= */
+
+.pala-mod {
+   --md-bg: #faf8f5;
+   --md-line: #ddd2c6;
+   --md-line-2: #e2d8cc;
+   --md-ink: #2a2520;
+   --md-soft: #6f655d;
+   --md-mute: #9a9087;
+   --md-gold: #8b6b4a;
+   --md-gold-dark: #735537;
+   --md-error: #b14c4c;
+
+   --md-serif: "Cormorant Garamond", var(--tpr-serif-cn,
+         "Noto Serif SC"), "Source Han Serif SC", "Songti SC", serif;
+   --md-sans: "Jost", var(--tpr-sans-cn,
+         "Noto Sans SC"), "Source Han Sans SC", "PingFang SC", sans-serif;
+
+   position: fixed;
+   inset: 0;
+   z-index: 999999;
+   display: flex;
+   align-items: center;
+   justify-content: center;
+   padding: 40px;
+   background: rgba(24, 22, 20, .42);
+   backdrop-filter: blur(10px);
+   -webkit-backdrop-filter: blur(10px);
+   opacity: 0;
+   visibility: hidden;
+   transition: opacity .35s ease, visibility .35s ease;
+}
+
+.pala-mod * {
+   box-sizing: border-box;
+}
+
+.pala-mod.is-open {
+   opacity: 1;
+   visibility: visible;
+}
+
+/* --------------------------------------------------------- box */
+
+.pala-mod__box {
+   position: relative;
+   width: 100%;
+   max-width: 620px;
+   max-height: 90vh;
+   padding: 48px;
+   background: var(--md-bg);
+   border: 1px solid var(--md-line-2);
+   overflow-y: auto;
+   overscroll-behavior: contain;
+   -webkit-overflow-scrolling: touch;
+   transform: translateY(30px);
+   transition: transform .45s cubic-bezier(.22, .61, .36, 1);
+}
+
+.pala-mod.is-open .pala-mod__box {
+   transform: translateY(0);
+}
+
+.pala-mod__box::-webkit-scrollbar {
+   width: 4px;
+}
+
+.pala-mod__box::-webkit-scrollbar-thumb {
+   background: #c7b8a8;
+}
+
+/* ------------------------------------------------------- close */
+
+.pala-mod__close {
+   position: absolute;
+   top: 18px;
+   right: 22px;
+   display: flex;
+   align-items: center;
+   justify-content: center;
+   width: 42px;
+   height: 42px;
+   padding: 0;
+   border: none;
+   border-radius: 50%;
+   background: var(--md-gold);
+   color: #f7f3ed;
+   font-size: 34px;
+   line-height: .8;
+   cursor: pointer;
+   transition: background .3s ease, transform .25s ease;
+}
+
+.pala-mod__close:hover {
+   background: var(--md-gold-dark);
+   transform: rotate(90deg) scale(1.05);
+}
+
+/* --------------------------------------------------------- top */
+
+.pala-mod__top {
+   margin-bottom: 34px;
+}
+
+.pala-mod__eyebrow {
+   margin: 0 0 14px;
+   font-family: var(--md-sans);
+   font-size: 10px;
+   letter-spacing: .24em;
+   color: var(--md-gold);
+}
+
+.pala-mod__title {
+   margin: 0 0 14px;
+   font-family: var(--md-serif);
+   font-weight: 400;
+   font-size: 40px;
+   line-height: 1.2;
+   color: var(--md-ink);
+}
+
+.pala-mod__desc {
+   margin: 0;
+   font-family: var(--md-sans);
+   font-size: 13px;
+   line-height: 1.9;
+   color: var(--md-soft);
+}
+
+/* -------------------------------------------------------- form */
+
+.pala-mod__form {
+   display: flex;
+   flex-direction: column;
+   gap: 20px;
+}
+
+.pala-mod__group {
+   position: relative;
+   display: flex;
+   flex-direction: column;
+   gap: 8px;
+}
+
+.pala-mod__group label {
+   font-family: var(--md-sans);
+   font-size: 10px;
+   letter-spacing: .16em;
+   color: var(--md-gold);
+}
+
+.pala-mod__group input,
+.pala-mod__group select,
+.pala-mod__group textarea {
+   width: 100%;
+   padding: 16px 18px;
+   border: 1px solid var(--md-line);
+   border-radius: 0;
+   background-color: var(--md-bg);
+   box-shadow: none;
+   outline: none;
+   font-family: var(--md-sans);
+   font-size: 15px;
+   color: var(--md-ink);
+   transition: border-color .3s ease;
+}
+
+.pala-mod__group select {
+   height: 56px;
+   padding-right: 54px;
+   cursor: pointer;
+   appearance: none;
+   -webkit-appearance: none;
+   -moz-appearance: none;
+   background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%238b6b4a' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='6 9 12 15 18 9'%3E%3C/polyline%3E%3C/svg%3E");
+   background-repeat: no-repeat;
+   background-position: right 18px center;
+   background-size: 12px;
+}
+
+.pala-mod__group textarea {
+   min-height: 130px;
+   resize: vertical;
+   line-height: 1.8;
+}
+
+.pala-mod__group input::placeholder,
+.pala-mod__group textarea::placeholder {
+   color: var(--md-mute);
+}
+
+.pala-mod__group input:focus,
+.pala-mod__group select:focus,
+.pala-mod__group textarea:focus {
+   border-color: var(--md-gold);
+}
+
+/* ------------------------------------------------------- error */
+
+.pala-mod__error {
+   margin-top: 6px;
+   font-family: var(--md-sans);
+   font-size: 11px;
+   color: var(--md-error);
+}
+
+.pala-mod__group.has-error input,
+.pala-mod__group.has-error select,
+.pala-mod__group.has-error textarea {
+   border-color: var(--md-error);
+}
+
+/* ------------------------------------------------------ submit */
+
+.pala-mod__submit {
+   width: 100%;
+   margin-top: 6px;
+   padding: 18px;
+   border: none;
+   background: var(--md-gold);
+   color: var(--md-bg);
+   font-family: var(--md-sans);
+   font-size: 11px;
+   letter-spacing: .18em;
+   cursor: pointer;
+   transition: background .3s ease, opacity .3s ease;
+}
+
+.pala-mod__submit:hover {
+   background: var(--md-gold-dark);
+}
+
+.pala-mod__submit[disabled] {
+   opacity: .8;
+   pointer-events: none;
+}
+
+.pala-mod__fallback {
+   margin: 0;
+   font-family: var(--md-sans);
+   font-size: 12px;
+   color: var(--md-soft);
+   text-align: center;
+}
+
+.pala-mod__fallback a {
+   color: var(--md-gold);
+}
+
+/* ----------------------------------------------------- berhasil */
+
+.pala-mod__done {
+   padding: 20px 0 10px;
+   text-align: center;
+}
+
+.pala-mod__done-icon {
+   display: flex;
+   align-items: center;
+   justify-content: center;
+   width: 74px;
+   height: 74px;
+   margin: 0 auto 22px;
+   border-radius: 999px;
+   background: var(--md-gold);
+   color: var(--md-bg);
+   font-size: 30px;
+}
+
+.pala-mod__done-desc {
+   max-width: 380px;
+   margin: 0 auto 30px;
+   font-family: var(--md-sans);
+   font-size: 14px;
+   line-height: 1.9;
+   color: var(--md-soft);
+}
+
+.pala-mod__done-btn {
+   width: auto;
+   padding: 18px 40px;
+}
+
+/* ------------------------------------------------------ mobile */
+
+@media (max-width: 768px) {
+
+   .pala-mod {
+      align-items: flex-end;
+      padding: 0;
+   }
+
+   .pala-mod__box {
+      max-width: 100%;
+      max-height: 92vh;
+      padding: 34px 24px;
+      border: none;
+      border-radius: 24px 24px 0 0;
+   }
+
+   .pala-mod__title {
+      font-size: 30px;
+   }
+}
+
+/* Hormati preferensi sistem: matikan animasi bagi yang memilihnya */
+@media (prefers-reduced-motion: reduce) {
+
+   .pala-mod,
+   .pala-mod__box,
+   .pala-mod__close {
+      transition: none;
+   }
+}
+
+button.pala-vn-bar__btn {
+   font-family: var(--vn-sans);
+   font-size: 11px;
+   letter-spacing: .18em;
+   cursor: pointer;
+}

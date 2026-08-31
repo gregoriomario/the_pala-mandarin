@@ -208,7 +208,7 @@ $tpr_active = 'wedding';   // sesuaikan per halaman
                 屋顶露台自然承接一天的节奏。
               </p>
 
-              <a class="pala-vn__cta" href="<?php echo tpr_url('contact'); ?>">查看场地详情</a>
+              <a class="pala-vn__cta" href="<?php echo tpr_url('weddings/venues/rooftop-deck'); ?>">查看场地详情</a>
             </div>
           </div>
         </div>
@@ -247,7 +247,7 @@ $tpr_active = 'wedding';   // sesuaikan per halaman
                 适合小型婚礼与晚宴。
               </p>
 
-              <a class="pala-vn__cta" href="<?php echo tpr_url('contact'); ?>">查看场地详情</a>
+              <a class="pala-vn__cta" href="<?php echo tpr_url('weddings/venues/hura-restaurant'); ?>">查看场地详情</a>
             </div>
           </div>
         </div>
@@ -286,7 +286,7 @@ $tpr_active = 'wedding';   // sesuaikan per halaman
                 适合仪式与河畔晚宴。
               </p>
 
-              <a class="pala-vn__cta" href="<?php echo tpr_url('contact'); ?>">查看场地详情</a>
+              <a class="pala-vn__cta" href="<?php echo tpr_url('weddings/venues/riverside'); ?>">查看场地详情</a>
             </div>
           </div>
         </div>
