@@ -43,33 +43,6 @@ $tpr_active = 'experiences';   // sesuaikan per halaman
     </div>
 
   </section>
-  <!-- ================== END 1. HERO ================== -->
-
-  <!-- ============= SECTION 2: 何时来巴厘岛 (CLIMATE CALENDAR) =============
-     Perbedaan TERPENTING dari versi Elementor:
-
-     Di versi lama, isi 12 bulan seluruhnya disimpan di dalam array
-     JavaScript (`const months = [...]`). Artinya tidak satu kalimat
-     pun terbaca Baiduspider — padahal ini konten paling bernilai di
-     halaman: panduan bulan demi bulan tentang kapan datang ke Bali,
-     lengkap dengan kata kunci seperti 宁静日, 加隆安节, 雨季, 旱季.
-
-     Sekarang isinya ditulis di HTML (disembunyikan lewat CSS), dan
-     JavaScript hanya memindahkannya ke panel saat bulan diklik.
-
-     Perbedaan lain:
-     - TIDAK ada <link> ke fonts.googleapis.com
-     - <div> onclick jadi <button>, bisa dipilih dengan keyboard
-     - Emoji dan panah diganti SVG
-     - Ukuran label bulan 8,5px dinaikkan ke 12px
-
-     >>> TANGGAL FESTIVAL PERLU DIPERBARUI <<<
-     Versi lama menulis tanggal 2026: 宁静日 19 Maret, 加隆安节
-     17 Juni, 库宁安节 27 Juni. Ketiganya SUDAH LEWAT. Tanggal
-     spesifik sengaja dihapus dari teks di bawah; isikan kembali
-     setelah tanggal 2027 dipastikan (kalender Pawukon 210 hari,
-     jadi tidak bisa ditebak dari tahun sebelumnya).
-     ==================================================================== -->
 <section class="pala-cal" aria-labelledby="pala-cal-title">
 
   <div class="pala-cal__intro">
