@@ -191,11 +191,11 @@ $tpr_active = 'villas';   // sesuaikan per halaman
         <!-- ---------- 塞拉雅 A ---------- -->
         <article class="pala-vp-card">
           <a class="pala-vp-card__media" href="<?php echo tpr_url('villas/seraya-a'); ?>">
-            <img src="<?php echo TPR_BASE; ?>/assets/home/images/card-villa-seraya-a.webp" alt="塞拉雅 A 别墅"
+            <img src="<?php echo TPR_BASE; ?>/assets/home/images/card-villa-seraya-a.webp" alt="塞拉雅 别墅"
                  width="800" height="686" loading="lazy" decoding="async">
           </a>
           <div class="pala-vp-card__body">
-            <h2 class="pala-vp-card__name">无边泳池别墅 · 塞拉雅 A</h2>
+            <h2 class="pala-vp-card__name">无边泳池别墅 · 塞拉雅</h2>
             <p class="pala-vp-card__specs">2 卧室 | 284 m² | 4 位宾客 | 1 层</p>
 
             <ul class="pala-vp-card__features">

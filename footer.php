@@ -108,7 +108,7 @@ if (!defined('TPR_BASE')) { require $_SERVER['DOCUMENT_ROOT'] . '/cn/config.php'
         <ul>
           <li><a href="<?php echo tpr_url('villas/catur'); ?>">Catur 别墅</a></li>
           <li><a href="<?php echo tpr_url('villas/batur'); ?>">Batur 别墅</a></li>
-          <li><a href="<?php echo tpr_url('villas/seraya-a'); ?>">Seraya A 别墅</a></li>
+          <li><a href="<?php echo tpr_url('villas/seraya-a'); ?>">Seraya 别墅</a></li>
           <!-- <li><a href="<?php echo tpr_url('villas/seraya-b'); ?>">Seraya 别墅</a></li> -->
           <li><a href="<?php echo tpr_url('villas/sanghyang'); ?>">Sanghyang 别墅</a></li>
           <li><a href="<?php echo tpr_url('villas/agung'); ?>">Agung 别墅</a></li>

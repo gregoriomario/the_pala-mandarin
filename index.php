@@ -297,11 +297,11 @@ $tpr_active = 'home';
 
         <div class="pala-villas__slide">
           <a href="<?php echo tpr_url('villas/seraya-a'); ?>" class="pala-card">
-            <img src="<?php echo TPR_BASE; ?>/assets/home/images/card-villa-seraya-a.webp" alt="塞拉雅 A 别墅" width="600" height="460" loading="lazy" decoding="async">
+            <img src="<?php echo TPR_BASE; ?>/assets/home/images/card-villa-seraya-a.webp" alt="塞拉雅 别墅" width="600" height="460" loading="lazy" decoding="async">
             <div class="pala-card__overlay">
               <div>
                 <div class="pala-card__type">无边泳池别墅</div>
-                <h3 class="pala-card__name">塞拉雅 A</h3>
+                <h3 class="pala-card__name">塞拉雅</h3>
                 <p class="pala-card__tagline">静水，无尽远景</p>
                 <p class="pala-card__specs">2 卧室 · 284 m² · 4 位宾客 · 1 层</p>
               </div>

@@ -154,11 +154,11 @@ $tpr_active = 'resort';   // sesuaikan per halaman
       </button>
 
       <button class="pala-mp__point" type="button" style="top:55%; left:65%;"
-        data-title="无边泳池别墅" data-subtitle="塞拉雅 A · Seraya A"
+        data-title="无边泳池别墅" data-subtitle="塞拉雅 · Seraya"
         data-description="2 卧室 · 284 m² · 4 位宾客 · 1 层"
         data-link="villa-seraya-a.php" data-button="了解更多">
         <span class="pala-mp__icon"><svg viewBox="0 0 24 24"><use href="#mp-house"/></svg></span>
-        <span class="pala-mp__label">塞拉雅 A · 2 卧</span>
+        <span class="pala-mp__label">塞拉雅 · 2 卧</span>
       </button>
 
       <!-- <button class="pala-mp__point" type="button" style="top:65%; left:65%;"
