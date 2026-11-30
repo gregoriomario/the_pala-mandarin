@@ -161,13 +161,13 @@ $tpr_active = 'resort';   // sesuaikan per halaman
         <span class="pala-mp__label">塞拉雅 A · 2 卧</span>
       </button>
 
-      <button class="pala-mp__point" type="button" style="top:65%; left:65%;"
+      <!-- <button class="pala-mp__point" type="button" style="top:65%; left:65%;"
         data-title="疗愈别墅" data-subtitle="塞拉雅 B · Seraya B"
         data-description="1 卧室 + 私人水疗室 · 300 m² · 2–4 位宾客 · 1 层"
         data-link="villa-seraya-b.php" data-button="了解更多">
         <span class="pala-mp__icon"><svg viewBox="0 0 24 24"><use href="#mp-house"/></svg></span>
         <span class="pala-mp__label">塞拉雅 B · 1 卧 + 水疗</span>
-      </button>
+      </button> -->
 
       <button class="pala-mp__point" type="button" style="top:75%; left:30%;"
         data-title="家庭别墅" data-subtitle="桑香 Sanghyang"

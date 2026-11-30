@@ -309,19 +309,19 @@ $tpr_active = 'home';
           </a>
         </div>
 
-        <div class="pala-villas__slide">
+        <!-- <div class="pala-villas__slide">
           <a href="<?php echo tpr_url('villas/seraya-b'); ?>" class="pala-card">
-            <img src="<?php echo TPR_BASE; ?>/assets/home/images/card-villa-seraya-b.webp" alt="塞拉雅 B 别墅" width="600" height="460" loading="lazy" decoding="async">
+            <img src="<?php echo TPR_BASE; ?>/assets/home/images/card-villa-seraya-b.webp" alt="塞拉雅 别墅" width="600" height="460" loading="lazy" decoding="async">
             <div class="pala-card__overlay">
               <div>
                 <div class="pala-card__type">疗愈别墅</div>
-                <h3 class="pala-card__name">塞拉雅 B</h3>
+                <h3 class="pala-card__name">塞拉雅</h3>
                 <p class="pala-card__tagline">森林温柔地将你留住</p>
                 <p class="pala-card__specs">1 卧室 + 私人水疗室 · 300 m² · 2–4 位宾客 · 1 层</p>
               </div>
             </div>
           </a>
-        </div>
+        </div> -->
 
         <div class="pala-villas__slide">
           <a href="<?php echo tpr_url('villas/sanghyang'); ?>" class="pala-card">

@@ -214,7 +214,7 @@ $tpr_active = 'villas';   // sesuaikan per halaman
         </article>
 
         <!-- ---------- 塞拉雅 B ---------- -->
-        <article class="pala-vp-card">
+        <!-- <article class="pala-vp-card">
           <a class="pala-vp-card__media" href="<?php echo tpr_url('villas/seraya-b'); ?>">
             <img src="<?php echo TPR_BASE; ?>/assets/home/images/card-villa-seraya-b.webp" alt="塞拉雅 B 别墅"
                  width="800" height="686" loading="lazy" decoding="async">
@@ -236,7 +236,7 @@ $tpr_active = 'villas';   // sesuaikan per halaman
               <a class="pala-vp-btn pala-vp-btn--solid" href="mailto:enquiry@thepalaubudresort.com?subject=%E9%A2%84%E8%AE%A2%E5%92%A8%E8%AF%A2%20%C2%B7%20%E5%A1%9E%E6%8B%89%E9%9B%85%20B%20%E5%88%AB%E5%A2%85&body=%E6%82%A8%E5%A5%BD%EF%BC%8C%E6%88%91%E6%83%B3%E5%92%A8%E8%AF%A2%E5%A1%9E%E6%8B%89%E9%9B%85%20B%20%E5%88%AB%E5%A2%85%E7%9A%84%E9%A2%84%E8%AE%A2%EF%BC%9A%0D%0A%0D%0A%E5%85%A5%E4%BD%8F%E6%97%A5%E6%9C%9F%EF%BC%9A%0D%0A%E9%80%80%E6%88%BF%E6%97%A5%E6%9C%9F%EF%BC%9A%0D%0A%E5%85%A5%E4%BD%8F%E4%BA%BA%E6%95%B0%EF%BC%9A%0D%0A%E8%81%94%E7%B3%BB%E7%94%B5%E8%AF%9D%EF%BC%9A%0D%0A%0D%0A">立即预订</a>
             </div>
           </div>
-        </article>
+        </article> -->
 
         <!-- ---------- 桑香 ---------- -->
         <article class="pala-vp-card">
