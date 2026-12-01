@@ -121,4 +121,4 @@ define('TPR_VENUES', [
    ],
 ]);
 
-define('TPR_FACTSHEET', 'assets/docs/the-pala-ubud-factsheet-2026-08.pdf');
+define('TPR_FACTSHEET', 'assets/docs/the-pala-ubud-factsheet.pdf');

@@ -213,8 +213,7 @@ $tpr_active = 'home';
         <p>
           <!-- Nama file jangan pakai kurung penuh 【】 — akan jadi %E3%80%90
                di URL dan sering bermasalah di browser dalam aplikasi WeChat. -->
-          <a href="https://drive.google.com/file/d/1uf01zc3ptsy4hv-
-3j4EjP9sxBvR-3rTA/view?usp=drive_link" target="_blank" rel="noopener">
+          <a href="<?php echo tpr_file(TPR_FACTSHEET); ?>" target="_blank" rel="noopener">
             下载 PDF
           </a>
           <span class="pala-contact__sub">约 2 MB</span>

@@ -502,8 +502,7 @@ $tpr_active = 'wedding';   // sesuaikan per halaman
   <!-- Tombol -->
   <div class="pala-sb__actions">
     <a class="pala-sb__btn pala-sb__btn--ghost"
-       href="https://drive.google.com/file/d/1uf01zc3ptsy4hv-
-3j4EjP9sxBvR-3rTA/view?usp=drive_link" target="_blank" rel="noopener">
+       href="<?php echo tpr_file(TPR_FACTSHEET); ?>" target="_blank" rel="noopener">
       下载资料手册
     </a>
 
