@@ -63,16 +63,20 @@ $villa = [
             'items' => [
                 ['file' => '14', 'alt' => '别墅外观与私人泳池', 'size' => 'large'],
                 ['file' => '15', 'alt' => '起居与用餐区',       'size' => 'half'],
-                ['file' => '16', 'alt' => '室内一角',           'size' => 'tall'],
+                // ['file' => '18', 'alt' => '室内一角',           'size' => 'tall'],
+                // ['file' => '19', 'alt' => '室内一角',           'size' => 'tall'],
+                // ['file' => '20', 'alt' => '室内一角',           'size' => 'tall'],
             ],
         ],
         [
             'label' => '主卧套房',
             'items' => [
-                ['file' => '17', 'alt' => '特大号床主卧', 'size' => 'large'],
-                ['file' => '18', 'alt' => '主卧卫浴',     'size' => 'half'],
+                // ['file' => '17', 'alt' => '特大号床主卧', 'size' => 'large'],
+                ['file' => '18', 'alt' => '主卧卫浴',     'size' => 'tall'],
                 ['file' => '19', 'alt' => '户外淋浴',     'size' => 'tall'],
                 ['file' => '20', 'alt' => '户外淋浴',     'size' => 'tall'],
+                ['file' => '21', 'alt' => '户外淋浴',     'size' => 'tall'],
+                ['file' => '22', 'alt' => '户外淋浴',     'size' => 'tall'],
             ],
         ],
     ],
