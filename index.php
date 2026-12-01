@@ -271,7 +271,7 @@ $tpr_active = 'home';
             <img src="<?php echo TPR_BASE; ?>/assets/home/images/card-villa-catur.webp" alt="卡图尔别墅" width="600" height="460" loading="lazy" decoding="async">
             <div class="pala-card__overlay">
               <div>
-                <div class="pala-card__type">蜜月别墅</div>
+                <div class="pala-card__type">河畔别墅</div>
                 <h3 class="pala-card__name">卡图尔</h3>
                 <p class="pala-card__tagline">二人的私密之所</p>
                 <p class="pala-card__specs">1 卧室 · 272 m² · 2 位宾客 · 2 层</p>

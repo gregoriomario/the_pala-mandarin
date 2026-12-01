@@ -149,7 +149,7 @@ $tpr_active = 'resort';   // sesuaikan per halaman
       </button>
 
       <button class="pala-mp__point" type="button" style="top:39%; left:65%;"
-        data-title="蜜月别墅" data-subtitle="卡图尔 Catur"
+        data-title="河畔别墅" data-subtitle="卡图尔 Catur"
         data-description="1 卧室 · 272 m² · 2 位宾客 · 2 层"
         data-link="villa-catur.php" data-button="了解更多">
         <span class="pala-mp__icon"><svg viewBox="0 0 24 24"><use href="#mp-house"/></svg></span>

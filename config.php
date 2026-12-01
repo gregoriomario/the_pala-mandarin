@@ -74,7 +74,7 @@ const TPR_INCLUSIONS = [
 ];
 
 const TPR_VILLAS = [
-    ['slug' => 'catur', 'type' => '蜜月别墅', 'name_cn' => '卡图尔', 'name_latin' => 'Catur', 'url' => 'villas/catur'],
+    ['slug' => 'catur', 'type' => '河畔别墅', 'name_cn' => '卡图尔', 'name_latin' => 'Catur', 'url' => 'villas/catur'],
     ['slug' => 'batur', 'type' => '静谧别墅', 'name_cn' => '巴图尔', 'name_latin' => 'Batur', 'url' => 'villas/batur'],
     ['slug' => 'seraya-a', 'type' => '无边泳池别墅', 'name_cn' => '塞拉雅', 'name_latin' => 'Seraya', 'url' => 'villas/seraya-a'],
     // ['slug' => 'seraya-b', 'type' => '疗愈别墅', 'name_cn' => '塞拉雅 B', 'name_latin' => 'Seraya B', 'url' => 'villas/seraya-b'],
