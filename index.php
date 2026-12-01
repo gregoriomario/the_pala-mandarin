@@ -129,8 +129,8 @@ $tpr_active = 'home';
             <option value="agung">阿贡别墅</option>
             <option value="batur">巴图尔别墅</option>
             <option value="catur">卡图尔别墅</option>
-            <option value="seraya-a">塞拉雅A别墅</option>
-            <option value="seraya-b">塞拉雅B别墅</option>
+            <option value="seraya-a">塞拉雅 别墅</option>
+            <!-- <option value="seraya-b">塞拉雅B别墅</option> -->
             <option value="sanghyang">桑香别墅</option>
           </select>
         </div>
