@@ -189,7 +189,8 @@ $venue_enquire = 'mailto:enquiry@thepalaubudresort.com'
                在<?php echo $venue['place_cn']; ?><br>规划您的活动
             </h2>
             <p class="pala-vn-plan__sub"><?php echo $venue['plan_sub']; ?></p>
-            <a class="pala-vn-plan__link" href="<?php echo tpr_file(TPR_FACTSHEET); ?>" download>下载场地资料</a>
+            <a class="pala-vn-plan__link" href="https://drive.google.com/file/d/1uf01zc3ptsy4hv-
+3j4EjP9sxBvR-3rTA/view?usp=drive_link" download>下载场地资料</a>
             <a class="pala-vn-plan__link" href="<?php echo $venue_enquire; ?>">立即咨询</a>
          </div>
 
@@ -206,7 +207,8 @@ $venue_enquire = 'mailto:enquiry@thepalaubudresort.com'
             </p>
          </div>
          <div class="pala-vn-bar__actions">
-            <a class="pala-vn-bar__btn" href="<?php echo tpr_file(TPR_FACTSHEET); ?>" download>场地资料</a>
+            <a class="pala-vn-bar__btn" href="https://drive.google.com/file/d/1uf01zc3ptsy4hv-
+3j4EjP9sxBvR-3rTA/view?usp=drive_link" download>场地资料</a>
             <button class="pala-vn-bar__btn pala-vn-bar__btn--solid pala-mod-open" type="button">立即咨询</button>
          </div>
       </div>
