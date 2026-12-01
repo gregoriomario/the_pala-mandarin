@@ -3004,6 +3004,11 @@ body { background: #1d2923; }
   box-shadow: 0 8px 20px rgba(0, 0, 0, .10);
   transition: gap .35s ease, padding .35s ease, box-shadow .25s ease;
   font: inherit;
+  opacity: 0.6
+}
+
+.pala-mp__point:hover{
+  opacity: 1;
 }
 
 .pala-mp__point:focus-visible {
