@@ -256,6 +256,7 @@ $tpr_active = 'villas';   // sesuaikan per halaman
               <li><svg class="pala-vp-ico" viewBox="0 0 24 24"><use href="#i-sofa"/></svg>阳光房休憩区</li>
               <li><svg class="pala-vp-ico" viewBox="0 0 24 24"><use href="#i-spa"/></svg>屋顶私人水疗（可选）</li>
               <li><svg class="pala-vp-ico" viewBox="0 0 24 24"><use href="#i-kitchen"/></svg>半开放式厨房</li>
+              <li><svg class="pala-vp-ico" viewBox="0 0 24 24"><use href="#i-dining"/></svg>可提供私人主厨服务</li>
             </ul>
 
             <div class="pala-vp-card__actions">
@@ -283,6 +284,7 @@ $tpr_active = 'villas';   // sesuaikan per halaman
               <li><svg class="pala-vp-ico" viewBox="0 0 24 24"><use href="#i-pool"/></svg>私人泳池 + 儿童泳池</li>
               <li><svg class="pala-vp-ico" viewBox="0 0 24 24"><use href="#i-kitchen"/></svg>设备齐全的厨房</li>
               <li><svg class="pala-vp-ico" viewBox="0 0 24 24"><use href="#i-bath"/></svg>浴缸</li>
+              <li><svg class="pala-vp-ico" viewBox="0 0 24 24"><use href="#i-dining"/></svg>可提供私人主厨服务</li>
             </ul>
 
             <div class="pala-vp-card__actions">
