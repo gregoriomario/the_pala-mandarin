@@ -25,10 +25,10 @@ $villa = [
     'name_cn'     => '桑香',
     'name_latin'  => 'Sanghyang',
     'tagline'     => '不只是别墅，而是家',
-    'specs'       => '4 卧室 · 1393 m² · 8 位宾客 · 3 层',
+    'specs'       => '5 卧室 · 1393 m² · 10 位宾客 · 3 层',
 
     /* PERLU DIISI — harga Villa Sanghyang */
-    'price'       => 'IDR 18,800,000',
+    'price'       => 'IDR 23,500,000',
     'price_unit'  => '/ 晚',
     'price_note'  => '门市价 · 含每日早餐',
 
