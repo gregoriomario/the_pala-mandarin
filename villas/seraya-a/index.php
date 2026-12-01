@@ -148,6 +148,7 @@ $villa_book = 'mailto:enquiry@thepalaubudresort.com'
 
    <section class="pala-vv"
       aria-label="别墅影片"
+      data-loop-src="https://thepala.id/wp-content/uploads/2026/12/Villa-Seraya-The-Pala-Villas-Ubud-360.mp4"
       data-loop-src="<?php echo tpr_file('assets/villas/' . $villa['slug'] . '/loop.mp4'); ?>"
       data-embed-url=""
       data-full-src="">

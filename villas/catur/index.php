@@ -206,6 +206,7 @@ $single  = count($groups) < 2;
      data-embed-url diisi URL player Bilibili setelah tersedia. -->
 <section class="pala-vv"
          aria-label="别墅影片"
+         data-loop-src="https://thepala.id/wp-content/uploads/2026/12/Villa-Catur-The-Pala-Villas-Ubud-360.mp4"
          data-loop-src="<?php echo tpr_file('assets/villas/' . $villa['slug'] . '/loop.mp4'); ?>"
          data-embed-url=""
          data-full-src="">
