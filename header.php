@@ -199,6 +199,7 @@ function tpr_on($k, $active) { return $k === $active ? 'active' : ''; }
       <a href="<?php echo tpr_url('villas'); ?>"   class="<?php echo tpr_on('villas',$tpr_active); ?>">别墅</a>
       <a href="<?php echo tpr_url('resort'); ?>"   class="<?php echo tpr_on('resort',$tpr_active); ?>">度假村</a>
       <a href="<?php echo tpr_url('weddings'); ?>" class="<?php echo tpr_on('wedding',$tpr_active); ?>">婚礼与活动</a>
+       <a href="<?php echo tpr_url('rates'); ?>" class="<?php echo tpr_on('rates',$tpr_active); ?>">房价</a>
     </nav>
 
     <a href="<?php echo tpr_url(); ?>" class="tpr-hdr-logo">
