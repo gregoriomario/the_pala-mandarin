@@ -17,7 +17,7 @@ $tpr_active = 'villas';
 
 $villa = [
    'slug'        => 'seraya-a',
-   'type'        => '无边泳池别墅',
+   'type'        => '河畔别墅',
    'name_cn'     => '塞拉雅',
    'name_latin'  => 'Seraya',
    'tagline'     => '静水，无尽远景',
