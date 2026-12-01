@@ -169,7 +169,7 @@ $tpr_active = 'villas';   // sesuaikan per halaman
                  width="800" height="686" loading="lazy" decoding="async">
           </a>
           <div class="pala-vp-card__body">
-            <h2 class="pala-vp-card__name">静谧别墅 · 巴图尔 Batur</h2>
+            <h2 class="pala-vp-card__name">河畔别墅 · 巴图尔 Batur</h2>
             <p class="pala-vp-card__specs">2 卧室 | 424 m² | 4 位宾客 | 3 层</p>
 
             <ul class="pala-vp-card__features">

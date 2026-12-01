@@ -19,7 +19,7 @@ $tpr_active = 'villas';
 
 $villa = [
     'slug'        => 'batur',
-    'type'        => '静谧别墅',
+    'type'        => '河畔别墅',
     'name_cn'     => '巴图尔',
     'name_latin'  => 'Batur',
     'tagline'     => '一处静止的庇护',

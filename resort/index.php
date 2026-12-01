@@ -141,7 +141,7 @@ $tpr_active = 'resort';   // sesuaikan per halaman
       </button>
 
       <button class="pala-mp__point" type="button" style="top:30%; left:65%;"
-        data-title="静谧别墅" data-subtitle="巴图尔 Batur"
+        data-title="河畔别墅" data-subtitle="巴图尔 Batur"
         data-description="2 卧室 · 424 m² · 4 位宾客 · 3 层"
         data-link="villa-batur.php" data-button="了解更多">
         <span class="pala-mp__icon"><svg viewBox="0 0 24 24"><use href="#mp-house"/></svg></span>
