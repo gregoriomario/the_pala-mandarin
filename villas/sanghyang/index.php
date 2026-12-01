@@ -21,7 +21,7 @@ $tpr_active = 'villas';
 
 $villa = [
     'slug'        => 'sanghyang',
-    'type'        => '家庭别墅',
+    'type'        => '尊尚别墅',
     'name_cn'     => '桑香',
     'name_latin'  => 'Sanghyang',
     'tagline'     => '不只是别墅，而是家',

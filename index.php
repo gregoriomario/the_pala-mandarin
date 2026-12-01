@@ -328,7 +328,7 @@ $tpr_active = 'home';
             <img src="<?php echo TPR_BASE; ?>/assets/home/images/card-villa-sanghyang.webp" alt="桑香别墅" width="600" height="460" loading="lazy" decoding="async">
             <div class="pala-card__overlay">
               <div>
-                <div class="pala-card__type">家庭别墅</div>
+                <div class="pala-card__type">尊尚别墅</div>
                 <h3 class="pala-card__name">桑香</h3>
                 <p class="pala-card__tagline">不只是别墅，而是家</p>
                 <p class="pala-card__specs">4 卧室 · 1393 m² · 8 位宾客 · 3 层</p>

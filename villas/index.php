@@ -245,7 +245,7 @@ $tpr_active = 'villas';   // sesuaikan per halaman
                  width="800" height="686" loading="lazy" decoding="async">
           </a>
           <div class="pala-vp-card__body">
-            <h2 class="pala-vp-card__name">家庭别墅 · 桑香 Sanghyang</h2>
+            <h2 class="pala-vp-card__name">尊尚别墅 · 桑香 Sanghyang</h2>
             <p class="pala-vp-card__specs">4 卧室 | 1393 m² | 8 位宾客 | 3 层</p>
 
             <ul class="pala-vp-card__features">

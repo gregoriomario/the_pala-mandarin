@@ -173,7 +173,7 @@ $tpr_active = 'resort';   // sesuaikan per halaman
       </button> -->
 
       <button class="pala-mp__point" type="button" style="top:75%; left:30%;"
-        data-title="家庭别墅" data-subtitle="桑香 Sanghyang"
+        data-title="尊尚别墅" data-subtitle="桑香 Sanghyang"
         data-description="5 卧室 · 1,393 m² · 10 位宾客 · 3 层"
         data-link="villa-sanghyang.php" data-button="了解更多">
         <span class="pala-mp__icon"><svg viewBox="0 0 24 24"><use href="#mp-house"/></svg></span>

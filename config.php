@@ -78,7 +78,7 @@ const TPR_VILLAS = [
     ['slug' => 'batur', 'type' => '河畔别墅', 'name_cn' => '巴图尔', 'name_latin' => 'Batur', 'url' => 'villas/batur'],
     ['slug' => 'seraya-a', 'type' => '河畔别墅', 'name_cn' => '塞拉雅', 'name_latin' => 'Seraya', 'url' => 'villas/seraya-a'],
     // ['slug' => 'seraya-b', 'type' => '疗愈别墅', 'name_cn' => '塞拉雅 B', 'name_latin' => 'Seraya B', 'url' => 'villas/seraya-b'],
-    ['slug' => 'sanghyang', 'type' => '家庭别墅', 'name_cn' => '桑香', 'name_latin' => 'Sanghyang', 'url' => 'villas/sanghyang'],
+    ['slug' => 'sanghyang', 'type' => '尊尚别墅', 'name_cn' => '桑香', 'name_latin' => 'Sanghyang', 'url' => 'villas/sanghyang'],
     ['slug' => 'agung', 'type' => '尊尚别墅', 'name_cn' => '阿贡', 'name_latin' => 'Agung', 'url' => 'villas/agung'],
 ];
 
