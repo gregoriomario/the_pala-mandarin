@@ -26,7 +26,7 @@ $villa = [
     'price_unit'  => '/ 晚',
     'price_note'  => '门市价 · 含每日早餐',
 
-    'hero'        => 'assets/villas/catur/hero.webp',
+    'hero'        => 'assets/villas/gallery/catur/catur-hero.webp',
     'hero_alt'    => '卡图尔别墅私人无边泳池',
 
     'desc'        => '卡图尔自成一个世界——森林、河流与天空在此交汇，'
