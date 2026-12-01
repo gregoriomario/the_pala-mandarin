@@ -229,9 +229,13 @@ $rt_book = 'mailto:enquiry@thepalaubudresort.com'
   .pala-rt-cta__sub { margin-top: 22px; font-size: 14px; opacity: .7; }
   .pala-rt-cta__sub a { color: inherit; }
 
+  .pala-rt__wrap {
+    max-width: 900px; 
+  }
+
   /* ---- 平板 / 手机 ---- */
   @media (max-width: 900px) {
-    .pala-rt__wrap { width: calc(100% - 48px); }
+    .pala-rt__wrap {  width: calc(100% - 48px);  }
     .pala-rt-hero { padding: 56px 0 40px; }
     .pala-rt-row { grid-template-columns: 1fr auto; padding: 20px 0; }
     .pala-rt-row__rooms { grid-column: 1; grid-row: 2; }
