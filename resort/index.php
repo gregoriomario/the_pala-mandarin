@@ -80,6 +80,9 @@ $tpr_active = 'resort';   // sesuaikan per halaman
       <g id="mp-tree" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
         <path d="M12 3 6.5 11h3L5 17h14l-4.5-6h3z"/><path d="M12 17v4"/>
       </g>
+      <g id="mp-fork" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M8 21V3M15 21V3C17.2091 3 19 4.79086 19 7V9C19 11.2091 17.2091 13 15 13M11 3V8C11 9.65685 9.65685 11 8 11C6.34315 11 5 9.65685 5 8V3" />      
+      </g>
     </defs>
   </svg>
 
@@ -110,7 +113,7 @@ $tpr_active = 'resort';   // sesuaikan per halaman
       <button class="pala-mp__point pala-mp__point--event" type="button" style="top:52%; left:42%;"
         data-title="Hura 餐厅与草坪" data-subtitle="Hura 餐厅"
         data-content="#mp-data-hura" data-link="hura-restaurant.php" data-button="查看详情">
-        <span class="pala-mp__icon"><svg viewBox="0 0 24 24"><use href="#mp-event"/></svg></span>
+        <span class="pala-mp__icon"><svg viewBox="0 0 24 24"><use href="#mp-fork"/></svg></span>
         <span class="pala-mp__label">Hura 餐厅</span>
       </button>
 
@@ -171,10 +174,10 @@ $tpr_active = 'resort';   // sesuaikan per halaman
 
       <button class="pala-mp__point" type="button" style="top:75%; left:30%;"
         data-title="家庭别墅" data-subtitle="桑香 Sanghyang"
-        data-description="4 卧室 · 1,393 m² · 8 位宾客 · 3 层"
+        data-description="5 卧室 · 1,393 m² · 10 位宾客 · 3 层"
         data-link="villa-sanghyang.php" data-button="了解更多">
         <span class="pala-mp__icon"><svg viewBox="0 0 24 24"><use href="#mp-house"/></svg></span>
-        <span class="pala-mp__label">桑香别墅 · 4 卧</span>
+        <span class="pala-mp__label">桑香别墅 · 5 卧</span>
       </button>
 
       <!-- ===== 自然景观 ===== -->
