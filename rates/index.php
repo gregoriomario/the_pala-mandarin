@@ -287,7 +287,7 @@ $rt_book = 'mailto:enquiry@thepalaubudresort.com'
         <div class="pala-rt-head">
           <div>
             <h2 class="pala-rt-h2" id="rt-villas">别墅住宿</h2>
-            <p class="pala-rt-sub">每晚价格 · 印尼盾 · 共 16 间客房 · 整座庄园</p>
+            <p class="pala-rt-sub">每晚价格 · 印尼盾 · 共 15 间客房 · 整座庄园</p>
           </div>
           <a class="pala-rt-link" href="<?php echo tpr_url('resort'); ?>">了解度假村 →</a>
         </div>
