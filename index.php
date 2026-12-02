@@ -27,7 +27,7 @@ $tpr_active = 'home';
   <section
     class="pala-hero"
     aria-label="帕拉乌布度假村预订"
-    data-video-src="https://thepala.id/wp-content/uploads/2025/12/Natural-Setting.mp4"
+    data-video-src="https://thepala.id/wp-content/uploads/2026/12/The-Pala-Ubud-Untouched-Nature-Tranquility-by-the-Pakerisan-River-Short.mp4"
     data-poster-src="<?php echo TPR_BASE; ?>/assets/images/hero-poster.webp"
   >
     <div class="pala-hero__media" aria-hidden="true">
