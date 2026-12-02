@@ -7572,6 +7572,13 @@ a.pala-cm__item:focus-visible { outline: 2px solid #cdb88a; outline-offset: 3px;
   overflow-wrap: anywhere;
 }
 
+.hide-mobile{
+  display:block;
+}
+.hide-desktop{
+  display: none;
+}
+
 /* ---------------- Responsif ---------------- */
 @media (max-width: 1100px) {
   .pala-cm__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
@@ -7586,13 +7593,20 @@ a.pala-cm__item:focus-visible { outline: 2px solid #cdb88a; outline-offset: 3px;
 
   /* Kartu alamat pindah ke bawah peta — di layar sempit,
      menutupi peta membuat lokasinya tidak terlihat sama sekali */
-  .pala-cm__map { border-radius: 4px 4px 0 0; margin-bottom: 0; }
+  .pala-cm__map { border-radius: 4px 4px 0 0; margin-bottom: 0; margin-bottom: 2em; }
   .pala-cm__card {
     position: static;
     width: 100%;
-    margin-bottom: 2rem;
+    /* margin-bottom: 2rem; */
     border-radius: 0 0 4px 4px;
     box-shadow: none;
+  }
+
+  .hide-mobile{
+    display:none;
+  }
+  .hide-desktop{
+    display:block;
   }
 
   .pala-cm__grid { grid-template-columns: 1fr; gap: 14px; }

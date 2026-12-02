@@ -68,10 +68,17 @@ $tpr_active = 'contact';   // sesuaikan per halaman
 
     <!-- ---------- Peta ---------- -->
     <div class="pala-cm__map">
-      <img src="<?php echo TPR_BASE; ?>/assets/contact/images/map.webp"
+      <!-- <img src="<?php echo TPR_BASE; ?>/assets/contact/images/map.webp"
            alt="帕拉乌布度假村位置图 · 巴厘岛乌布 Jl. Kelusu"
-           width="1600" height="700" loading="lazy" decoding="async">
+           width="1600" height="700" loading="lazy" decoding="async"> -->
 
+      <div class="hide-mobile">
+        <iframe src="https://ditu.amap.com/ssr/embed/place?name=%E5%B8%95%E6%8B%89%E4%B9%8C%E5%B8%83%E5%BA%A6%E5%81%87%E6%9D%91&amp;lng=115.3016055&amp;lat=-8.509576&amp;zoom=16&amp;source=poi_detail&amp;platform=pc" width="1600" height="700" style="border:0" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+      </div>
+      <div class="hide-desktop">
+          <iframe src="https://ditu.amap.com/ssr/embed/place?name=%E5%B8%95%E6%8B%89%E4%B9%8C%E5%B8%83%E5%BA%A6%E5%81%87%E6%9D%91&amp;lng=115.3016055&amp;lat=-8.509576&amp;zoom=16&amp;source=poi_detail&amp;platform=pc" width="600" height="450" style="border:0" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+      </div>
+      
       <div class="pala-cm__card">
         <p class="pala-cm__card-name">帕拉乌布度假村</p>
         <p class="pala-cm__card-addr">
@@ -104,7 +111,7 @@ $tpr_active = 'contact';   // sesuaikan per halaman
 
         <p class="pala-cm__copied" data-copy-notice hidden></p>
       </div>
-    </div>
+    </.div>
 
     <!-- ---------- Kartu kontak ---------- -->
     <div class="pala-cm__grid">
