@@ -514,5 +514,7 @@ $tpr_active = 'hura';   // sesuaikan per halaman
  <?php require TPR_ROOT . '/footer.php'; ?>
 
 <script src="<?php echo tpr_asset('js/script.js'); ?>"></script>
+
+
 </body>
 </html>

@@ -148,4 +148,5 @@ if (!defined('TPR_BASE')) { require $_SERVER['DOCUMENT_ROOT'] . '/cn/config.php'
     </div>
 
   </div>
+  <script src="<?php echo tpr_asset('js/language.js'); ?>"></script>
 </footer>

@@ -185,7 +185,7 @@ function tpr_on($k, $active) { return $k === $active ? 'active' : ''; }
     font-size: 12px;
     width: fit-content;
   }
-  .lang-toggle button {
+  .lang-toggle a {
     border: 0;
     background: none;
     color: #444;
@@ -194,8 +194,9 @@ function tpr_on($k, $active) { return $k === $active ? 'active' : ''; }
     padding: 6px 14px;
     border-radius: 999px;
     cursor: pointer;
+    text-decoration: none;
   }
-  .lang-toggle button[aria-pressed="true"] {
+  .lang-toggle a[aria-current="true"] {
     background: #043323;
     color: #fff;
   }
@@ -235,8 +236,8 @@ function tpr_on($k, $active) { return $k === $active ? 'active' : ''; }
 
     <div class="tpr-hdr-start">
       <div class="lang-toggle mobile" role="group" aria-label="Language">
-        <button type="button" data-lang="en" aria-pressed="false">EN</button>
-        <button type="button" data-lang="zh-CN" aria-pressed="true" lang="zh-CN">中文</button>
+        <a id="lang-en" href="/" hreflang="en">EN</a>
+        <a id="lang-cn" href="/cn/" hreflang="zh-CN" lang="zh-CN">中文</a>
       </div>
     </div>
 
