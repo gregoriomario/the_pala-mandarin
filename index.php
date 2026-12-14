@@ -230,18 +230,17 @@ $tpr_active = 'home';
 
   <div class="pala-villas__inner">
 
-    <p class="pala-villas__eyebrow">我们的别墅</p>
+    <p class="pala-villas__eyebrow">别墅</p>
     <h2 class="pala-villas__title" id="pala-villas-title">静谧之乐</h2>
 
     <div class="pala-villas__grid">
       <div class="pala-villas__meta">
-        六栋私人别墅<br>坐落于乌布圣河帕克里桑之上
+        五栋私人别墅，<br>俯临乌布 Pakerisan 圣河
       </div>
 
       <div class="pala-villas__content">
         <p>
-          不受打扰地思考，不慌不忙地行动，与所爱之人相伴，温柔地回到自己。
-          我们相信，最有意义的奢华并非环绕你的事物，而是它让你感受到什么。
+          静心思考，从容行走，与所爱之人相伴，温柔地回归自我。我们相信真正的奢华，不是周边的陈设，而是它带给您的感受。
         </p>
         <a href="<?php echo tpr_url('villas'); ?>" class="pala-villas__cta">了解更多</a>
       </div>
@@ -270,23 +269,23 @@ $tpr_active = 'home';
             <div class="pala-card__overlay">
               <div>
                 <div class="pala-card__type">河畔别墅</div>
-                <h3 class="pala-card__name">卡图尔</h3>
-                <p class="pala-card__tagline">二人的私密之所</p>
-                <p class="pala-card__specs">1 卧室 · 272 m² · 2 位宾客 · 2 层</p>
+                <h3 class="pala-card__name">Catur</h3>
+                <p class="pala-card__tagline">一方天地，二人时光</p>
+                <p class="pala-card__specs">1 卧 · 272 m² · 可住 2 人 · 2 层</p>
               </div>
             </div>
           </a>
         </div>
 
          <div class="pala-villas__slide">
-          <a href="<?php echo tpr_url('villas/catur'); ?>" class="pala-card">
+          <a href="<?php echo tpr_url('villas/batur'); ?>" class="pala-card">
             <img src="<?php echo TPR_BASE; ?>/assets/home/images/card-villa-batur.jpg" alt="卡图尔别墅" width="600" height="460" loading="lazy" decoding="async">
             <div class="pala-card__overlay">
               <div>
-                <div class="pala-card__type">蜜月别墅</div>
-                <h3 class="pala-card__name">卡图尔</h3>
-                <p class="pala-card__tagline">二人的私密之所</p>
-                <p class="pala-card__specs">2 卧室 · 424 m² · 4 位宾客 · 3 层</p>
+                <div class="pala-card__type">河畔别墅</div>
+                <h3 class="pala-card__name">Batur</h3>
+                <p class="pala-card__tagline">静谧栖居，身心归所</p>
+                <p class="pala-card__specs">2 卧 · 424 m² · 可住 4 人 · 3 层</p>
               </div>
             </div>
           </a>
@@ -299,9 +298,9 @@ $tpr_active = 'home';
             <div class="pala-card__overlay">
               <div>
                 <div class="pala-card__type">河畔别墅</div>
-                <h3 class="pala-card__name">塞拉雅</h3>
-                <p class="pala-card__tagline">静水，无尽远景</p>
-                <p class="pala-card__specs">2 卧室 · 284 m² · 4 位宾客 · 1 层</p>
+                <h3 class="pala-card__name">Seraya</h3>
+                <p class="pala-card__tagline">水天无际，心自悠然</p>
+                <p class="pala-card__specs">2 卧 · 284 m² · 可住 4 人 · 1 层</p>
               </div>
             </div>
           </a>
@@ -326,10 +325,10 @@ $tpr_active = 'home';
             <img src="<?php echo TPR_BASE; ?>/assets/home/images/card-villa-sanghyang.webp" alt="桑香别墅" width="600" height="460" loading="lazy" decoding="async">
             <div class="pala-card__overlay">
               <div>
-                <div class="pala-card__type">尊尚别墅</div>
-                <h3 class="pala-card__name">桑香</h3>
-                <p class="pala-card__tagline">不只是别墅，而是家</p>
-                <p class="pala-card__specs">4 卧室 · 1393 m² · 8 位宾客 · 3 层</p>
+                <div class="pala-card__type">私享宅邸</div>
+                <h3 class="pala-card__name">Sanghyang</h3>
+                <p class="pala-card__tagline">身在远方，亦如归家</p>
+                <p class="pala-card__specs">5 卧 · 1393 m² · 可住 10 人 · 3 层</p>
               </div>
             </div>
           </a>
@@ -340,10 +339,10 @@ $tpr_active = 'home';
             <img src="<?php echo TPR_BASE; ?>/assets/home/images/card-villa-agung.webp" alt="阿贡别墅" width="600" height="460" loading="lazy" decoding="async">
             <div class="pala-card__overlay">
               <div>
-                <div class="pala-card__type">尊尚别墅</div>
-                <h3 class="pala-card__name">阿贡</h3>
-                <p class="pala-card__tagline">盛大庆典，私密举行</p>
-                <p class="pala-card__specs">5 卧室 · 2092 m² · 10 位宾客 · 2 层</p>
+                <div class="pala-card__type">私享宅邸</div>
+                <h3 class="pala-card__name">Agung</h3>
+                <p class="pala-card__tagline">盛大欢聚，私享于此</p>
+                <p class="pala-card__specs">5 卧 · 2092 m² · 可住 10 人 · 2 层</p>
               </div>
             </div>
           </a>
