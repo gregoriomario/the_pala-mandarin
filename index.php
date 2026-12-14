@@ -384,12 +384,11 @@ $tpr_active = 'home';
       <h2 class="pala-events__title" id="pala-events-title">值得相聚的日子</h2>
 
       <div class="pala-events__meta">
-        <p>私密 · 不受打扰 · 用心相待</p>
+        <p>私密，无扰，温情相待。</p>
       </div>
 
       <p class="pala-events__body">
-        一座完整包场的私人庄园：空间开阔，服务团队精简而周到，
-        大门在您的宾客身后静静合上，只留下属于你们的时光。
+        隐于自然深处的私人庄园，宽绰的空间容纳自在时光，悉心的照料始终恰到好处。门扉轻合，一方天地，自此独享
       </p>
 
       <div class="pala-events__links">
