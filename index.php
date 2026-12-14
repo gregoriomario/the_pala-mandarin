@@ -416,21 +416,21 @@ $tpr_active = 'home';
       <p class="pala-hura__eyebrow">Hura 餐厅</p>
 
       <h2 class="pala-hura__title" id="pala-hura-title">
-        家常滋味
+        家常滋味,
         <span>温暖人心</span>
       </h2>
 
       <div class="pala-hura__divider"></div>
 
-      <p class="pala-hura__subtitle">本地种植 · 简单烹调 · 慢慢品尝</p>
+      <p class="pala-hura__subtitle">取自一方土地，烹其天然本味，享一席悠然时光。</p>
 
       <p class="pala-hura__text">
-        Hura 不是需要盛装赴约的餐厅——它更像是一个你会不自觉地每天清晨、每个傍晚都想回来的地方。
-        食物本就如此：它记录着人们从何而来、这片土地给予了什么，以及一种文化如何选择滋养自己。
-        这里的烹调不慌不忙，也不刻意雕琢，因为我们相信食物不是一场活动，而是一种节奏——
-        日常生活里安静的脉搏。它比任何言语都更能告诉你：你身处一个真实的地方，而且，欢迎你留下。
+        Hura 并非一间需要盛装赴约的餐厅。它更像是一个让人不经意间反复归来的地方，晨起时，暮色里，一切自然而然。食物向来如此，承载着人们的来处、土地的馈赠，以及一方水土滋养生命的方式。
       </p>
-
+      
+      <p class="pala-hura__text">
+        这里的烹饪不事雕琢，尊重本地家常原有的风味。我们始终相信，饮食并非一场刻意安排的盛事，而是生活本身的节律，是日常中的脉动。一餐一食之间，感受脚下真实的土地，体会当地生活的温度。在这里，您无需匆忙，尽可安心停留。
+      </p>
       <a href="<?php echo tpr_url('hura-restaurant'); ?>" class="pala-hura__cta">预订餐位</a>
 
     </div>
