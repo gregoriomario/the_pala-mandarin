@@ -203,7 +203,7 @@ function tpr_on($k, $active) { return $k === $active ? 'active' : ''; }
     </nav>
 
     <a href="<?php echo tpr_url(); ?>" class="tpr-hdr-logo">
-      <img src="<?php echo tpr_file('assets/website-logo.png'); ?>" alt="The Pala Ubud 帕拉乌布">
+      <img src="<?php echo tpr_file('assets/website-logo.png'); ?>" alt="The Pala Ubud">
     </a>
 
     <nav class="tpr-hdr-nav tpr-hdr-nav--right">

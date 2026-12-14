@@ -99,7 +99,7 @@ if (!defined('TPR_BASE')) { require $_SERVER['DOCUMENT_ROOT'] . '/cn/config.php'
 
       <div class="tpr-ftr-logo">
         <a href="<?php echo tpr_url(); ?>">
-          <img src="<?php echo tpr_file('assets/website-logo.png'); ?>" alt="The Pala Ubud 帕拉乌布">
+          <img src="<?php echo tpr_file('assets/website-logo.png'); ?>" alt="The Pala Ubud">
         </a>
       </div>
 
