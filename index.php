@@ -396,13 +396,13 @@ $tpr_active = 'home';
       </p>
 
       <div class="pala-events__links">
-        <a href="<?php echo tpr_url('weddings'); ?>">婚礼</a>
-        <a href="<?php echo tpr_url('weddings'); ?>">家庭聚会</a>
-        <a href="<?php echo tpr_url('weddings'); ?>">静修与疗愈</a>
-        <a href="<?php echo tpr_url('weddings'); ?>">企业活动</a>
+        <a href="<?php echo tpr_url('wedding-events'); ?>">婚礼</a>
+        <a href="<?php echo tpr_url('wedding-events'); ?>">家庭聚会</a>
+        <a href="<?php echo tpr_url('wedding-events'); ?>">静修与疗愈</a>
+        <a href="<?php echo tpr_url('wedding-events'); ?>">企业活动</a>
       </div>
 
-      <a href="<?php echo tpr_url('weddings'); ?>" class="pala-events__cta">筹划您的活动</a>
+      <a href="<?php echo tpr_url('wedding-events'); ?>" class="pala-events__cta">筹划您的活动</a>
 
     </div>
 

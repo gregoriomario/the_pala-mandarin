@@ -485,7 +485,7 @@ $tpr_active = 'resort';   // sesuaikan per halaman
     <p class="pala-sb__title">寻得静谧之乐，不妨多留几日。</p>
     <p class="pala-sb__sub">
       正在筹划庆典？
-      <a href="<?php echo tpr_url('weddings'); ?>">查看婚礼与活动 →</a>
+      <a href="<?php echo tpr_url('wedding-events'); ?>">查看婚礼与活动 →</a>
     </p>
   </div>
 

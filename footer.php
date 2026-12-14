@@ -120,7 +120,7 @@ if (!defined('TPR_BASE')) { require $_SERVER['DOCUMENT_ROOT'] . '/cn/config.php'
         <ul>
           <li><a href="<?php echo tpr_url('villas'); ?>">别墅</a></li>
           <li><a href="<?php echo tpr_url('the-resort'); ?>">度假酒店</a></li>
-          <li><a href="<?php echo tpr_url('weddings'); ?>">婚礼与活动</a></li>
+          <li><a href="<?php echo tpr_url('wedding-events'); ?>">婚礼与活动</a></li>
           <li><a href="<?php echo tpr_url('dining'); ?>">Hura 餐厅</a></li>
           <li><a href="<?php echo tpr_url('experiences'); ?>">体验</a></li>
           <li><a href="<?php echo tpr_url('contact'); ?>">联系我们</a></li>

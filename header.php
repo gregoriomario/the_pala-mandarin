@@ -244,7 +244,7 @@ function tpr_on($k, $active) { return $k === $active ? 'active' : ''; }
     <nav class="tpr-hdr-nav tpr-hdr-nav--left">
       <a href="<?php echo tpr_url('villas'); ?>"   class="<?php echo tpr_on('villas',$tpr_active); ?>">别墅</a>
       <a href="<?php echo tpr_url('the-resort'); ?>"   class="<?php echo tpr_on('the-resort',$tpr_active); ?>">度假村</a>
-      <a href="<?php echo tpr_url('weddings'); ?>" class="<?php echo tpr_on('wedding',$tpr_active); ?>">婚礼与活动</a>
+      <a href="<?php echo tpr_url('wedding-events'); ?>" class="<?php echo tpr_on('wedding',$tpr_active); ?>">婚礼与活动</a>
        <a href="<?php echo tpr_url('rates'); ?>" class="<?php echo tpr_on('rates',$tpr_active); ?>">房价</a>
     </nav>
 
@@ -274,7 +274,7 @@ function tpr_on($k, $active) { return $k === $active ? 'active' : ''; }
          onclick="if(event.target.tagName==='A'){this.closest('.tpr-hdr').classList.remove('menu-open');}">
       <a href="<?php echo tpr_url('villas'); ?>">别墅</a>
       <a href="<?php echo tpr_url('the-resort'); ?>">度假酒店</a>
-      <a href="<?php echo tpr_url('weddings'); ?>">婚礼与活动</a>
+      <a href="<?php echo tpr_url('wedding-events'); ?>">婚礼与活动</a>
       <a href="<?php echo tpr_url('rates'); ?>">价格</a>
       <a href="<?php echo tpr_url('dining'); ?>">Hura 餐厅</a>
       <a href="<?php echo tpr_url('experiences'); ?>">体验</a>

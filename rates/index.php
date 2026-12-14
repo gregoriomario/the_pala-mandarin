@@ -329,7 +329,7 @@ $rt_book = 'mailto:enquiry@thepalaubudresort.com'
             <h2 class="pala-rt-h2" id="rt-venues">活动场地费</h2>
             <p class="pala-rt-sub">每场活动 · 印尼盾 · 4 处场地 · 整座庄园</p>
           </div>
-          <a class="pala-rt-link" href="<?php echo tpr_url('weddings'); ?>">查看婚礼与活动 →</a>
+          <a class="pala-rt-link" href="<?php echo tpr_url('wedding-events'); ?>">查看婚礼与活动 →</a>
         </div>
 
         <table class="pala-rt-table">
