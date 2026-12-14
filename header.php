@@ -109,6 +109,12 @@ function tpr_on($k, $active) { return $k === $active ? 'active' : ''; }
 .tpr-hdr-nav--left  { justify-self: end;   margin-right: var(--logo-gap); }
 .tpr-hdr-nav--right { justify-self: start; margin-left:  var(--logo-gap); }
 
+.tpr-hdr-start {
+  position: absolute; left: 40px; top: 50%;
+  transform: translateY(-50%);
+  display: flex; align-items: center; gap: 20px;
+}
+
 .tpr-hdr-end {
   position: absolute; right: 40px; top: 50%;
   transform: translateY(-50%);
@@ -170,6 +176,31 @@ function tpr_on($k, $active) { return $k === $active ? 'active' : ''; }
   border-bottom: none;
 }
 
+/* .lang-toggle.mobile { display: none;} */
+  .lang-toggle {
+    display: inline-flex;
+    padding: 3px;
+    border: 1px solid #ccc;
+    border-radius: 999px;
+    font-size: 12px;
+    width: fit-content;
+  }
+  .lang-toggle button {
+    border: 0;
+    background: none;
+    color: #444;
+    font: inherit;
+    font-size: 8px;
+    padding: 6px 14px;
+    border-radius: 999px;
+    cursor: pointer;
+  }
+  .lang-toggle button[aria-pressed="true"] {
+    background: #043323;
+    color: #fff;
+  }
+
+
 /* Responsif */
 @media (max-width: 1400px) { .tpr-hdr-inner { --logo-gap: 36px; } }
 
@@ -178,6 +209,7 @@ function tpr_on($k, $active) { return $k === $active ? 'active' : ''; }
   .tpr-hdr-nav { gap: 22px; }
   .tpr-hdr-nav a { font-size: 15px; }
   .tpr-hdr-book { padding: 10px 22px; font-size: 15px; }
+  .tpr-hdr-start { left: 28px; }
   .tpr-hdr-end { right: 28px; }
 }
 
@@ -187,13 +219,26 @@ function tpr_on($k, $active) { return $k === $active ? 'active' : ''; }
   .tpr-hdr-logo { grid-column: 2; }
   .tpr-hdr-logo img { height: 46px; }
   .tpr-hdr-book { display: none; }
+  .tpr-hdr-start { left: 24px; }
   .tpr-hdr-end { right: 24px; }
   .tpr-hdr-burger { display: block; }
+  /* .lang-toggle.mobile{  display: block; } */
 }
+
+
+
+
 </style>
 
 <header class="tpr-hdr">
   <div class="tpr-hdr-inner">
+
+    <div class="tpr-hdr-start">
+      <div class="lang-toggle mobile" role="group" aria-label="Language">
+        <button type="button" data-lang="en" aria-pressed="false">EN</button>
+        <button type="button" data-lang="zh-CN" aria-pressed="true" lang="zh-CN">中文</button>
+      </div>
+    </div>
 
     <nav class="tpr-hdr-nav tpr-hdr-nav--left">
       <a href="<?php echo tpr_url('villas'); ?>"   class="<?php echo tpr_on('villas',$tpr_active); ?>">别墅</a>
