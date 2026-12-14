@@ -435,7 +435,7 @@ $tpr_active = 'home';
         日常生活里安静的脉搏。它比任何言语都更能告诉你：你身处一个真实的地方，而且，欢迎你留下。
       </p>
 
-      <a href="<?php echo tpr_url('dining'); ?>" class="pala-hura__cta">预订餐位</a>
+      <a href="<?php echo tpr_url('hura-restaurant'); ?>" class="pala-hura__cta">预订餐位</a>
 
     </div>
   </div>

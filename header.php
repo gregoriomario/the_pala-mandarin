@@ -253,7 +253,7 @@ function tpr_on($k, $active) { return $k === $active ? 'active' : ''; }
     </a>
 
     <nav class="tpr-hdr-nav tpr-hdr-nav--right">
-      <a href="<?php echo tpr_url('dining'); ?>"      class="<?php echo tpr_on('hura',$tpr_active); ?>">Hura 餐厅</a>
+      <a href="<?php echo tpr_url('hura-restaurant'); ?>"      class="<?php echo tpr_on('hura',$tpr_active); ?>">Hura 餐厅</a>
       <a href="<?php echo tpr_url('experiences'); ?>" class="<?php echo tpr_on('experiences',$tpr_active); ?>">体验</a>
       <a href="<?php echo tpr_url('contact'); ?>"     class="<?php echo tpr_on('contact',$tpr_active); ?>">联系我们</a>
     </nav>
@@ -276,7 +276,7 @@ function tpr_on($k, $active) { return $k === $active ? 'active' : ''; }
       <a href="<?php echo tpr_url('the-resort'); ?>">度假酒店</a>
       <a href="<?php echo tpr_url('wedding-events'); ?>">婚礼与活动</a>
       <a href="<?php echo tpr_url('rates'); ?>">价格</a>
-      <a href="<?php echo tpr_url('dining'); ?>">Hura 餐厅</a>
+      <a href="<?php echo tpr_url('hura-restaurant'); ?>">Hura 餐厅</a>
       <a href="<?php echo tpr_url('experiences'); ?>">体验</a>
       <a href="<?php echo tpr_url('contact'); ?>">联系我们</a>
       <a href="<?php echo TPR_BOOK_URL; ?>" class="tpr-hdr-mobile-book">咨询预订</a>
