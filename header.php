@@ -227,13 +227,13 @@ function tpr_on($k, $active) { return $k === $active ? 'active' : ''; }
     <div class="tpr-hdr-mobile-inner"
          onclick="if(event.target.tagName==='A'){this.closest('.tpr-hdr').classList.remove('menu-open');}">
       <a href="<?php echo tpr_url('villas'); ?>">别墅</a>
-      <a href="<?php echo tpr_url('resort'); ?>">度假村</a>
+      <a href="<?php echo tpr_url('resort'); ?>">度假酒店</a>
       <a href="<?php echo tpr_url('weddings'); ?>">婚礼与活动</a>
-      <a href="<?php echo tpr_url('rates'); ?>">房价</a>
+      <a href="<?php echo tpr_url('rates'); ?>">价格</a>
       <a href="<?php echo tpr_url('dining'); ?>">Hura 餐厅</a>
       <a href="<?php echo tpr_url('experiences'); ?>">体验</a>
       <a href="<?php echo tpr_url('contact'); ?>">联系我们</a>
-      <a href="<?php echo TPR_BOOK_URL; ?>" class="tpr-hdr-mobile-book">立即预订</a>
+      <a href="<?php echo TPR_BOOK_URL; ?>" class="tpr-hdr-mobile-book">咨询预订</a>
     </div>
   </nav>
 </header>
