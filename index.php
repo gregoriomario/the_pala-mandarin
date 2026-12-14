@@ -156,21 +156,19 @@ $tpr_active = 'home';
 
     <div class="pala-welcome__head">
       <p class="pala-welcome__eyebrow">欢迎来到</p>
-      <h2 class="pala-welcome__title" id="pala-welcome-title">帕拉乌布度假村</h2>
+      <h2 class="pala-welcome__title" id="pala-welcome-title">The Pala Ubud Resort</h2>
       <p class="pala-welcome__location">印度尼西亚 · 巴厘岛</p>
     </div>
 
     <div class="pala-welcome__body">
       <p>
-        在这个鲜少停歇的世界里，我们创造了帕拉乌布——一处可以停下、呼吸、安然自处的地方。
-        四周是稻田、帕克里桑河与森林山谷，邀请您暂别日常的匆忙，重新发现静谧之乐。
+        在这个鲜少停歇的世界里，我们创造了 The Pala Ubud，一处让人停步、呼吸、安然放松的地方。稻田、Pakerisan 河与林木葱郁的山谷环绕四周，邀您暂离日常的奔忙，静享其乐。
       </p>
       <p>
-        由创办人与巴厘岛知名建筑师 Popo Danes 共同构想，六栋别墅构成一处精致而不张扬的庇护所，
-        现代舒适与自然节奏在此交汇。专为家庭、情侣与寻求宁静的小型团体而设。
+        五栋别墅由创始人与巴厘岛知名建筑师 Popo Danes 共同构想，精致而不张扬；现代起居的舒适，与自然从容的生活节奏在此相容。为家庭、伴侣，以及寻求宁静的三五好友而设。
       </p>
       <p>
-        帕拉乌布静立于距离乌布文化中心仅 15 分钟车程之处。
+        The Pala Ubud 静居一隅，距乌布文化中心仅 15 分钟车程。
       </p>
     </div>
 
@@ -184,39 +182,39 @@ $tpr_active = 'home';
                Ganti angka koordinat/nama kalau sudah punya POI resmi di Amap. -->
           <a href="https://uri.amap.com/marker?position=115.3016055,-8.509576&name=帕拉乌布度假村"
              target="_blank" rel="noopener">
-            印度尼西亚 巴厘岛 吉安雅县 塔曼西林<br>
-            Jl. Kelusu, Pejeng Kelod, Bali 80552
+            Jl. Kelusu, Pejeng Kelod, Kec. Tampaksiring, <br>
+            Kabupaten Gianyar, Bali 80552
           </a>
         </p>
       </div>
 
       <div class="pala-contact__item pala-contact__wechat">
-        <h4 class="pala-contact__label">电话 / 微信</h4>
+        <h4 class="pala-contact__label">电话 / WhatsApp</h4>
         <p>
           <span class="pala-contact__qr">
             <img src="<?php echo TPR_BASE; ?>/assets/images/wechat-qr.jpg" alt="微信二维码" loading="lazy">
           </span>
           <a href="tel:+628113888565">+62 811-3888-565</a>
-          <span class="pala-contact__sub">微信号：Pala Ubud</span>
+          <!-- <span class="pala-contact__sub">微信号：Pala Ubud</span> -->
         </p>
       </div>
 
       <div class="pala-contact__item">
         <h4 class="pala-contact__label">邮箱</h4>
         <p>
-          <a href="mailto:enquiry@thepalaubudresort.com?subject=%E9%A2%84%E8%AE%A2%E5%92%A8%E8%AF%A2%20%C2%B7%20%E5%B8%95%E6%8B%89%E4%B9%8C%E5%B8%83%E5%BA%A6%E5%81%87%E6%9D%91&body=%E6%82%A8%E5%A5%BD%EF%BC%8C%E6%88%91%E6%83%B3%E5%92%A8%E8%AF%A2%E4%BB%A5%E4%B8%8B%E9%A2%84%E8%AE%A2%EF%BC%9A%0D%0A%0D%0A%E5%85%A5%E4%BD%8F%E6%97%A5%E6%9C%9F%EF%BC%9A%0D%0A%E9%80%80%E6%88%BF%E6%97%A5%E6%9C%9F%EF%BC%9A%0D%0A%E5%85%A5%E4%BD%8F%E4%BA%BA%E6%95%B0%EF%BC%9A%0D%0A%E6%84%8F%E5%90%91%E5%88%AB%E5%A2%85%EF%BC%9A%0D%0A%E5%BE%AE%E4%BF%A1%E5%8F%B7%20%2F%20%E7%94%B5%E8%AF%9D%EF%BC%9A%0D%0A%0D%0A%E5%85%B6%E4%BB%96%E9%9C%80%E6%B1%82%EF%BC%9A%0D%0A">enquiry@thepalaubudresort.com</a>
+          <a href="<?php echo TPR_BOOK_URL; ?>">enquiry@thepalaubudresort.com</a>
         </p>
       </div>
 
       <div class="pala-contact__item">
-        <h4 class="pala-contact__label">度假村简介</h4>
+        <h4 class="pala-contact__label">相关资料</h4>
         <p>
           <!-- Nama file jangan pakai kurung penuh 【】 — akan jadi %E3%80%90
                di URL dan sering bermasalah di browser dalam aplikasi WeChat. -->
           <a href="<?php echo tpr_file(TPR_FACTSHEET); ?>" target="_blank" rel="noopener">
-            下载 PDF
+            下载
           </a>
-          <span class="pala-contact__sub">约 2 MB</span>
+          <!-- <span class="pala-contact__sub">约 2 MB</span> -->
         </p>
       </div>
 
