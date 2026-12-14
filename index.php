@@ -427,7 +427,7 @@ $tpr_active = 'home';
       <p class="pala-hura__text">
         Hura 并非一间需要盛装赴约的餐厅。它更像是一个让人不经意间反复归来的地方，晨起时，暮色里，一切自然而然。食物向来如此，承载着人们的来处、土地的馈赠，以及一方水土滋养生命的方式。
       </p>
-      
+
       <p class="pala-hura__text">
         这里的烹饪不事雕琢，尊重本地家常原有的风味。我们始终相信，饮食并非一场刻意安排的盛事，而是生活本身的节律，是日常中的脉动。一餐一食之间，感受脚下真实的土地，体会当地生活的温度。在这里，您无需匆忙，尽可安心停留。
       </p>
@@ -456,9 +456,11 @@ $tpr_active = 'home';
       <p class="pala-beyond__eyebrow">体验</p>
 
       <h2 class="pala-beyond__title" id="pala-beyond-title">
-        <span class="pala-beyond__line pala-beyond__line--1">乌布之外</span>
-        <span class="pala-beyond__line pala-beyond__line--2">往北</span>
-        <span class="pala-beyond__line pala-beyond__line--3">往东</span>
+        <span class="pala-beyond__line pala-beyond__line--1">走出乌布</span>
+        <br>
+        <span class="pala-beyond__line pala-beyond__line--2">向北</span>
+        <br>
+        <span class="pala-beyond__line pala-beyond__line--3">向东</span>
       </h2>
 
       <div class="pala-beyond__rule"></div>
@@ -466,8 +468,7 @@ $tpr_active = 'home';
       <p class="pala-beyond__subtitle">被时光留住的巴厘岛</p>
 
       <p class="pala-beyond__body">
-        巴厘岛的北部与东部有着另一种节奏：庙宇仍被细心照料，仪式仍在举行，
-        地貌也依旧保留着真正古老的模样。巴厘文化在这里成形，也在这里静静延续。
+        巴厘岛的北部与东部，有着另一种步调：庙宇仍有人照料，仪式依旧举行，山川大地仍保留着古老的轮廓。巴厘文化在这里成形，也在这里静静延续。
       </p>
 
       <a href="<?php echo tpr_url('experiences'); ?>" class="pala-beyond__cta">探索体验</a>
@@ -482,7 +483,7 @@ $tpr_active = 'home';
              width="800" height="600" loading="lazy" decoding="async">
         <figcaption class="pala-beyond__info">
           <span class="pala-beyond__region">巴厘岛北部</span>
-          <span class="pala-beyond__place">佩内格利普兰村</span>
+          <span class="pala-beyond__place">Penglipuran 古村</span>
         </figcaption>
       </figure>
 
@@ -490,8 +491,8 @@ $tpr_active = 'home';
         <img src="<?php echo TPR_BASE; ?>/assets/home/images/card-experience-2.jpg" alt="古农卡威石窟寺"
              width="800" height="600" loading="lazy" decoding="async">
         <figcaption class="pala-beyond__info">
-          <span class="pala-beyond__region">文化古迹</span>
-          <span class="pala-beyond__place">古农卡威 · 塔曼西林</span>
+          <span class="pala-beyond__region">人文</span>
+          <span class="pala-beyond__place">Gunung Kawi 古迹 · Tampaksiring</span>
         </figcaption>
       </figure>
 
@@ -500,7 +501,7 @@ $tpr_active = 'home';
              width="800" height="600" loading="lazy" decoding="async">
         <figcaption class="pala-beyond__info">
           <span class="pala-beyond__region">日出</span>
-          <span class="pala-beyond__place">巴图尔火山日出徒步</span>
+          <span class="pala-beyond__place">Batur 火山日出</span>
         </figcaption>
       </figure>
 
@@ -509,7 +510,7 @@ $tpr_active = 'home';
              width="800" height="600" loading="lazy" decoding="async">
         <figcaption class="pala-beyond__info">
           <span class="pala-beyond__region">巴厘岛东部</span>
-          <span class="pala-beyond__place">蒂尔塔冈加水宫</span>
+          <span class="pala-beyond__place">Tirta Gangga 水宫</span>
         </figcaption>
       </figure>
 
