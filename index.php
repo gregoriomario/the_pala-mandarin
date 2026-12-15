@@ -10,8 +10,10 @@ $tpr_active = 'home';
   <title>帕拉乌布度假村 | 巴厘岛乌布私人泳池别墅</title>
   <meta name="description" content="帕拉乌布度假村位于巴厘岛乌布，六栋私人泳池别墅，农场餐饮与丛林景观。在线查询空房与房价。">
 
- <link rel="stylesheet" href="<?php echo tpr_asset('css/style.css'); ?>">
+  <link rel="stylesheet" href="<?php echo tpr_asset('css/style.css'); ?>">
   <link rel="stylesheet" href="<?php echo tpr_asset('css/section-film.css'); ?>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
 </head>
 
 <body>
@@ -46,7 +48,15 @@ $tpr_active = 'home';
       </button>
     </div>
 
-    <form class="pala-booking" data-booking-url="" novalidate>
+    
+
+    <div class="booking-wrapper">
+      <div class="booking-inside">
+        <?php require TPR_ROOT . '/booking.php'; ?>
+      </div>
+    </div>
+
+    <!-- <form class="pala-booking" data-booking-url="" novalidate>
       <div class="pala-booking__group">
         <span class="pala-booking__icon" aria-hidden="true">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
@@ -130,7 +140,6 @@ $tpr_active = 'home';
             <option value="batur">巴图尔别墅</option>
             <option value="catur">卡图尔别墅</option>
             <option value="seraya-a">塞拉雅 别墅</option>
-            <!-- <option value="seraya-b">塞拉雅B别墅</option> -->
             <option value="sanghyang">桑香别墅</option>
           </select>
         </div>
@@ -147,7 +156,7 @@ $tpr_active = 'home';
       </button>
 
       <div class="pala-booking__status" data-booking-status aria-live="polite"></div>
-    </form>
+    </form> -->
   </section>
   <!-- =================== END SECTION 1: HERO =================== -->
 
