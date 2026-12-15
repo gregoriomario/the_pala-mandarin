@@ -203,7 +203,7 @@
     function closeGuests(){ popup.classList.remove('open'); refreshOpen(); }
     function sumUp(){
       var a=0,c=0; rooms.forEach(function(r){a+=r.adults;c+=r.children;});
-      var t=a+' 成人, '+c+' 儿童'; if(rooms.length>1) t+=' \u00B7 '+rooms.length+' Rooms';
+      var t=a+' 成人, '+c+' 儿童'; if(rooms.length>1) t+=' \u00B7 '+rooms.length+' 间';
       summary.textContent=t;
     }
     function renderRooms(){
