@@ -16,6 +16,13 @@ body {
 	box-sizing: border-box;
 }
 
+.show-mobile{
+  display: none
+}
+.show-desktop{
+  display: block
+}
+
 /* ============================ BOOKING ============================ */
 .tpr-booking.is-open {
 	z-index: 100;
@@ -13579,6 +13586,12 @@ a.pala-cm__item:focus-visible {
    ========================================================= */
 
 @media (max-width: 768px) {
+  .show-mobile{
+    display: block
+  }
+  .show-desktop{
+    display: none
+  }
 	.pala-vn-more__inner {
 		grid-template-columns: 1fr;
 		gap: 50px;

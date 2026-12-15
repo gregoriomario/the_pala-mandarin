@@ -50,7 +50,7 @@ $tpr_active = 'home';
 
     
 
-    <div class="booking-wrapper">
+    <div class="booking-wrapper show-desktop">
       <div class="booking-inside">
         <?php require TPR_ROOT . '/booking.php'; ?>
       </div>
@@ -162,7 +162,9 @@ $tpr_active = 'home';
 
 <section class="pala-welcome" aria-labelledby="pala-welcome-title">
   <div class="pala-welcome__inner">
-
+    <div class="show-mobile" style="margin-bottom: 40px">
+      <?php require TPR_ROOT . '/booking.php'; ?>
+    </div>
     <div class="pala-welcome__head">
       <p class="pala-welcome__eyebrow">欢迎来到</p>
       <h2 class="pala-welcome__title" id="pala-welcome-title">The Pala Ubud Resort</h2>
