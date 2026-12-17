@@ -242,7 +242,7 @@ $tpr_active = 'home';
   <div class="pala-villas__inner">
 
     <p class="pala-villas__eyebrow">别墅</p>
-    <h2 class="pala-villas__title" id="pala-villas-title">静谧之乐</h2>
+    <h2 class="pala-villas__title" id="pala-villas-title">静享其乐</h2>
 
     <div class="pala-villas__grid">
       <div class="pala-villas__meta">
