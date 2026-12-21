@@ -49,7 +49,7 @@ $tpr_active = 'villas';   // sesuaikan per halaman
         <path d="M4 12V8a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v4"/>
         <path d="M2 13a2 2 0 0 1 4 0v3h12v-3a2 2 0 0 1 4 0v5H2z"/><path d="M5 18v2M19 18v2"/>
       </g>
-      <g id="i-bed" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+      <g title="卧室" id="i-bed" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
         <path d="M3 19V7"/><path d="M3 13h18v6"/><path d="M3 13v-2a2 2 0 0 1 2-2h6v4"/>
         <circle cx="7.5" cy="10.5" r="0"/>
       </g>
@@ -143,21 +143,21 @@ $tpr_active = 'villas';   // sesuaikan per halaman
                  width="800" height="686" loading="lazy" decoding="async">
           </a>
           <div class="pala-vp-card__body">
-            <h2 class="pala-vp-card__name">河畔别墅 · 卡图尔 Catur</h2>
-            <p class="pala-vp-card__specs">1 卧室 | 272 m² | 2 位宾客 | 2 层</p>
+            <h2 class="pala-vp-card__name">河畔别墅 · Catur</h2>
+            <p class="pala-vp-card__specs">1 卧 · 272 m² · 2 层</p>
 
             <ul class="pala-vp-card__features">
-              <li><svg class="pala-vp-ico" viewBox="0 0 24 24"><use href="#i-tree"/></svg>森林与河谷景观</li>
-              <li><svg class="pala-vp-ico" viewBox="0 0 24 24"><use href="#i-shower"/></svg>室内与户外淋浴</li>
-              <li><svg class="pala-vp-ico" viewBox="0 0 24 24"><use href="#i-pool"/></svg>双人无边泳池</li>
-              <li><svg class="pala-vp-ico" viewBox="0 0 24 24"><use href="#i-dining"/></svg>烛光晚餐空间</li>
+              <li><svg class="pala-vp-ico" viewBox="0 0 24 24"><use href="#i-tree"/></svg>森林与河谷景致</li>
+              <li><svg aria-label="浴室" class="pala-vp-ico" viewBox="0 0 24 24"><use href="#i-shower"/></svg>室内与户外淋浴</li>
+              <li><svg aria-label="泳池" class="pala-vp-ico" viewBox="0 0 24 24"><use href="#i-pool"/></svg>双人无边泳池</li>
+              <li><svg class="pala-vp-ico" viewBox="0 0 24 24"><use href="#i-dining"/></svg>烛光餐叙空间</li>
               <li><svg class="pala-vp-ico" viewBox="0 0 24 24"><use href="#i-deck"/></svg>私人屋顶露台</li>
               <li><svg class="pala-vp-ico" viewBox="0 0 24 24"><use href="#i-bath"/></svg>浴缸</li>
             </ul>
 
             <div class="pala-vp-card__actions">
               <a class="pala-vp-btn pala-vp-btn--ghost" href="<?php echo tpr_url('villas/catur'); ?>">查看详情</a>
-              <a class="pala-vp-btn pala-vp-btn--solid" href="mailto:enquiry@thepalaubudresort.com?subject=%E9%A2%84%E8%AE%A2%E5%92%A8%E8%AF%A2%20%C2%B7%20%E5%8D%A1%E5%9B%BE%E5%B0%94%E5%88%AB%E5%A2%85&body=%E6%82%A8%E5%A5%BD%EF%BC%8C%E6%88%91%E6%83%B3%E5%92%A8%E8%AF%A2%E5%8D%A1%E5%9B%BE%E5%B0%94%E5%88%AB%E5%A2%85%E7%9A%84%E9%A2%84%E8%AE%A2%EF%BC%9A%0D%0A%0D%0A%E5%85%A5%E4%BD%8F%E6%97%A5%E6%9C%9F%EF%BC%9A%0D%0A%E9%80%80%E6%88%BF%E6%97%A5%E6%9C%9F%EF%BC%9A%0D%0A%E5%85%A5%E4%BD%8F%E4%BA%BA%E6%95%B0%EF%BC%9A%0D%0A%E8%81%94%E7%B3%BB%E7%94%B5%E8%AF%9D%EF%BC%9A%0D%0A%0D%0A">立即预订</a>
+              <a class="pala-vp-btn pala-vp-btn--solid" href="mailto:enquiry@thepalaubudresort.com?subject=%E9%A2%84%E8%AE%A2%E5%92%A8%E8%AF%A2%20%C2%B7%20%E5%8D%A1%E5%9B%BE%E5%B0%94%E5%88%AB%E5%A2%85&body=%E6%82%A8%E5%A5%BD%EF%BC%8C%E6%88%91%E6%83%B3%E5%92%A8%E8%AF%A2%E5%8D%A1%E5%9B%BE%E5%B0%94%E5%88%AB%E5%A2%85%E7%9A%84%E9%A2%84%E8%AE%A2%EF%BC%9A%0D%0A%0D%0A%E5%85%A5%E4%BD%8F%E6%97%A5%E6%9C%9F%EF%BC%9A%0D%0A%E9%80%80%E6%88%BF%E6%97%A5%E6%9C%9F%EF%BC%9A%0D%0A%E5%85%A5%E4%BD%8F%E4%BA%BA%E6%95%B0%EF%BC%9A%0D%0A%E8%81%94%E7%B3%BB%E7%94%B5%E8%AF%9D%EF%BC%9A%0D%0A%0D%0A">咨询预订</a>
             </div>
           </div>
         </article>
@@ -169,21 +169,21 @@ $tpr_active = 'villas';   // sesuaikan per halaman
                  width="800" height="686" loading="lazy" decoding="async">
           </a>
           <div class="pala-vp-card__body">
-            <h2 class="pala-vp-card__name">河畔别墅 · 巴图尔 Batur</h2>
-            <p class="pala-vp-card__specs">2 卧室 | 424 m² | 4 位宾客 | 3 层</p>
+            <h2 class="pala-vp-card__name">河畔别墅 · Batur</h2>
+            <p class="pala-vp-card__specs">2 卧 · 424 m² · 3 层</p>
 
             <ul class="pala-vp-card__features">
-              <li><svg class="pala-vp-ico" viewBox="0 0 24 24"><use href="#i-tree"/></svg>森林与河谷景观</li>
+              <li><svg class="pala-vp-ico" viewBox="0 0 24 24"><use href="#i-tree"/></svg>森林与河谷景致</li>
               <li><svg class="pala-vp-ico" viewBox="0 0 24 24"><use href="#i-deck"/></svg>私人屋顶露台</li>
-              <li><svg class="pala-vp-ico" viewBox="0 0 24 24"><use href="#i-sofa"/></svg>静谧起居空间</li>
-              <li><svg class="pala-vp-ico" viewBox="0 0 24 24"><use href="#i-pool"/></svg>独立层无边泳池</li>
-              <li><svg class="pala-vp-ico" viewBox="0 0 24 24"><use href="#i-bed"/></svg>舒适主卧套房</li>
+              <li><svg aria-label="客厅" class="pala-vp-ico" viewBox="0 0 24 24"><use href="#i-sofa"/></svg>静谧起居空间</li>
+              <li><svg aria-label="泳池" class="pala-vp-ico" viewBox="0 0 24 24"><use href="#i-pool"/></svg>独立楼层无边泳池</li>
+              <li><svg aria-label="卧室" class="pala-vp-ico" viewBox="0 0 24 24"><use href="#i-bed"/></svg>安眠主卧套房</li>
               <li><svg class="pala-vp-ico" viewBox="0 0 24 24"><use href="#i-bath"/></svg>浴缸</li>
             </ul>
 
             <div class="pala-vp-card__actions">
               <a class="pala-vp-btn pala-vp-btn--ghost" href="<?php echo tpr_url('villas/batur'); ?>">查看详情</a>
-              <a class="pala-vp-btn pala-vp-btn--solid" href="mailto:enquiry@thepalaubudresort.com?subject=%E9%A2%84%E8%AE%A2%E5%92%A8%E8%AF%A2%20%C2%B7%20%E5%B7%B4%E5%9B%BE%E5%B0%94%E5%88%AB%E5%A2%85&body=%E6%82%A8%E5%A5%BD%EF%BC%8C%E6%88%91%E6%83%B3%E5%92%A8%E8%AF%A2%E5%B7%B4%E5%9B%BE%E5%B0%94%E5%88%AB%E5%A2%85%E7%9A%84%E9%A2%84%E8%AE%A2%EF%BC%9A%0D%0A%0D%0A%E5%85%A5%E4%BD%8F%E6%97%A5%E6%9C%9F%EF%BC%9A%0D%0A%E9%80%80%E6%88%BF%E6%97%A5%E6%9C%9F%EF%BC%9A%0D%0A%E5%85%A5%E4%BD%8F%E4%BA%BA%E6%95%B0%EF%BC%9A%0D%0A%E8%81%94%E7%B3%BB%E7%94%B5%E8%AF%9D%EF%BC%9A%0D%0A%0D%0A">立即预订</a>
+              <a class="pala-vp-btn pala-vp-btn--solid" href="mailto:enquiry@thepalaubudresort.com?subject=%E9%A2%84%E8%AE%A2%E5%92%A8%E8%AF%A2%20%C2%B7%20%E5%B7%B4%E5%9B%BE%E5%B0%94%E5%88%AB%E5%A2%85&body=%E6%82%A8%E5%A5%BD%EF%BC%8C%E6%88%91%E6%83%B3%E5%92%A8%E8%AF%A2%E5%B7%B4%E5%9B%BE%E5%B0%94%E5%88%AB%E5%A2%85%E7%9A%84%E9%A2%84%E8%AE%A2%EF%BC%9A%0D%0A%0D%0A%E5%85%A5%E4%BD%8F%E6%97%A5%E6%9C%9F%EF%BC%9A%0D%0A%E9%80%80%E6%88%BF%E6%97%A5%E6%9C%9F%EF%BC%9A%0D%0A%E5%85%A5%E4%BD%8F%E4%BA%BA%E6%95%B0%EF%BC%9A%0D%0A%E8%81%94%E7%B3%BB%E7%94%B5%E8%AF%9D%EF%BC%9A%0D%0A%0D%0A">咨询预订</a>
             </div>
           </div>
         </article>
@@ -195,20 +195,20 @@ $tpr_active = 'villas';   // sesuaikan per halaman
                  width="800" height="686" loading="lazy" decoding="async">
           </a>
           <div class="pala-vp-card__body">
-            <h2 class="pala-vp-card__name">河畔别墅 · 塞拉雅</h2>
-            <p class="pala-vp-card__specs">2 卧室 | 284 m² | 4 位宾客 | 1 层</p>
+            <h2 class="pala-vp-card__name">河畔别墅 · Seraya</h2>
+            <p class="pala-vp-card__specs">2 卧 · 284 m² · 1 层</p>
 
             <ul class="pala-vp-card__features">
-              <li><svg class="pala-vp-ico" viewBox="0 0 24 24"><use href="#i-tree"/></svg>森林与河谷景观</li>
-              <li><svg class="pala-vp-ico" viewBox="0 0 24 24"><use href="#i-flat"/></svg>无台阶平层设计</li>
-              <li><svg class="pala-vp-ico" viewBox="0 0 24 24"><use href="#i-bed"/></svg>全部房间面向泳池</li>
+              <li><svg class="pala-vp-ico" viewBox="0 0 24 24"><use href="#i-tree"/></svg>森林与河谷景致</li>
+              <li><svg class="pala-vp-ico" viewBox="0 0 24 24"><use href="#i-flat"/></svg>全屋无台阶</li>
+              <li><svg aria-label="卧室" class="pala-vp-ico" viewBox="0 0 24 24"><use href="#i-bed"/></svg>每间房皆面向泳池</li>
               <li><svg class="pala-vp-ico" viewBox="0 0 24 24"><use href="#i-link"/></svg>可与相邻别墅连通</li>
-              <li><svg class="pala-vp-ico" viewBox="0 0 24 24"><use href="#i-pool"/></svg>无边泳池</li>
+              <li><svg aria-label="泳池" class="pala-vp-ico" viewBox="0 0 24 24"><use href="#i-pool"/></svg>无边泳池</li>
             </ul>
 
             <div class="pala-vp-card__actions">
               <a class="pala-vp-btn pala-vp-btn--ghost" href="<?php echo tpr_url('villas/seraya-a'); ?>">查看详情</a>
-              <a class="pala-vp-btn pala-vp-btn--solid" href="mailto:enquiry@thepalaubudresort.com?subject=%E9%A2%84%E8%AE%A2%E5%92%A8%E8%AF%A2%20%C2%B7%20%E5%A1%9E%E6%8B%89%E9%9B%85%20A%20%E5%88%AB%E5%A2%85&body=%E6%82%A8%E5%A5%BD%EF%BC%8C%E6%88%91%E6%83%B3%E5%92%A8%E8%AF%A2%E5%A1%9E%E6%8B%89%E9%9B%85%20A%20%E5%88%AB%E5%A2%85%E7%9A%84%E9%A2%84%E8%AE%A2%EF%BC%9A%0D%0A%0D%0A%E5%85%A5%E4%BD%8F%E6%97%A5%E6%9C%9F%EF%BC%9A%0D%0A%E9%80%80%E6%88%BF%E6%97%A5%E6%9C%9F%EF%BC%9A%0D%0A%E5%85%A5%E4%BD%8F%E4%BA%BA%E6%95%B0%EF%BC%9A%0D%0A%E8%81%94%E7%B3%BB%E7%94%B5%E8%AF%9D%EF%BC%9A%0D%0A%0D%0A">立即预订</a>
+              <a class="pala-vp-btn pala-vp-btn--solid" href="mailto:enquiry@thepalaubudresort.com?subject=%E9%A2%84%E8%AE%A2%E5%92%A8%E8%AF%A2%20%C2%B7%20%E5%A1%9E%E6%8B%89%E9%9B%85%20A%20%E5%88%AB%E5%A2%85&body=%E6%82%A8%E5%A5%BD%EF%BC%8C%E6%88%91%E6%83%B3%E5%92%A8%E8%AF%A2%E5%A1%9E%E6%8B%89%E9%9B%85%20A%20%E5%88%AB%E5%A2%85%E7%9A%84%E9%A2%84%E8%AE%A2%EF%BC%9A%0D%0A%0D%0A%E5%85%A5%E4%BD%8F%E6%97%A5%E6%9C%9F%EF%BC%9A%0D%0A%E9%80%80%E6%88%BF%E6%97%A5%E6%9C%9F%EF%BC%9A%0D%0A%E5%85%A5%E4%BD%8F%E4%BA%BA%E6%95%B0%EF%BC%9A%0D%0A%E8%81%94%E7%B3%BB%E7%94%B5%E8%AF%9D%EF%BC%9A%0D%0A%0D%0A">咨询预订</a>
             </div>
           </div>
         </article>
@@ -233,7 +233,7 @@ $tpr_active = 'villas';   // sesuaikan per halaman
 
             <div class="pala-vp-card__actions">
               <a class="pala-vp-btn pala-vp-btn--ghost" href="<?php echo tpr_url('villas/seraya-b'); ?>">查看详情</a>
-              <a class="pala-vp-btn pala-vp-btn--solid" href="mailto:enquiry@thepalaubudresort.com?subject=%E9%A2%84%E8%AE%A2%E5%92%A8%E8%AF%A2%20%C2%B7%20%E5%A1%9E%E6%8B%89%E9%9B%85%20B%20%E5%88%AB%E5%A2%85&body=%E6%82%A8%E5%A5%BD%EF%BC%8C%E6%88%91%E6%83%B3%E5%92%A8%E8%AF%A2%E5%A1%9E%E6%8B%89%E9%9B%85%20B%20%E5%88%AB%E5%A2%85%E7%9A%84%E9%A2%84%E8%AE%A2%EF%BC%9A%0D%0A%0D%0A%E5%85%A5%E4%BD%8F%E6%97%A5%E6%9C%9F%EF%BC%9A%0D%0A%E9%80%80%E6%88%BF%E6%97%A5%E6%9C%9F%EF%BC%9A%0D%0A%E5%85%A5%E4%BD%8F%E4%BA%BA%E6%95%B0%EF%BC%9A%0D%0A%E8%81%94%E7%B3%BB%E7%94%B5%E8%AF%9D%EF%BC%9A%0D%0A%0D%0A">立即预订</a>
+              <a class="pala-vp-btn pala-vp-btn--solid" href="mailto:enquiry@thepalaubudresort.com?subject=%E9%A2%84%E8%AE%A2%E5%92%A8%E8%AF%A2%20%C2%B7%20%E5%A1%9E%E6%8B%89%E9%9B%85%20B%20%E5%88%AB%E5%A2%85&body=%E6%82%A8%E5%A5%BD%EF%BC%8C%E6%88%91%E6%83%B3%E5%92%A8%E8%AF%A2%E5%A1%9E%E6%8B%89%E9%9B%85%20B%20%E5%88%AB%E5%A2%85%E7%9A%84%E9%A2%84%E8%AE%A2%EF%BC%9A%0D%0A%0D%0A%E5%85%A5%E4%BD%8F%E6%97%A5%E6%9C%9F%EF%BC%9A%0D%0A%E9%80%80%E6%88%BF%E6%97%A5%E6%9C%9F%EF%BC%9A%0D%0A%E5%85%A5%E4%BD%8F%E4%BA%BA%E6%95%B0%EF%BC%9A%0D%0A%E8%81%94%E7%B3%BB%E7%94%B5%E8%AF%9D%EF%BC%9A%0D%0A%0D%0A">咨询预订</a>
             </div>
           </div>
         </article> -->
@@ -245,23 +245,23 @@ $tpr_active = 'villas';   // sesuaikan per halaman
                  width="800" height="686" loading="lazy" decoding="async">
           </a>
           <div class="pala-vp-card__body">
-            <h2 class="pala-vp-card__name">尊尚别墅 · 桑香 Sanghyang</h2>
-            <p class="pala-vp-card__specs">4 卧室 | 1393 m² | 8 位宾客 | 3 层</p>
+            <h2 class="pala-vp-card__name">私享宅邸 · Sanghyang</h2>
+            <p class="pala-vp-card__specs">5 卧 · 1393 m² · 3 层</p>
 
             <ul class="pala-vp-card__features">
               <li><svg class="pala-vp-ico" viewBox="0 0 24 24"><use href="#i-deck"/></svg>屋顶露台</li>
-              <li><svg class="pala-vp-ico" viewBox="0 0 24 24"><use href="#i-pool"/></svg>儿童友好泳池</li>
-              <li><svg class="pala-vp-ico" viewBox="0 0 24 24"><use href="#i-gazebo"/></svg>巴厘风格凉亭</li>
-              <li><svg class="pala-vp-ico" viewBox="0 0 24 24"><use href="#i-flow"/></svg>室内外无缝衔接</li>
-              <li><svg class="pala-vp-ico" viewBox="0 0 24 24"><use href="#i-sofa"/></svg>阳光房休憩区</li>
-              <li><svg class="pala-vp-ico" viewBox="0 0 24 24"><use href="#i-spa"/></svg>屋顶私人水疗（可选）</li>
+              <li><svg aria-label="泳池" class="pala-vp-ico" viewBox="0 0 24 24"><use href="#i-pool"/></svg>适合儿童的泳池</li>
+              <li><svg class="pala-vp-ico" viewBox="0 0 24 24"><use href="#i-gazebo"/></svg>巴厘传统凉亭</li>
+              <li><svg class="pala-vp-ico" viewBox="0 0 24 24"><use href="#i-flow"/></svg>室内外自然相连</li>
+              <li><svg aria-label="客厅" class="pala-vp-ico" viewBox="0 0 24 24"><use href="#i-sofa"/></svg>阳光休憩厅</li>
+              <li><svg class="pala-vp-ico" viewBox="0 0 24 24"><use href="#i-spa"/></svg>可选屋顶私人水疗</li>
               <li><svg class="pala-vp-ico" viewBox="0 0 24 24"><use href="#i-kitchen"/></svg>半开放式厨房</li>
-              <li><svg class="pala-vp-ico" viewBox="0 0 24 24"><use href="#i-dining"/></svg>可提供私人主厨服务</li>
+              <li><svg class="pala-vp-ico" viewBox="0 0 24 24"><use href="#i-dining"/></svg>可安排私人主厨</li>
             </ul>
 
             <div class="pala-vp-card__actions">
               <a class="pala-vp-btn pala-vp-btn--ghost" href="<?php echo tpr_url('villas/sanghyang'); ?>">查看详情</a>
-              <a class="pala-vp-btn pala-vp-btn--solid" href="mailto:enquiry@thepalaubudresort.com?subject=%E9%A2%84%E8%AE%A2%E5%92%A8%E8%AF%A2%20%C2%B7%20%E6%A1%91%E9%A6%99%E5%88%AB%E5%A2%85&body=%E6%82%A8%E5%A5%BD%EF%BC%8C%E6%88%91%E6%83%B3%E5%92%A8%E8%AF%A2%E6%A1%91%E9%A6%99%E5%88%AB%E5%A2%85%E7%9A%84%E9%A2%84%E8%AE%A2%EF%BC%9A%0D%0A%0D%0A%E5%85%A5%E4%BD%8F%E6%97%A5%E6%9C%9F%EF%BC%9A%0D%0A%E9%80%80%E6%88%BF%E6%97%A5%E6%9C%9F%EF%BC%9A%0D%0A%E5%85%A5%E4%BD%8F%E4%BA%BA%E6%95%B0%EF%BC%9A%0D%0A%E8%81%94%E7%B3%BB%E7%94%B5%E8%AF%9D%EF%BC%9A%0D%0A%0D%0A">立即预订</a>
+              <a class="pala-vp-btn pala-vp-btn--solid" href="mailto:enquiry@thepalaubudresort.com?subject=%E9%A2%84%E8%AE%A2%E5%92%A8%E8%AF%A2%20%C2%B7%20%E6%A1%91%E9%A6%99%E5%88%AB%E5%A2%85&body=%E6%82%A8%E5%A5%BD%EF%BC%8C%E6%88%91%E6%83%B3%E5%92%A8%E8%AF%A2%E6%A1%91%E9%A6%99%E5%88%AB%E5%A2%85%E7%9A%84%E9%A2%84%E8%AE%A2%EF%BC%9A%0D%0A%0D%0A%E5%85%A5%E4%BD%8F%E6%97%A5%E6%9C%9F%EF%BC%9A%0D%0A%E9%80%80%E6%88%BF%E6%97%A5%E6%9C%9F%EF%BC%9A%0D%0A%E5%85%A5%E4%BD%8F%E4%BA%BA%E6%95%B0%EF%BC%9A%0D%0A%E8%81%94%E7%B3%BB%E7%94%B5%E8%AF%9D%EF%BC%9A%0D%0A%0D%0A">咨询预订</a>
             </div>
           </div>
         </article>
@@ -273,23 +273,23 @@ $tpr_active = 'villas';   // sesuaikan per halaman
                  width="800" height="686" loading="lazy" decoding="async">
           </a>
           <div class="pala-vp-card__body">
-            <h2 class="pala-vp-card__name">尊尚别墅 · 阿贡 Agung</h2>
-            <p class="pala-vp-card__specs">5 卧室 | 2092 m² | 10 位宾客 | 2 层</p>
+            <h2 class="pala-vp-card__name">私享宅邸 · Agung</h2>
+            <p class="pala-vp-card__specs">5 卧 · 2092 m² · 2 层</p>
 
             <ul class="pala-vp-card__features">
               <li><svg class="pala-vp-ico" viewBox="0 0 24 24"><use href="#i-lawn"/></svg>活动草坪</li>
-              <li><svg class="pala-vp-ico" viewBox="0 0 24 24"><use href="#i-truck"/></svg>供应商通道便利</li>
-              <li><svg class="pala-vp-ico" viewBox="0 0 24 24"><use href="#i-people"/></svg>适合三代同行</li>
-              <li><svg class="pala-vp-ico" viewBox="0 0 24 24"><use href="#i-power"/></svg>活动级基础设施</li>
-              <li><svg class="pala-vp-ico" viewBox="0 0 24 24"><use href="#i-pool"/></svg>私人泳池 + 儿童泳池</li>
+              <li><svg class="pala-vp-ico" viewBox="0 0 24 24"><use href="#i-truck"/></svg>供应商进出便捷</li>
+              <li><svg class="pala-vp-ico" viewBox="0 0 24 24"><use href="#i-people"/></svg>适合三代同游</li>
+              <li><svg class="pala-vp-ico" viewBox="0 0 24 24"><use href="#i-power"/></svg>专业活动级设施</li>
+              <li><svg aria-label="泳池" class="pala-vp-ico" viewBox="0 0 24 24"><use href="#i-pool"/></svg>私人泳池与儿童泳池</li>
               <li><svg class="pala-vp-ico" viewBox="0 0 24 24"><use href="#i-kitchen"/></svg>设备齐全的厨房</li>
+              <li><svg class="pala-vp-ico" viewBox="0 0 24 24"><use href="#i-dining"/></svg>可安排私人主厨</li>
               <li><svg class="pala-vp-ico" viewBox="0 0 24 24"><use href="#i-bath"/></svg>浴缸</li>
-              <li><svg class="pala-vp-ico" viewBox="0 0 24 24"><use href="#i-dining"/></svg>可提供私人主厨服务</li>
             </ul>
 
             <div class="pala-vp-card__actions">
               <a class="pala-vp-btn pala-vp-btn--ghost" href="<?php echo tpr_url('villas/agung'); ?>">查看详情</a>
-              <a class="pala-vp-btn pala-vp-btn--solid" href="mailto:enquiry@thepalaubudresort.com?subject=%E9%A2%84%E8%AE%A2%E5%92%A8%E8%AF%A2%20%C2%B7%20%E9%98%BF%E8%B4%A1%E5%88%AB%E5%A2%85&body=%E6%82%A8%E5%A5%BD%EF%BC%8C%E6%88%91%E6%83%B3%E5%92%A8%E8%AF%A2%E9%98%BF%E8%B4%A1%E5%88%AB%E5%A2%85%E7%9A%84%E9%A2%84%E8%AE%A2%EF%BC%9A%0D%0A%0D%0A%E5%85%A5%E4%BD%8F%E6%97%A5%E6%9C%9F%EF%BC%9A%0D%0A%E9%80%80%E6%88%BF%E6%97%A5%E6%9C%9F%EF%BC%9A%0D%0A%E5%85%A5%E4%BD%8F%E4%BA%BA%E6%95%B0%EF%BC%9A%0D%0A%E8%81%94%E7%B3%BB%E7%94%B5%E8%AF%9D%EF%BC%9A%0D%0A%0D%0A">立即预订</a>
+              <a class="pala-vp-btn pala-vp-btn--solid" href="mailto:enquiry@thepalaubudresort.com?subject=%E9%A2%84%E8%AE%A2%E5%92%A8%E8%AF%A2%20%C2%B7%20%E9%98%BF%E8%B4%A1%E5%88%AB%E5%A2%85&body=%E6%82%A8%E5%A5%BD%EF%BC%8C%E6%88%91%E6%83%B3%E5%92%A8%E8%AF%A2%E9%98%BF%E8%B4%A1%E5%88%AB%E5%A2%85%E7%9A%84%E9%A2%84%E8%AE%A2%EF%BC%9A%0D%0A%0D%0A%E5%85%A5%E4%BD%8F%E6%97%A5%E6%9C%9F%EF%BC%9A%0D%0A%E9%80%80%E6%88%BF%E6%97%A5%E6%9C%9F%EF%BC%9A%0D%0A%E5%85%A5%E4%BD%8F%E4%BA%BA%E6%95%B0%EF%BC%9A%0D%0A%E8%81%94%E7%B3%BB%E7%94%B5%E8%AF%9D%EF%BC%9A%0D%0A%0D%0A">咨询预订</a>
             </div>
           </div>
         </article>
@@ -310,7 +310,7 @@ $tpr_active = 'villas';   // sesuaikan per halaman
       <ul class="pala-vp-fac__list">
         <li><svg class="pala-vp-ico-facilities" viewBox="0 0 24 24"><use href="#i-wifi"/></svg>免费 Starlink 卫星 Wi-Fi</li>
         <li><svg class="pala-vp-ico-facilities" viewBox="0 0 24 24"><use href="#i-robe"/></svg>浴袍</li>
-        <li><svg class="pala-vp-ico-facilities" viewBox="0 0 24 24"><use href="#i-pool"/></svg>私人泳池</li>
+        <li><svg aria-label="泳池" class="pala-vp-ico-facilities" viewBox="0 0 24 24"><use href="#i-pool"/></svg>私人泳池</li>
         <li><svg class="pala-vp-ico-facilities" viewBox="0 0 24 24"><use href="#i-slipper"/></svg>拖鞋</li>
         <li><svg class="pala-vp-ico-facilities" viewBox="0 0 24 24"><use href="#i-bell"/></svg>专属管家服务</li>
         <li><svg class="pala-vp-ico-facilities" viewBox="0 0 24 24"><use href="#i-amenity"/></svg>洗漱用品套装</li>
