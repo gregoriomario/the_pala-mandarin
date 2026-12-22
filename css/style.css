@@ -1935,7 +1935,7 @@ input.has-value[type="date"] {
 	margin: 0 0 22px;
 	font-family: var(--tpr-serif);
 	font-size: 22px; /* asli ±22px */
-	font-style: italic;
+	font-style: normal;
 	font-weight: 400;
 	color: #7a7068;
 	letter-spacing: 0.5px;
@@ -2234,7 +2234,7 @@ input.has-value[type="date"] {
 .pala-villas__meta {
 	font-family: var(--tpr-serif);
 	font-size: 19px;
-	font-style: italic;
+	font-style: normal;
 	line-height: 1.8;
 	color: rgba(255, 255, 255, 0.92);
 }
@@ -2353,7 +2353,7 @@ input.has-value[type="date"] {
 	margin: 0;
 	font-family: var(--tpr-serif);
 	font-size: 18px;
-	font-style: italic;
+	font-style: normal;
 	font-weight: 500;
 	color: #fff;
 }
@@ -2622,7 +2622,7 @@ input.has-value[type="date"] {
 	margin: 0;
 	font-family: var(--tpr-serif);
 	font-size: 20px;
-	font-style: italic;
+	font-style: normal;
 	color: #8f7f70;
 }
 
@@ -2650,7 +2650,7 @@ input.has-value[type="date"] {
 	padding-bottom: 3px;
 	font-family: var(--tpr-serif);
 	font-size: 18px;
-	font-style: italic;
+	font-style: normal;
 	text-decoration: none;
 	color: #9f7d5d;
 	transition: color 0.3s ease;
@@ -2958,7 +2958,7 @@ input.has-value[type="date"] {
 	border-top: 1px solid rgba(221, 210, 198, 0.55);
 	font-family: var(--tpr-serif);
 	font-size: 20px;
-	font-style: italic;
+	font-style: normal;
 	line-height: 1.7;
 	color: #fff;
 }
