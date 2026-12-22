@@ -85,8 +85,7 @@ $tpr_active = 'hura';   // sesuaikan per halaman
     <h2 class="pala-hres__title" id="pala-hres-title">预订餐位</h2>
 
     <p class="pala-hres__desc">
-      Hura 餐厅是别墅群的中心所在，选用新鲜的本地食材，
-      提供传统与国际风味兼备的菜单，带来独特的用餐体验。
+      Hura 餐厅是别墅群的中心所在，选用新鲜的本地食材，提供传统与国际风味兼备的菜单，带来独特的用餐体验。
     </p>
 
     <div class="pala-hres__grid">

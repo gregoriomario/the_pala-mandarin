@@ -9885,6 +9885,7 @@ a.pala-hres__card:focus-visible {
 .pala-fest__left {
 	flex: 1;
 	min-width: 0;
+	flex-direction: column;
 }
 
 .pala-fest__date {
