@@ -193,8 +193,8 @@ $tpr_active = 'home';
                Ganti angka koordinat/nama kalau sudah punya POI resmi di Amap. -->
           <a href="https://uri.amap.com/marker?position=115.3016055,-8.509576&name=帕拉乌布度假村"
              target="_blank" rel="noopener">
-            Jl. Kelusu, Pejeng Kelod, Kec. Tampaksiring, <br>
-            Kabupaten Gianyar, Bali 80552
+            Jl. Kelusu, Pejeng Kelod，Kec. Tampaksiring， <br>
+            Kabupaten Gianyar， Bali 80552
           </a>
         </p>
       </div>

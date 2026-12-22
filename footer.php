@@ -129,7 +129,7 @@ if (!defined('TPR_BASE')) { require $_SERVER['DOCUMENT_ROOT'] . '/cn/config.php'
 
       <div class="tpr-ftr-col tpr-ftr-contact">
         <h4>联系方式</h4>
-        <p>印度尼西亚 巴厘岛 吉安雅县 塔曼西林<br>Jl. Kelusu, Pejeng Kelod, Bali 80552</p>
+        <p>印度尼西亚 巴厘岛 吉安雅县 塔曼西林<br>Jl. Kelusu， Pejeng Kelod， Bali 80552</p>
         <p><a href="tel:+628113888565">+62 811-3888-565</a></p>
         <p><a href="mailto:enquiry@thepalaubudresort.com">enquiry@thepalaubudresort.com</a></p>
       </div>

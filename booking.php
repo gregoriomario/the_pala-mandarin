@@ -25,7 +25,7 @@
     <!-- GUESTS -->
     <div class="bb-segment bb-guests" data-r="seg-guests">
       <span class="icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg></span>
-      <span class="bb-label" data-r="guest-summary">1 成人, 0 儿童</span>
+      <span class="bb-label" data-r="guest-summary">1 成人， 0 儿童</span>
       <div class="guest-popup" data-r="guest-popup">
         <button class="gp-close" data-r="gp-close" aria-label="关闭">&times;</button>
         <div data-r="rooms"></div>
@@ -203,7 +203,7 @@
     function closeGuests(){ popup.classList.remove('open'); refreshOpen(); }
     function sumUp(){
       var a=0,c=0; rooms.forEach(function(r){a+=r.adults;c+=r.children;});
-      var t=a+' 成人, '+c+' 儿童'; if(rooms.length>1) t+=' \u00B7 '+rooms.length+' 间';
+      var t=a+' 成人，'+c+' 儿童'; if(rooms.length>1) t+=' \u00B7 '+rooms.length+' 间';
       summary.textContent=t;
     }
     function renderRooms(){
