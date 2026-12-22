@@ -31,12 +31,12 @@ function tpr_on($k, $active) { return $k === $active ? 'active' : ''; }
    pertama --tpr-serif, jadi langsung terpakai.
    ============================================================ */
 
-@font-face {
+/* @font-face {
   font-family: 'Noto Serif SC';
   src: url('<?php echo TPR_BASE; ?>/assets/fonts/NotoSerifSC-VariableFont_wght.ttf') format('ttf');
   font-weight: 300; font-style: normal; font-display: swap;
   unicode-range: U+0000-00FF, U+2000-206F, U+20AC, U+2122;
-}
+} */
 @font-face {
   font-family: 'Noto Serif SC';
   src: url('<?php echo TPR_BASE; ?>/assets/fonts/NotoSerifSC-VariableFont_wght.ttf') format('ttf');
@@ -186,7 +186,7 @@ function tpr_on($k, $active) { return $k === $active ? 'active' : ''; }
     background: none;
     color: #444;
     font: inherit;
-    font-size: 8px;
+    font-size: 12px;
     padding: 6px 14px;
     border-radius: 999px;
     cursor: pointer;

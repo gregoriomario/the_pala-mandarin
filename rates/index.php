@@ -147,7 +147,7 @@ $rt_book = 'mailto:enquiry@thepalaubudresort.com'
     gap: 16px 32px; flex-wrap: wrap;
     padding-bottom: 18px; border-bottom: 1px solid var(--rt-green); margin-bottom: 6px;
   }
-  .pala-rt-h2 { font-weight: 300; font-family: var(--tpr-serif); font-weight: 400; font-size: clamp(26px, 3vw, 36px); color: var(--rt-green); margin: 0; }
+  .pala-rt-h2 { font-weight: 400; font-family: var(--tpr-serif); font-weight: 400; font-size: clamp(26px, 3vw, 36px); color: var(--rt-green); margin: 0; }
   .pala-rt-sub { font-size: 14px; letter-spacing: .5px; opacity: .7; margin: 6px 0 0; }
   .pala-rt-link {
     font-family: var(--tpr-serif); font-size: 16px; color: var(--rt-green);
@@ -165,7 +165,7 @@ $rt_book = 'mailto:enquiry@thepalaubudresort.com'
   }
   .pala-rt-row__type { display: block; font-size: 13px; letter-spacing: 1px; color: var(--rt-gold); margin-bottom: 4px; }
   .pala-rt-row__name { 
-    font-weight: 300;
+    font-weight: 400;
     font-family: var(--tpr-serif); font-size: 24px; color: var(--rt-green); margin: 0; line-height: 1.25; }
   .pala-rt-row__name small { font-family: var(--tpr-sans); font-size: 13px; opacity: .6; margin-left: 8px; letter-spacing: .5px; }
   .pala-rt-row__rooms { font-size: 15px; opacity: .8; }
@@ -187,7 +187,7 @@ $rt_book = 'mailto:enquiry@thepalaubudresort.com'
   .pala-rt-table td { padding: 22px 12px 22px 0; border-bottom: 1px solid var(--rt-line); vertical-align: top; font-size: 16px; }
   .pala-rt-table th:nth-child(n+2), .pala-rt-table td:nth-child(n+2) { text-align: right; }
   .pala-rt-table th:last-child, .pala-rt-table td:last-child { padding-right: 0; }
-  .pala-rt-venue { font-weight: 300; font-family: var(--tpr-serif); font-size: 22px; color: var(--rt-green); line-height: 1.3; }
+  .pala-rt-venue { font-weight: 400; font-family: var(--tpr-serif); font-size: 22px; color: var(--rt-green); line-height: 1.3; }
   .pala-rt-venue small { display: block; font-family: var(--tpr-sans); font-size: 13px; opacity: .65; margin-top: 4px; }
   .pala-rt-was { display: block; text-decoration: line-through; opacity: .5; font-size: 14px; }
   .pala-rt-now { display: block; font-family: var(--tpr-serif); font-size: 21px; color: var(--rt-green); }
