@@ -503,7 +503,7 @@ $tpr_active = 'home';
              width="800" height="600" loading="lazy" decoding="async">
         <figcaption class="pala-beyond__info">
           <span class="pala-beyond__region">人文</span>
-          <span class="pala-beyond__place">Gunung&nbsp;Kawi&nbsp;古迹 · Tampaksiring</span>
+          <span class="pala-beyond__place">Gunung&nbsp;Kawi&nbsp;古迹·&nbsp;Tampaksiring</span>
         </figcaption>
       </figure>
 
@@ -512,7 +512,7 @@ $tpr_active = 'home';
              width="800" height="600" loading="lazy" decoding="async">
         <figcaption class="pala-beyond__info">
           <span class="pala-beyond__region">日出</span>
-          <span class="pala-beyond__place">Batur 火山日出</span>
+          <span class="pala-beyond__place">Batur&nbsp;火山日出</span>
         </figcaption>
       </figure>
 
@@ -521,7 +521,7 @@ $tpr_active = 'home';
              width="800" height="600" loading="lazy" decoding="async">
         <figcaption class="pala-beyond__info">
           <span class="pala-beyond__region">巴厘岛东部</span>
-          <span class="pala-beyond__place">Tirta Gangga 水宫</span>
+          <span class="pala-beyond__place">Tirta&nbsp;Gangga&nbsp;水宫</span>
         </figcaption>
       </figure>
 

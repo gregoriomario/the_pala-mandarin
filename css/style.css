@@ -1308,7 +1308,7 @@ input.has-value[type="date"] {
 	display: block;
 	margin-top: 3px;
 	color: #858585;
-	font-size: 11px;
+	font-size: 12px;
 }
 .pala-guests__counter {
 	display: flex;
@@ -1437,7 +1437,7 @@ input.has-value[type="date"] {
 .pala-calendar__weekday {
 	padding: 5px 0;
 	color: #98958e;
-	font-size: 11px;
+	font-size: 12px;
 	text-align: center;
 }
 
@@ -1894,7 +1894,7 @@ input.has-value[type="date"] {
 	}
 	.pala-film__hint {
 		bottom: 14px;
-		font-size: 11px;
+		font-size: 12px;
 	}
 }
 
@@ -2592,7 +2592,7 @@ input.has-value[type="date"] {
 
 .pala-events__eyebrow {
 	margin: 0 0 20px;
-	font-size: 11px;
+	font-size: 12px;
 	letter-spacing: 0.28em;
 	text-transform: uppercase;
 	color: #9b8d7c;
@@ -2678,7 +2678,7 @@ input.has-value[type="date"] {
 	display: inline-block;
 	padding-bottom: 2px;
 	border-bottom: 1px solid #8b6b4a;
-	font-size: 11px;
+	font-size: 12px;
 	letter-spacing: 0.25em;
 	text-decoration: none;
 	color: #8b6b4a;
@@ -3139,7 +3139,7 @@ input.has-value[type="date"] {
 	display: inline-block;
 	padding-bottom: 3px;
 	border-bottom: 1px solid var(--accent);
-	font-size: 11px;
+	font-size: 12px;
 	letter-spacing: 0.18em;
 	text-transform: uppercase;
 	text-decoration: none;
@@ -3210,7 +3210,7 @@ input.has-value[type="date"] {
 .pala-beyond__region {
 	display: block;
 	margin-bottom: 4px;
-	font-size: 11px;
+	font-size: 12px;
 	letter-spacing: 0.15em;
 	text-transform: uppercase;
 	color: rgba(200, 180, 140, 0.8);
@@ -3223,6 +3223,7 @@ input.has-value[type="date"] {
 	font-weight: 400;
 	line-height: 1.35;
 	color: #f5f0e8;
+	text-wrap: balance;
 }
 
 /* ---------------- Animasi ----------------
@@ -3325,7 +3326,7 @@ input.has-value[type="date"] {
 
 .pala-reviews__eyebrow {
 	margin: 0 0 14px;
-	font-size: 11px;
+	font-size: 12px;
 	font-weight: 400;
 	letter-spacing: 0.28em;
 	text-transform: uppercase;
@@ -3699,7 +3700,7 @@ input.has-value[type="date"] {
 /* ---------------- Teks ---------------- */
 .pala-soon__eyebrow {
 	margin: 0 0 16px;
-	font-size: 11px;
+	font-size: 12px;
 	letter-spacing: 0.3em;
 	text-transform: uppercase;
 	color: #9b8d7c;
@@ -3745,7 +3746,7 @@ input.has-value[type="date"] {
 	display: flex;
 	justify-content: space-between;
 	margin-bottom: 10px;
-	font-size: 11px;
+	font-size: 12px;
 	letter-spacing: 0.16em;
 	text-transform: uppercase;
 	color: #9b8d7c;
@@ -4126,7 +4127,7 @@ input.has-value[type="date"] {
 
 .pala-vp-fac__eyebrow {
 	margin: 0 0 12px;
-	font-size: 11px;
+	font-size: 12px;
 	letter-spacing: 0.28em;
 	text-transform: uppercase;
 	color: #ffffff;
@@ -4200,7 +4201,7 @@ input.has-value[type="date"] {
 
 .pala-vp-faq__eyebrow {
 	margin: 0 0 12px;
-	font-size: 11px;
+	font-size: 12px;
 	letter-spacing: 0.28em;
 	text-transform: uppercase;
 	color: #9b8d7c;
@@ -4677,7 +4678,7 @@ input.has-value[type="date"] {
 	}
 
 	.pala-rs-hero__eyebrow {
-		font-size: 11px;
+		font-size: 12px;
 		letter-spacing: 0.2em;
 		margin-bottom: 14px;
 	}
@@ -4723,7 +4724,7 @@ input.has-value[type="date"] {
 
 .pala-mp__eyebrow {
 	margin: 0 0 12px;
-	font-size: 11px;
+	font-size: 12px;
 	letter-spacing: 0.28em;
 	text-transform: uppercase;
 	color: #9b8d7c;
@@ -4925,7 +4926,7 @@ input.has-value[type="date"] {
 	margin-top: 14px;
 	padding-bottom: 4px;
 	border-bottom: 1px solid #c6a46a;
-	font-size: 11px;
+	font-size: 12px;
 	font-weight: 500;
 	letter-spacing: 1px;
 	text-decoration: none;
@@ -4955,7 +4956,7 @@ input.has-value[type="date"] {
 }
 
 .pala-mp__row span {
-	font-size: 11px;
+	font-size: 12px;
 	letter-spacing: 0.06em;
 	color: #8b7b68;
 }
@@ -5013,7 +5014,7 @@ input.has-value[type="date"] {
 		height: 13px;
 	}
 	.pala-mp__label {
-		font-size: 11px;
+		font-size: 12px;
 	}
 
 	.pala-mp__tooltip {
@@ -5209,7 +5210,7 @@ input.has-value[type="date"] {
 	}
 
 	.pala-wv__eyebrow {
-		font-size: 11px;
+		font-size: 12px;
 		letter-spacing: 0.22em;
 	}
 	.pala-wv__title {
@@ -5443,7 +5444,7 @@ input.has-value[type="date"] {
 	top: 1rem;
 	left: 1.2rem;
 	right: 1.2rem;
-	font-size: 11px;
+	font-size: 12px;
 	font-weight: 400;
 	letter-spacing: 0.18em;
 	text-transform: uppercase;
@@ -5495,7 +5496,7 @@ input.has-value[type="date"] {
 .pala-ae__link {
 	padding-bottom: 3px;
 	border-bottom: 1px solid #8b6b4a;
-	font-size: 11px;
+	font-size: 12px;
 	letter-spacing: 0.14em;
 	text-transform: uppercase;
 	text-decoration: none;
@@ -5560,7 +5561,7 @@ input.has-value[type="date"] {
 	}
 
 	.pala-ae__eyebrow {
-		font-size: 11px;
+		font-size: 12px;
 		letter-spacing: 0.22em;
 	}
 	.pala-ae__title {
@@ -5806,7 +5807,7 @@ input.has-value[type="date"] {
 	}
 
 	.pala-rv__eyebrow {
-		font-size: 11px;
+		font-size: 12px;
 		letter-spacing: 0.22em;
 	}
 	.pala-rv__title {
@@ -5994,7 +5995,7 @@ input.has-value[type="date"] {
 		padding-bottom: 1rem;
 	}
 	.pala-gk__eyebrow {
-		font-size: 11px;
+		font-size: 12px;
 		letter-spacing: 0.22em;
 	}
 	.pala-gk__title {
@@ -6211,7 +6212,7 @@ input.has-value[type="date"] {
 	.pala-sb__btn {
 		min-width: 0;
 		padding: 0.9rem 0.6rem;
-		font-size: 11px;
+		font-size: 12px;
 		letter-spacing: 0.1em;
 	}
 }
@@ -6414,7 +6415,7 @@ input.has-value[type="date"] {
 	}
 
 	.pala-we-hero__eyebrow {
-		font-size: 11px;
+		font-size: 12px;
 		letter-spacing: 0.2em;
 		margin-bottom: 14px;
 	}
@@ -6859,7 +6860,7 @@ input.has-value[type="date"] {
 		height: 56px;
 	}
 	.pala-wvid__hint {
-		font-size: 11px;
+		font-size: 12px;
 		bottom: 12px;
 	}
 
@@ -7001,7 +7002,7 @@ input.has-value[type="date"] {
 .pala-vn__tag {
 	display: block;
 	margin-bottom: 4px;
-	font-size: 11px;
+	font-size: 12px;
 	letter-spacing: 0.16em;
 	text-transform: uppercase;
 	color: #8b6b4a;
@@ -7062,7 +7063,7 @@ input.has-value[type="date"] {
 }
 
 .pala-vn__stat-label {
-	font-size: 11px;
+	font-size: 12px;
 	letter-spacing: 0.14em;
 	text-transform: uppercase;
 	color: #a89080;
@@ -7093,7 +7094,7 @@ input.has-value[type="date"] {
 	display: inline-block;
 	padding-bottom: 3px;
 	border-bottom: 1px solid #8b6b4a;
-	font-size: 11px;
+	font-size: 12px;
 	letter-spacing: 0.16em;
 	text-transform: uppercase;
 	text-decoration: none;
@@ -7156,7 +7157,7 @@ input.has-value[type="date"] {
 .pala-vn__label-venue {
 	display: block;
 	margin-bottom: 4px;
-	font-size: 11px;
+	font-size: 12px;
 	letter-spacing: 0.16em;
 	text-transform: uppercase;
 	color: rgba(200, 168, 130, 0.88);
@@ -7296,7 +7297,7 @@ input.has-value[type="date"] {
 
 .pala-ws__eyebrow {
 	margin: 0 0 10px;
-	font-size: 11px;
+	font-size: 12px;
 	letter-spacing: 0.28em;
 	text-transform: uppercase;
 	color: #9b8d7c;
@@ -7488,7 +7489,7 @@ input.has-value[type="date"] {
 
 .pala-cp__eyebrow {
 	margin: 0 0 10px;
-	font-size: 11px;
+	font-size: 12px;
 	letter-spacing: 0.28em;
 	text-transform: uppercase;
 	color: #9b8d7c;
@@ -7521,7 +7522,7 @@ input.has-value[type="date"] {
 .pala-cp__table thead th {
 	padding: 0.8rem 0.6rem;
 	border-bottom: 1px solid #e0d8ce;
-	font-size: 11px;
+	font-size: 12px;
 	font-weight: 400;
 	letter-spacing: 0.16em;
 	text-transform: uppercase;
@@ -7806,7 +7807,7 @@ input.has-value[type="date"] {
 }
 
 .pala-mo__group label {
-	font-size: 11px;
+	font-size: 12px;
 	letter-spacing: 0.16em;
 	color: #8b6b4a;
 }
@@ -7911,7 +7912,7 @@ input.has-value[type="date"] {
 	background: #8b6b4a;
 	color: #faf8f5;
 	font-family: inherit;
-	font-size: 11px;
+	font-size: 12px;
 	letter-spacing: 0.18em;
 	cursor: pointer;
 	transition:
@@ -7991,7 +7992,7 @@ input.has-value[type="date"] {
 	background: #8b6b4a;
 	color: #faf8f5;
 	font-family: inherit;
-	font-size: 11px;
+	font-size: 12px;
 	letter-spacing: 0.18em;
 	cursor: pointer;
 	transition: background 0.3s ease;
@@ -8198,7 +8199,7 @@ input.has-value[type="date"] {
 	}
 
 	.pala-hr-hero__eyebrow {
-		font-size: 11px;
+		font-size: 12px;
 		letter-spacing: 0.2em;
 		margin-bottom: 14px;
 	}
@@ -8607,7 +8608,7 @@ a.pala-hres__card:focus-visible {
 
 .pala-menu__eyebrow {
 	margin: 0 0 10px;
-	font-size: 11px;
+	font-size: 12px;
 	letter-spacing: 0.28em;
 	text-transform: uppercase;
 	color: #9b8d7c;
@@ -8879,7 +8880,7 @@ a.pala-hres__card:focus-visible {
 
 .pala-gal__eyebrow {
 	margin: 0 0 10px;
-	font-size: 11px;
+	font-size: 12px;
 	letter-spacing: 0.28em;
 	text-transform: uppercase;
 	color: #9b8d7c;
@@ -9314,7 +9315,7 @@ a.pala-hres__card:focus-visible {
 	}
 
 	.pala-ex-hero__eyebrow {
-		font-size: 11px;
+		font-size: 12px;
 		letter-spacing: 0.2em;
 		margin-bottom: 14px;
 	}
@@ -9364,7 +9365,7 @@ a.pala-hres__card:focus-visible {
 
 .pala-cal__eyebrow {
 	margin: 0 0 10px;
-	font-size: 11px;
+	font-size: 12px;
 	letter-spacing: 0.28em;
 	text-transform: uppercase;
 	color: #9b8d7c;
@@ -9407,7 +9408,7 @@ a.pala-hres__card:focus-visible {
 }
 
 .pala-cal__year {
-	font-size: 11px;
+	font-size: 12px;
 	letter-spacing: 0.16em;
 	text-transform: uppercase;
 	color: #9b8d7c;
@@ -9564,7 +9565,7 @@ a.pala-hres__card:focus-visible {
 .pala-cal__tag {
 	padding: 4px 10px;
 	border-radius: 30px;
-	font-size: 11px;
+	font-size: 12px;
 	letter-spacing: 0.12em;
 	white-space: nowrap;
 }
@@ -9577,7 +9578,7 @@ a.pala-hres__card:focus-visible {
 
 .pala-cal__label {
 	margin: 0 0 0.7rem;
-	font-size: 11px;
+	font-size: 12px;
 	letter-spacing: 0.16em;
 	text-transform: uppercase;
 	color: #9b8d7c;
@@ -9766,7 +9767,7 @@ a.pala-hres__card:focus-visible {
 
 .pala-fest__eyebrow {
 	margin: 0 0 10px;
-	font-size: 11px;
+	font-size: 12px;
 	letter-spacing: 0.28em;
 	text-transform: uppercase;
 	color: #9b8d7c;
@@ -10012,7 +10013,7 @@ a.pala-hres__card:focus-visible {
 	margin-top: 0.8rem;
 	padding-bottom: 3px;
 	border-bottom: 1px solid rgba(212, 188, 140, 0.6);
-	font-size: 11px;
+	font-size: 12px;
 	letter-spacing: 0.14em;
 	text-transform: uppercase;
 	text-decoration: none;
@@ -10197,7 +10198,7 @@ a.pala-hres__card:focus-visible {
 .pala-cta__card-region {
 	display: block;
 	margin-bottom: 6px;
-	font-size: 11px;
+	font-size: 12px;
 	letter-spacing: 0.16em;
 	text-transform: uppercase;
 	color: rgba(205, 184, 138, 0.9);
@@ -10229,7 +10230,7 @@ a.pala-hres__card:focus-visible {
 /* ---------------- Ajakan ---------------- */
 .pala-cta__eyebrow {
 	margin: 0 0 16px;
-	font-size: 11px;
+	font-size: 12px;
 	font-weight: 400;
 	letter-spacing: 0.24em;
 	text-transform: uppercase;
@@ -10906,7 +10907,7 @@ a.pala-cm__item:focus-visible {
 }
 
 .pala-cf__optional {
-	font-size: 11px;
+	font-size: 12px;
 	font-weight: 400;
 	letter-spacing: 0.04em;
 	color: #8a9089;
@@ -13025,7 +13026,7 @@ a.pala-cm__item:focus-visible {
 	.pala-ed-dance__name span {
 		display: inline;
 		margin: 0 0 0 10px;
-		font-size: 11px;
+		font-size: 12px;
 	}
 }
 
@@ -13663,7 +13664,7 @@ a.pala-cm__item:focus-visible {
 	padding: 14px 26px;
 	border: 1px solid var(--vn-line);
 	font-family: var(--tpr-sans);
-	font-size: 11px;
+	font-size: 12px;
 	letter-spacing: 0.18em;
 	text-transform: uppercase;
 	color: var(--vn-ink);
@@ -14083,7 +14084,7 @@ a.pala-cm__item:focus-visible {
 .pala-mod__error {
 	margin-top: 6px;
 	font-family: var(--md-sans);
-	font-size: 11px;
+	font-size: 12px;
 	color: var(--md-error);
 }
 
@@ -14103,7 +14104,7 @@ a.pala-cm__item:focus-visible {
 	background: var(--md-gold);
 	color: var(--md-bg);
 	font-family: var(--md-sans);
-	font-size: 11px;
+	font-size: 12px;
 	letter-spacing: 0.18em;
 	cursor: pointer;
 	transition:
@@ -14198,7 +14199,7 @@ a.pala-cm__item:focus-visible {
 
 button.pala-vn-bar__btn {
 	font-family: var(--tpr-sans);
-	font-size: 11px;
+	font-size: 12px;
 	letter-spacing: 0.18em;
 	cursor: pointer;
 }
