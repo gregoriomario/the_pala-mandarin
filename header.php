@@ -30,39 +30,35 @@ function tpr_on($k, $active) { return $k === $active ? 'active' : ''; }
    komentar blok @font-face di bawah. Namanya sudah ada di urutan
    pertama --tpr-serif, jadi langsung terpakai.
    ============================================================ */
-/*
+
 @font-face {
-  font-family: 'Cormorant Garamond';
-  src: url('<?php echo TPR_BASE; ?>/assets/fonts/cormorant-garamond-300.woff2') format('woff2');
+  font-family: 'Noto Serif SC';
+  src: url('<?php echo TPR_BASE; ?>/assets/fonts/NotoSerifSC-VariableFont_wght.ttf') format('ttf');
   font-weight: 300; font-style: normal; font-display: swap;
   unicode-range: U+0000-00FF, U+2000-206F, U+20AC, U+2122;
 }
 @font-face {
-  font-family: 'Cormorant Garamond';
-  src: url('<?php echo TPR_BASE; ?>/assets/fonts/cormorant-garamond-400.woff2') format('woff2');
+  font-family: 'Noto Serif SC';
+  src: url('<?php echo TPR_BASE; ?>/assets/fonts/NotoSerifSC-VariableFont_wght.ttf') format('ttf');
   font-weight: 400; font-style: normal; font-display: swap;
   unicode-range: U+0000-00FF, U+2000-206F, U+20AC, U+2122;
 }
 @font-face {
-  font-family: 'Cormorant Garamond';
-  src: url('<?php echo TPR_BASE; ?>/assets/fonts/cormorant-garamond-500.woff2') format('woff2');
+  font-family: 'Noto Serif SC';
+  src: url('<?php echo TPR_BASE; ?>/assets/fonts/NotoSerifSC-VariableFont_wght.ttf') format('ttf');
   font-weight: 500; font-style: normal; font-display: swap;
   unicode-range: U+0000-00FF, U+2000-206F, U+20AC, U+2122;
 }
-*/
+
 
 :root {
   /* Serif — untuk judul. Baskerville & Hoefler Text ada di macOS/iOS,
      Georgia di Windows. Aksara Han dari Songti SC / SimSun. */
-  --tpr-serif: 'Cormorant Garamond', Baskerville, 'Hoefler Text',
-               Garamond, Georgia, 'Noto Serif SC', 'Songti SC',
-               'SimSun', serif;
+  --tpr-serif: "Noto Serif SC", "Cormorant Garamond", "Pala Serif SC", "Songti SC", "STSong", serif;
 
   /* Sans — untuk teks isi. -apple-system memberi San Francisco di
      iPhone/Mac, Segoe UI di Windows. Keduanya lebih rapi dari Arial. */
-  --tpr-sans: 'Jost', -apple-system, BlinkMacSystemFont, 'Segoe UI',
-              'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei',
-              'Helvetica Neue', Helvetica, Arial, sans-serif;
+  --tpr-sans: "Jost", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans SC", sans-serif
 }
 
 /* ===== TPR HEADER (scoped .tpr-hdr) ===== */
