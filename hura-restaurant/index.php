@@ -295,7 +295,7 @@ $tpr_active = 'hura';   // sesuaikan per halaman
   <div class="pala-reviews__inner">
 
     <div class="pala-reviews__head">
-      <p class="pala-reviews__eyebrow eyebrow">Words From Our Guests</p>
+      <!-- <p class="pala-reviews__eyebrow eyebrow">Words From Our Guests</p> -->
       <h2 class="pala-reviews__title section-title" id="pala-reviews-title">宾客之声</h2>
     </div>
 
@@ -326,7 +326,7 @@ $tpr_active = 'hura';   // sesuaikan per halaman
             </div>
             <p class="pala-reviews__stars" aria-label="5 分，满分 5 分">★★★★★</p>
             <div class="pala-reviews__text">
-              <p>丛林中的美丽度假村！体验非常棒，工作人员友善又亲切。这是我们的蜜月旅行，他们把每一个细节都安排得特别用心、令人难忘。别墅干净、私密，从清晨到夜晚，丛林的氛围都像有魔力一般。整段入住都既宁静又奢华。</p>
+              <p>丛林里的一座美丽度假村！体验非常棒，工作人员热情又友善。这是我们的蜜月旅行，他们把每个细节都安排得格外用心，一切都特别而难忘。别墅干净、私密，从清晨到夜晚，丛林的氛围都美得像施了魔法。整个入住期间，宁静又奢华。</p>
             </div>
             <button class="pala-reviews__more" type="button" hidden>展开全文</button>
           </article>
@@ -343,13 +343,13 @@ $tpr_active = 'hura';   // sesuaikan per halaman
             </div>
             <p class="pala-reviews__stars" aria-label="5 分，满分 5 分">★★★★★</p>
             <div class="pala-reviews__text">
-              <p>氛围绝佳，设计精美，环境非常安静，是放松身心、亲近自然的完美之地。别墅干净私密，从清晨到夜晚，丛林的景致都令人着迷。工作人员的服务超出预期，整段入住都让人感到宁静而奢华。我们已经开始计划下一次再来了。</p>
+              <p>氛围绝佳，设计优美，环境非常宁静。是放松身心、亲近自然的理想之地。</p>
             </div>
             <button class="pala-reviews__more" type="button" hidden>展开全文</button>
           </article>
         </div>
 
-        <div class="pala-reviews__slide">
+        <!-- <div class="pala-reviews__slide">
           <article class="pala-reviews__card">
             <div class="pala-reviews__profile">
               <span class="pala-reviews__avatar" aria-hidden="true">S</span>
@@ -364,7 +364,7 @@ $tpr_active = 'hura';   // sesuaikan per halaman
             </div>
             <button class="pala-reviews__more" type="button" hidden>展开全文</button>
           </article>
-        </div>
+        </div> -->
 
         <div class="pala-reviews__slide">
           <article class="pala-reviews__card">
@@ -377,7 +377,7 @@ $tpr_active = 'hura';   // sesuaikan per halaman
             </div>
             <p class="pala-reviews__stars" aria-label="5 分，满分 5 分">★★★★★</p>
             <div class="pala-reviews__text">
-              <p>度假村美得令人惊叹！俯瞰丛林的泳池尤其震撼。工作人员为了让我们住得舒心，付出了远超预期的努力。一定会再来！</p>
+              <p>美得令人惊叹的度假村！俯瞰丛林的泳池让人屏息。工作人员尽心尽力，让我们的入住完美无缺。一定会再来！</p>
             </div>
             <button class="pala-reviews__more" type="button" hidden>展开全文</button>
           </article>
@@ -394,7 +394,7 @@ $tpr_active = 'hura';   // sesuaikan per halaman
             </div>
             <p class="pala-reviews__stars" aria-label="5 分，满分 5 分">★★★★★</p>
             <div class="pala-reviews__text">
-              <p>丛林深处的一处秘境。水疗体验非常出色，餐食也很美味。如果你想找一个宁静的度假地，强烈推荐这里。工作人员的用心让整趟旅程更加完美。</p>
+              <p>藏在丛林深处的宝藏。水疗非常出色，餐食也很美味。想找一处宁静度假地的人，强烈推荐。</p>
             </div>
             <button class="pala-reviews__more" type="button" hidden>展开全文</button>
           </article>
@@ -411,7 +411,7 @@ $tpr_active = 'hura';   // sesuaikan per halaman
             </div>
             <p class="pala-reviews__stars" aria-label="4 分，满分 5 分">★★★★☆</p>
             <div class="pala-reviews__text">
-              <p>景观非常好，房间宽敞干净。唯一的小问题是部分区域的 Wi-Fi 信号偏弱，但整体来说依然是一次很棒的体验。工作人员的服务无可挑剔。</p>
+              <p>很棒的地方，景色优美，房间宽敞整洁。唯一的小问题是部分区域 Wi-Fi 信号较弱，但整体体验非常好。</p>
             </div>
             <button class="pala-reviews__more" type="button" hidden>展开全文</button>
           </article>
@@ -428,7 +428,7 @@ $tpr_active = 'hura';   // sesuaikan per halaman
             </div>
             <p class="pala-reviews__stars" aria-label="5 分，满分 5 分">★★★★★</p>
             <div class="pala-reviews__text">
-              <p>这是我住过最好的一家酒店！从入住到退房，一切都无可挑剔。无边泳池、餐厅、服务——全都值五星。工作人员为了让我们住得舒心付出了很多，一定会再来。</p>
+              <p>这是我住过最好的酒店！从入住到退房，一切都无可挑剔。无边泳池、餐厅、服务，全都值得五星！</p>
             </div>
             <button class="pala-reviews__more" type="button" hidden>展开全文</button>
           </article>
@@ -437,7 +437,7 @@ $tpr_active = 'hura';   // sesuaikan per halaman
       </div>
     </div>
 
-    <p class="pala-reviews__note">评价来自入住宾客的真实反馈，原文为英文，中文为翻译版本。</p>
+    <p class="pala-reviews__note">评价原文为英文，此处为中文译文。</p>
 
   </div>
 </section>
