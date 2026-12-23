@@ -253,7 +253,7 @@ $tpr_active = 'home';
         <p>
           静心思考，从容行走，与所爱之人相伴，温柔地回归自我。我们相信真正的奢华，不是周边的陈设，而是它带给您的感受。
         </p>
-        <a href="<?php echo tpr_url('villas'); ?>" class="pala-villas__cta">了解更多</a>
+        <a href="<?php echo tpr_url('villas'); ?>" class="pala-villas__cta spec">了解更多</a>
       </div>
     </div>
 
@@ -282,7 +282,7 @@ $tpr_active = 'home';
                 <div class="pala-card__type">河畔别墅</div>
                 <h3 class="pala-card__name">Catur</h3>
                 <p class="pala-card__tagline">一方天地，二人时光</p>
-                <p class="pala-card__specs">1 卧 · 272 m² · 可住 2 人 · 2 层</p>
+                <p class="pala-card__specs spec">1 卧 · 272 m² · 可住 2 人 · 2 层</p>
               </div>
             </div>
           </a>
@@ -296,7 +296,7 @@ $tpr_active = 'home';
                 <div class="pala-card__type">河畔别墅</div>
                 <h3 class="pala-card__name">Batur</h3>
                 <p class="pala-card__tagline">静谧栖居，身心归所</p>
-                <p class="pala-card__specs">2 卧 · 424 m² · 可住 4 人 · 3 层</p>
+                <p class="pala-card__specs spec">2 卧 · 424 m² · 可住 4 人 · 3 层</p>
               </div>
             </div>
           </a>
@@ -311,7 +311,7 @@ $tpr_active = 'home';
                 <div class="pala-card__type">河畔别墅</div>
                 <h3 class="pala-card__name">Seraya</h3>
                 <p class="pala-card__tagline">水天无际，心自悠然</p>
-                <p class="pala-card__specs">2 卧 · 284 m² · 可住 4 人 · 1 层</p>
+                <p class="pala-card__specs spec">2 卧 · 284 m² · 可住 4 人 · 1 层</p>
               </div>
             </div>
           </a>
@@ -325,7 +325,7 @@ $tpr_active = 'home';
                 <div class="pala-card__type">疗愈别墅</div>
                 <h3 class="pala-card__name">塞拉雅</h3>
                 <p class="pala-card__tagline">森林温柔地将你留住</p>
-                <p class="pala-card__specs">1 卧室 + 私人水疗室 · 300 m² · 2–4 位宾客 · 1 层</p>
+                <p class="pala-card__specs spec">1 卧室 + 私人水疗室 · 300 m² · 2–4 位宾客 · 1 层</p>
               </div>
             </div>
           </a>
@@ -339,7 +339,7 @@ $tpr_active = 'home';
                 <div class="pala-card__type">私享宅邸</div>
                 <h3 class="pala-card__name">Sanghyang</h3>
                 <p class="pala-card__tagline">身在远方，亦如归家</p>
-                <p class="pala-card__specs">5 卧 · 1393 m² · 可住 10 人 · 3 层</p>
+                <p class="pala-card__specs spec">5 卧 · 1393 m² · 可住 10 人 · 3 层</p>
               </div>
             </div>
           </a>
@@ -353,7 +353,7 @@ $tpr_active = 'home';
                 <div class="pala-card__type">私享宅邸</div>
                 <h3 class="pala-card__name">Agung</h3>
                 <p class="pala-card__tagline">盛大欢聚，私享于此</p>
-                <p class="pala-card__specs">5 卧 · 2092 m² · 可住 10 人 · 2 层</p>
+                <p class="pala-card__specs spec">5 卧 · 2092 m² · 可住 10 人 · 2 层</p>
               </div>
             </div>
           </a>
@@ -409,7 +409,7 @@ $tpr_active = 'home';
         <a href="<?php echo tpr_url('wedding-events'); ?>">企业活动</a>
       </div>
 
-      <a href="<?php echo tpr_url('wedding-events'); ?>" class="pala-events__cta">筹划您的活动</a>
+      <a href="<?php echo tpr_url('wedding-events'); ?>" class="pala-events__cta spec">筹划您的活动</a>
 
     </div>
 
@@ -442,7 +442,7 @@ $tpr_active = 'home';
       <p class="pala-hura__text">
         这里的烹饪不事雕琢，尊重本地家常原有的风味。我们始终相信，饮食并非一场刻意安排的盛事，而是生活本身的节律，是日常中的脉动。一餐一食之间，感受脚下真实的土地，体会当地生活的温度。在这里，您无需匆忙，尽可安心停留。
       </p>
-      <a href="<?php echo tpr_url('hura-restaurant'); ?>" class="pala-hura__cta">预订餐位</a>
+      <a href="<?php echo tpr_url('hura-restaurant'); ?>" class="pala-hura__cta spec">预订餐位</a>
 
     </div>
   </div>
@@ -482,7 +482,7 @@ $tpr_active = 'home';
         巴厘岛的北部与东部，有着另一种步调：庙宇仍有人照料，仪式依旧举行，山川大地仍保留着古老的轮廓。巴厘文化在这里成形，也在这里静静延续。
       </p>
 
-      <a href="<?php echo tpr_url('experiences'); ?>" class="pala-beyond__cta">探索体验</a>
+      <a href="<?php echo tpr_url('experiences'); ?>" class="pala-beyond__cta spec">探索体验</a>
 
     </div>
 
@@ -676,7 +676,7 @@ $tpr_active = 'home';
       </div>
     </div>
 
-    <p class="pala-reviews__note">评价来自入住宾客的真实反馈，原文为英文，中文为翻译版本。</p>
+    <p class="pala-reviews__note spec">评价来自入住宾客的真实反馈，原文为英文，中文为翻译版本。</p>
 
   </div>
 </section>

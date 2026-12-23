@@ -14342,6 +14342,16 @@ a.pala-cm__item:focus-visible {
 	letter-spacing: 0;
 }
 
+.spec, 
+.pala-vp-card__features li, 
+.pala-vp-fac__list li,
+.pala-cf__group label {
+	font-family: var(--tpr-sans);
+	font-size: 13px;
+	line-height: 1.5;
+	letter-spacing: 0;
+}
+
 /* ------------------------------------------------------ mobile */
 
 @media (max-width: 768px) {
@@ -14352,6 +14362,10 @@ a.pala-cm__item:focus-visible {
 	.pala-mod {
 		align-items: flex-end;
 		padding: 0;
+	}
+
+	.spec {
+		font-size: 12px;
 	}
 
 	.pala-mod__box {

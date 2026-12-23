@@ -192,7 +192,7 @@ $tpr_active = 'hura';   // sesuaikan per halaman
     </button>
   </div>
 
-  <p class="pala-menu__note">点击书页或使用箭头翻页</p>
+  <p class="pala-menu__note spec">点击书页或使用箭头翻页</p>
 
 </section>
 <!-- =========== END SECTION 4: 菜单 =========== -->

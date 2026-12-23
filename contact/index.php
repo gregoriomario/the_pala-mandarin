@@ -268,7 +268,7 @@ $tpr_active = 'contact';   // sesuaikan per halaman
               <span class="pala-cf__loading">发送中…</span>
             </button>
 
-            <p class="pala-cf__note">
+            <p class="pala-cf__note spec">
               我们会在 24 小时内回复。您的信息仅用于回复本次咨询。
             </p>
           </form>
@@ -362,7 +362,7 @@ $tpr_active = 'contact';   // sesuaikan per halaman
               <span class="pala-cf__loading">发送中…</span>
             </button>
 
-            <p class="pala-cf__note">
+            <p class="pala-cf__note spec">
               我们会在 24 小时内回复，并附上场地与报价方案。
             </p>
           </form>

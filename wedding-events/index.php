@@ -144,7 +144,7 @@ $tpr_active = 'wedding';   // sesuaikan per halaman
           <button class="pala-vn__head" type="button" aria-expanded="true">
             <span class="pala-vn__number">01</span>
             <span class="pala-vn__head-text">
-              <span class="pala-vn__tag">阿贡别墅</span>
+              <span class="pala-vn__tag spec">阿贡别墅</span>
               <span class="pala-vn__name">主草坪</span>
             </span>
           </button>
@@ -153,15 +153,15 @@ $tpr_active = 'wedding';   // sesuaikan per halaman
             <div class="pala-vn__content-inner">
               <div class="pala-vn__stats">
                 <span class="pala-vn__stat">
-                  <span class="pala-vn__stat-label">容纳人数</span>
+                  <span class="pala-vn__stat-label spec">容纳人数</span>
                   <span class="pala-vn__stat-value">最多 200 位宾客</span>
                 </span>
                 <span class="pala-vn__stat">
-                  <span class="pala-vn__stat-label">面积</span>
+                  <span class="pala-vn__stat-label spec">面积</span>
                   <span class="pala-vn__stat-value">360 m²</span>
                 </span>
                 <span class="pala-vn__stat">
-                  <span class="pala-vn__stat-label">尺寸</span>
+                  <span class="pala-vn__stat-label spec">尺寸</span>
                   <span class="pala-vn__stat-value">20 × 18 m</span>
                 </span>
               </div>
@@ -173,7 +173,7 @@ $tpr_active = 'wedding';   // sesuaikan per halaman
                 专业厨房与独立服务通道。
               </p>
 
-              <a class="pala-vn__cta" href="<?php echo tpr_url('weddings/venues/main-agung'); ?>">查看场地详情</a>
+              <a class="pala-vn__cta spec" href="<?php echo tpr_url('weddings/venues/main-agung'); ?>">查看场地详情</a>
             </div>
           </div>
         </div>
@@ -183,7 +183,7 @@ $tpr_active = 'wedding';   // sesuaikan per halaman
           <button class="pala-vn__head" type="button" aria-expanded="false">
             <span class="pala-vn__number">02</span>
             <span class="pala-vn__head-text">
-              <span class="pala-vn__tag">桑香别墅</span>
+              <span class="pala-vn__tag spec">桑香别墅</span>
               <span class="pala-vn__name">屋顶露台</span>
             </span>
           </button>
@@ -192,11 +192,11 @@ $tpr_active = 'wedding';   // sesuaikan per halaman
             <div class="pala-vn__content-inner">
               <div class="pala-vn__stats">
                 <span class="pala-vn__stat">
-                  <span class="pala-vn__stat-label">容纳人数</span>
+                  <span class="pala-vn__stat-label spec">容纳人数</span>
                   <span class="pala-vn__stat-value">最多 45 位宾客</span>
                 </span>
                 <span class="pala-vn__stat">
-                  <span class="pala-vn__stat-label">面积</span>
+                  <span class="pala-vn__stat-label spec">面积</span>
                   <span class="pala-vn__stat-value">220 m²</span>
                 </span>
               </div>
@@ -208,7 +208,7 @@ $tpr_active = 'wedding';   // sesuaikan per halaman
                 屋顶露台自然承接一天的节奏。
               </p>
 
-              <a class="pala-vn__cta" href="<?php echo tpr_url('weddings/venues/rooftop-deck'); ?>">查看场地详情</a>
+              <a class="pala-vn__cta spec" href="<?php echo tpr_url('weddings/venues/rooftop-deck'); ?>">查看场地详情</a>
             </div>
           </div>
         </div>
@@ -218,7 +218,7 @@ $tpr_active = 'wedding';   // sesuaikan per halaman
           <button class="pala-vn__head" type="button" aria-expanded="false">
             <span class="pala-vn__number">03</span>
             <span class="pala-vn__head-text">
-              <span class="pala-vn__tag">Hura 餐厅</span>
+              <span class="pala-vn__tag spec">Hura 餐厅</span>
               <span class="pala-vn__name">餐厅与草坪</span>
             </span>
           </button>
@@ -227,15 +227,15 @@ $tpr_active = 'wedding';   // sesuaikan per halaman
             <div class="pala-vn__content-inner">
               <div class="pala-vn__stats">
                 <span class="pala-vn__stat">
-                  <span class="pala-vn__stat-label">容纳人数</span>
+                  <span class="pala-vn__stat-label spec">容纳人数</span>
                   <span class="pala-vn__stat-value">最多 60 位宾客</span>
                 </span>
                 <span class="pala-vn__stat">
-                  <span class="pala-vn__stat-label">面积</span>
+                  <span class="pala-vn__stat-label spec">面积</span>
                   <span class="pala-vn__stat-value">240 m²</span>
                 </span>
                 <span class="pala-vn__stat">
-                  <span class="pala-vn__stat-label">尺寸</span>
+                  <span class="pala-vn__stat-label spec">尺寸</span>
                   <span class="pala-vn__stat-value">24 × 10 m</span>
                 </span>
               </div>
@@ -247,7 +247,7 @@ $tpr_active = 'wedding';   // sesuaikan per halaman
                 适合小型婚礼与晚宴。
               </p>
 
-              <a class="pala-vn__cta" href="<?php echo tpr_url('weddings/venues/hura-restaurant'); ?>">查看场地详情</a>
+              <a class="pala-vn__cta spec" href="<?php echo tpr_url('weddings/venues/hura-restaurant'); ?>">查看场地详情</a>
             </div>
           </div>
         </div>
@@ -257,7 +257,7 @@ $tpr_active = 'wedding';   // sesuaikan per halaman
           <button class="pala-vn__head" type="button" aria-expanded="false">
             <span class="pala-vn__number">04</span>
             <span class="pala-vn__head-text">
-              <span class="pala-vn__tag">森林河畔</span>
+              <span class="pala-vn__tag spec">森林河畔</span>
               <span class="pala-vn__name">河畔场地</span>
             </span>
           </button>
@@ -266,15 +266,15 @@ $tpr_active = 'wedding';   // sesuaikan per halaman
             <div class="pala-vn__content-inner">
               <div class="pala-vn__stats">
                 <span class="pala-vn__stat">
-                  <span class="pala-vn__stat-label">容纳人数</span>
+                  <span class="pala-vn__stat-label spec">容纳人数</span>
                   <span class="pala-vn__stat-value">最多 60 位宾客</span>
                 </span>
                 <span class="pala-vn__stat">
-                  <span class="pala-vn__stat-label">面积</span>
+                  <span class="pala-vn__stat-label spec">面积</span>
                   <span class="pala-vn__stat-value">270 m²</span>
                 </span>
                 <span class="pala-vn__stat">
-                  <span class="pala-vn__stat-label">尺寸</span>
+                  <span class="pala-vn__stat-label spec">尺寸</span>
                   <span class="pala-vn__stat-value">21 × 13 m</span>
                 </span>
               </div>
@@ -286,7 +286,7 @@ $tpr_active = 'wedding';   // sesuaikan per halaman
                 适合仪式与河畔晚宴。
               </p>
 
-              <a class="pala-vn__cta" href="<?php echo tpr_url('weddings/venues/riverside'); ?>">查看场地详情</a>
+              <a class="pala-vn__cta spec" href="<?php echo tpr_url('weddings/venues/riverside'); ?>">查看场地详情</a>
             </div>
           </div>
         </div>
@@ -406,10 +406,10 @@ $tpr_active = 'wedding';   // sesuaikan per halaman
    
        <thead>
          <tr>
-           <th scope="col">场地</th>
-           <th scope="col">尺寸</th>
-           <th scope="col">面积</th>
-           <th scope="col">容纳人数</th>
+           <th scope="col" class="spec">场地</th>
+           <th scope="col" class="spec">尺寸</th>
+           <th scope="col" class="spec">面积</th>
+           <th scope="col" class="spec">容纳人数</th>
          </tr>
        </thead>
    

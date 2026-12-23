@@ -144,7 +144,7 @@ $tpr_active = 'villas';   // sesuaikan per halaman
           </a>
           <div class="pala-vp-card__body">
             <h2 class="pala-vp-card__name">河畔别墅 · Catur</h2>
-            <p class="pala-vp-card__specs">1 卧 · 272 m² · 2 层</p>
+            <p class="pala-vp-card__specs spec">1 卧 · 272 m² · 2 层</p>
 
             <ul class="pala-vp-card__features">
               <li><svg class="pala-vp-ico" viewBox="0 0 24 24"><use href="#i-tree"/></svg>森林与河谷景致</li>
@@ -170,7 +170,7 @@ $tpr_active = 'villas';   // sesuaikan per halaman
           </a>
           <div class="pala-vp-card__body">
             <h2 class="pala-vp-card__name">河畔别墅 · Batur</h2>
-            <p class="pala-vp-card__specs">2 卧 · 424 m² · 3 层</p>
+            <p class="pala-vp-card__specs spec">2 卧 · 424 m² · 3 层</p>
 
             <ul class="pala-vp-card__features">
               <li><svg class="pala-vp-ico" viewBox="0 0 24 24"><use href="#i-tree"/></svg>森林与河谷景致</li>
@@ -196,7 +196,7 @@ $tpr_active = 'villas';   // sesuaikan per halaman
           </a>
           <div class="pala-vp-card__body">
             <h2 class="pala-vp-card__name">河畔别墅 · Seraya</h2>
-            <p class="pala-vp-card__specs">2 卧 · 284 m² · 1 层</p>
+            <p class="pala-vp-card__specs spec">2 卧 · 284 m² · 1 层</p>
 
             <ul class="pala-vp-card__features">
               <li><svg class="pala-vp-ico" viewBox="0 0 24 24"><use href="#i-tree"/></svg>森林与河谷景致</li>
@@ -221,7 +221,7 @@ $tpr_active = 'villas';   // sesuaikan per halaman
           </a>
           <div class="pala-vp-card__body">
             <h2 class="pala-vp-card__name">疗愈别墅 · 塞拉雅 B</h2>
-            <p class="pala-vp-card__specs">1 卧室 + 私人水疗室 | 300 m² | 2–4 位宾客 | 1 层</p>
+            <p class="pala-vp-card__specs spec">1 卧室 + 私人水疗室 | 300 m² | 2–4 位宾客 | 1 层</p>
 
             <ul class="pala-vp-card__features">
               <li><svg class="pala-vp-ico" viewBox="0 0 24 24"><use href="#i-bed"/></svg>森林环抱主卧套房</li>
@@ -246,7 +246,7 @@ $tpr_active = 'villas';   // sesuaikan per halaman
           </a>
           <div class="pala-vp-card__body">
             <h2 class="pala-vp-card__name">私享宅邸 · Sanghyang</h2>
-            <p class="pala-vp-card__specs">5 卧 · 1393 m² · 3 层</p>
+            <p class="pala-vp-card__specs spec">5 卧 · 1393 m² · 3 层</p>
 
             <ul class="pala-vp-card__features">
               <li><svg class="pala-vp-ico" viewBox="0 0 24 24"><use href="#i-deck"/></svg>屋顶露台</li>
@@ -274,7 +274,7 @@ $tpr_active = 'villas';   // sesuaikan per halaman
           </a>
           <div class="pala-vp-card__body">
             <h2 class="pala-vp-card__name">私享宅邸 · Agung</h2>
-            <p class="pala-vp-card__specs">5 卧 · 2092 m² · 2 层</p>
+            <p class="pala-vp-card__specs spec">5 卧 · 2092 m² · 2 层</p>
 
             <ul class="pala-vp-card__features">
               <li><svg class="pala-vp-ico" viewBox="0 0 24 24"><use href="#i-lawn"/></svg>活动草坪</li>

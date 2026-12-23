@@ -326,7 +326,7 @@ $tpr_active = 'experiences';   // sesuaikan per halaman
             宁静日与 Ogoh&minus;Ogoh 巡游
             <span class="pala-fest__name-latin">Nyepi</span>
           </span>
-          <span class="pala-fest__tagline">
+          <span class="pala-fest__tagline spec">
             两天，两种极端。世上最不寻常的体验之一。
           </span>
         </span>
@@ -381,7 +381,7 @@ $tpr_active = 'experiences';   // sesuaikan per halaman
             加隆安节与库宁安节
             <span class="pala-fest__name-latin">Galungan &amp; Kuningan</span>
           </span>
-          <span class="pala-fest__tagline">
+          <span class="pala-fest__tagline spec">
             当祖先归来——整座岛屿一同庆祝。
           </span>
         </span>
@@ -437,7 +437,7 @@ $tpr_active = 'experiences';   // sesuaikan per halaman
             巴厘艺术节
             <span class="pala-fest__name-latin">Pesta Kesenian Bali</span>
           </span>
-          <span class="pala-fest__tagline">
+          <span class="pala-fest__tagline spec">
             整整一个月的活态文化——巴厘岛规模最大的年度艺术庆典。
           </span>
         </span>
@@ -508,7 +508,7 @@ $tpr_active = 'experiences';   // sesuaikan per halaman
       <figcaption class="pala-cta__card-info">
         <span class="pala-cta__card-region">巴厘岛北部</span>
         <span class="pala-cta__card-name">佩内格利普兰村</span>
-        <span class="pala-cta__card-desc">
+        <span class="pala-cta__card-desc spec">
           巴厘岛最整洁、最古老的村落之一——竹径深深，传统仍活在日常之中。
         </span>
       </figcaption>
@@ -520,7 +520,7 @@ $tpr_active = 'experiences';   // sesuaikan per halaman
       <figcaption class="pala-cta__card-info">
         <span class="pala-cta__card-region">文化古迹</span>
         <span class="pala-cta__card-name">古农卡威 · 塔曼西林</span>
-        <span class="pala-cta__card-desc">
+        <span class="pala-cta__card-desc spec">
           稻田旁的河谷崖壁上，凿刻着千年之前的石窟神龛。
         </span>
       </figcaption>
@@ -532,7 +532,7 @@ $tpr_active = 'experiences';   // sesuaikan per halaman
       <figcaption class="pala-cta__card-info">
         <span class="pala-cta__card-region">日出</span>
         <span class="pala-cta__card-name">巴图尔火山日出</span>
-        <span class="pala-cta__card-desc">
+        <span class="pala-cta__card-desc spec">
           破晓前启程攀登，换来云海与火山口之上的日出。
         </span>
       </figcaption>
@@ -544,7 +544,7 @@ $tpr_active = 'experiences';   // sesuaikan per halaman
       <figcaption class="pala-cta__card-info">
         <span class="pala-cta__card-region">巴厘岛东部</span>
         <span class="pala-cta__card-name">蒂尔塔冈加水宫</span>
-        <span class="pala-cta__card-desc">
+        <span class="pala-cta__card-desc spec">
           王家水宫：池水、喷泉，与踏石而过的莲池。
         </span>
       </figcaption>
