@@ -193,9 +193,9 @@ $tpr_active = 'contact';   // sesuaikan per halaman
 
     <!-- ---------- Tab ---------- -->
     <div class="pala-cf__tabs" role="tablist" data-cf-tablist aria-label="咨询类型">
-      <button class="pala-cf__tab is-active" type="button" role="tab"
+      <button class="pala-cf__tab new-button is-active" type="button" role="tab"
               data-cf-tab="general" aria-selected="true">一般预订</button>
-      <button class="pala-cf__tab" type="button" role="tab"
+      <button class="pala-cf__tab new-button" type="button" role="tab"
               data-cf-tab="event" aria-selected="false">活动、团体与婚礼</button>
     </div>
 
@@ -263,7 +263,7 @@ $tpr_active = 'contact';   // sesuaikan per halaman
                         placeholder="请告诉我们您的需求…" maxlength="1500"></textarea>
             </div>
 
-            <button class="pala-cf__submit" type="submit" data-cf-submit>
+            <button class="pala-cf__submit new-button" type="submit" data-cf-submit>
               <span class="pala-cf__text">发送咨询</span>
               <span class="pala-cf__loading">发送中…</span>
             </button>
@@ -357,7 +357,7 @@ $tpr_active = 'contact';   // sesuaikan per halaman
                         placeholder="请简单描述您的活动设想…" maxlength="1500" required></textarea>
             </div>
 
-            <button class="pala-cf__submit" type="submit" data-cf-submit>
+            <button class="pala-cf__submit new-button" type="submit" data-cf-submit>
               <span class="pala-cf__text">索取方案</span>
               <span class="pala-cf__loading">发送中…</span>
             </button>
