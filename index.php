@@ -193,8 +193,8 @@ $tpr_active = 'home';
                Ganti angka koordinat/nama kalau sudah punya POI resmi di Amap. -->
           <a href="https://uri.amap.com/marker?position=115.3016055,-8.509576&name=帕拉乌布度假村"
              target="_blank" rel="noopener">
-            Jl. Kelusu, Pejeng Kelod，Kec. Tampaksiring， <br>
-            Kabupaten Gianyar， Bali 80552
+            Jl. Kelusu, Pejeng Kelod, Kec. Tampaksiring,<br>
+            Kabupaten Gianyar, Bali 80552
           </a>
         </p>
       </div>
@@ -503,7 +503,7 @@ $tpr_active = 'home';
              width="800" height="600" loading="lazy" decoding="async">
         <figcaption class="pala-beyond__info">
           <span class="pala-beyond__region">人文</span>
-          <span class="pala-beyond__place">Gunung&nbsp;Kawi&nbsp;古迹·&nbsp;Tampaksiring</span>
+          <span class="pala-beyond__place">Gunung&nbsp;Kawi 古迹· Tampaksiring</span>
         </figcaption>
       </figure>
 
@@ -521,7 +521,7 @@ $tpr_active = 'home';
              width="800" height="600" loading="lazy" decoding="async">
         <figcaption class="pala-beyond__info">
           <span class="pala-beyond__region">巴厘岛东部</span>
-          <span class="pala-beyond__place">Tirta&nbsp;Gangga&nbsp;水宫</span>
+          <span class="pala-beyond__place">Tirta&nbsp;Gangga 水宫</span>
         </figcaption>
       </figure>
 

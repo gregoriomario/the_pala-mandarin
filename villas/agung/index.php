@@ -28,7 +28,7 @@ $villa = [
    'specs'       => '5 卧室 · 2092 m² · 10 位宾客 · 2 层',
 
    /* PERLU DIISI — harga Villa Agung */
-   'price'       => 'IDR 0,000,000',
+   'price'       => 'IDR 23,500,000',
    'price_unit'  => '/ 晚',
    'price_note'  => '门市价 · 含每日早餐',
 

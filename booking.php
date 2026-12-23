@@ -137,7 +137,7 @@
     function closeCal(){ panel.classList.remove('open'); backdrop.classList.remove('open'); refreshOpen(); }
 
     function renderMonth(idx,y,m){
-      $('title-'+idx).textContent = y+ " " + "年" + (m + 1) + " " + "月" ;
+      $('title-'+idx).textContent = y+ " " + "年" + " " + (m + 1) + " " + "月" ;
       var grid=$('grid-'+idx); grid.innerHTML='';
       var offset=(new Date(y,m,1).getDay()+6)%7;
       var days=new Date(y,m+1,0).getDate();
