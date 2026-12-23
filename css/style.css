@@ -23,6 +23,8 @@ body {
 	display: block;
 }
 
+
+
 /* ============================ BOOKING ============================ */
 .tpr-booking.is-open {
 	z-index: 100;
@@ -1933,8 +1935,8 @@ input.has-value[type="date"] {
 
 .pala-welcome__eyebrow {
 	margin: 0 0 22px;
-	font-family: var(--tpr-serif);
-	font-size: 22px; /* asli ±22px */
+	font-family: var(--tpr-sans);
+	font-size: 13px; /* asli ±22px */
 	font-style: normal;
 	font-weight: 400;
 	color: #7a7068;
@@ -2196,7 +2198,7 @@ input.has-value[type="date"] {
 /* ---------------- Judul ---------------- */
 .pala-villas__eyebrow {
 	margin: 0 0 18px;
-	font-size: 18px;
+	font-size: 13px;
 	font-weight: 400;
 	letter-spacing: 0.24em;
 	text-transform: uppercase;
@@ -2592,7 +2594,7 @@ input.has-value[type="date"] {
 
 .pala-events__eyebrow {
 	margin: 0 0 20px;
-	font-size: 12px;
+	/* font-size: 12px; */
 	letter-spacing: 0.28em;
 	text-transform: uppercase;
 	color: #9b8d7c;
@@ -14174,9 +14176,19 @@ a.pala-cm__item:focus-visible {
 	padding: 18px 40px;
 }
 
+.eyebrow{
+	font-family: var(--tpr-sans);
+	font-size: 13px;
+	line-height: 1.4;
+	letter-spacing: 0.2em;
+}
+
 /* ------------------------------------------------------ mobile */
 
 @media (max-width: 768px) {
+	.eyebrow {
+		font-size: 12px;
+	}
 	.pala-mod {
 		align-items: flex-end;
 		padding: 0;
@@ -14210,3 +14222,5 @@ button.pala-vn-bar__btn {
 	letter-spacing: 0.18em;
 	cursor: pointer;
 }
+
+

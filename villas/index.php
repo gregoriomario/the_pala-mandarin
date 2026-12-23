@@ -303,7 +303,7 @@ $tpr_active = 'villas';   // sesuaikan per halaman
   <section class="pala-vp-fac" aria-labelledby="pala-vp-fac-title">
     <div class="pala-vp-fac__inner">
 
-      <p class="pala-vp-fac__eyebrow">Facilities &amp; Amenities</p>
+      <p class="pala-vp-fac__eyebrow eyebrow">Facilities &amp; Amenities</p>
       <h2 class="pala-vp-fac__title" id="pala-vp-fac-title">设施与服务</h2>
       <p class="pala-vp-fac__lead">以下设施与服务，六栋别墅均已包含，无需额外付费。</p>
 
@@ -331,7 +331,7 @@ $tpr_active = 'villas';   // sesuaikan per halaman
     <div class="pala-vp-faq__inner">
 
       <div class="pala-vp-faq__head">
-        <p class="pala-vp-faq__eyebrow">Frequently Asked Questions</p>
+        <p class="pala-vp-faq__eyebrow eyebrow">Frequently Asked Questions</p>
         <h2 class="pala-vp-faq__title" id="pala-vp-faq-title">常见问题</h2>
       </div>
 

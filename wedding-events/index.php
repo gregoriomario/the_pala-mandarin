@@ -33,7 +33,7 @@ $tpr_active = 'wedding';   // sesuaikan per halaman
          decoding="async">
 
     <div class="pala-we-hero__content">
-      <p class="pala-we-hero__eyebrow">Weddings &amp; Events</p>
+      <p class="pala-we-hero__eyebrow eyebrow">Weddings &amp; Events</p>
 
       <h1 class="pala-we-hero__title" id="pala-we-hero-title">
         您的庆典<br>
@@ -83,7 +83,7 @@ $tpr_active = 'wedding';   // sesuaikan per halaman
          data-embed-url=""
          data-video-src="">
 
-  <p class="pala-wvid__eyebrow" id="pala-wvid-title">先睹为快</p>
+  <p class="pala-wvid__eyebrow eyebrow" id="pala-wvid-title">先睹为快</p>
 
   <p class="pala-wvid__caption">
     这里的每一场庆典都不相同。<br>
@@ -127,7 +127,7 @@ $tpr_active = 'wedding';   // sesuaikan per halaman
 <section class="pala-vn" aria-labelledby="pala-vn-title">
   <div class="pala-vn__inner">
 
-    <p class="pala-vn__eyebrow">The Venues</p>
+    <p class="pala-vn__eyebrow eyebrow">The Venues</p>
 
     <h2 class="pala-vn__title" id="pala-vn-title">
       一座庄园
@@ -344,7 +344,7 @@ $tpr_active = 'wedding';   // sesuaikan per halaman
 <section class="pala-ws" aria-labelledby="pala-ws-title">
 
   <div class="pala-ws__head">
-    <p class="pala-ws__eyebrow">Ready When You Are</p>
+    <p class="pala-ws__eyebrow eyebrow">Ready When You Are</p>
     <h2 class="pala-ws__title" id="pala-ws-title">我们已准备就绪</h2>
   </div>
 
@@ -396,7 +396,7 @@ $tpr_active = 'wedding';   // sesuaikan per halaman
 <div class="pala-cp" role="region" aria-labelledby="pala-cp-title">
 
    <div class="pala-cp__head">
-     <p class="pala-cp__eyebrow">Capacity &amp; Dimensions</p>
+     <p class="pala-cp__eyebrow eyebrow">Capacity &amp; Dimensions</p>
      <h2 class="pala-cp__title" id="pala-cp-title">容纳人数与尺寸</h2>
    </div>
    
@@ -530,7 +530,7 @@ $tpr_active = 'wedding';   // sesuaikan per halaman
       <div data-mo-formwrap>
 
         <div class="pala-mo__top">
-          <p class="pala-mo__eyebrow">Event Inquiry</p>
+          <p class="pala-mo__eyebrow eyebrow">Event Inquiry</p>
           <h2 class="pala-mo__title" id="pala-mo-title">筹划您的专属活动</h2>
           <p class="pala-mo__desc">
             请填写以下表单，我们的团队将尽快与您联系。
@@ -617,7 +617,7 @@ $tpr_active = 'wedding';   // sesuaikan per halaman
           </svg>
         </div>
 
-        <p class="pala-mo__eyebrow">Inquiry Received</p>
+        <p class="pala-mo__eyebrow eyebrow">Inquiry Received</p>
         <h3 class="pala-mo__success-title">感谢您的咨询</h3>
         <p class="pala-mo__success-desc">
           我们已收到您的信息，团队将在 24 小时内与您联系。<br>

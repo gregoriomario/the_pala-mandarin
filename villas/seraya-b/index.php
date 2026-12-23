@@ -210,7 +210,7 @@ $single  = count($groups) < 2;
       <?php if (!empty($villa['spa'])): ?>
         <div class="pala-ws2-box">
           <div class="pala-ws2-box__inner">
-            <p class="pala-ws2-box__eyebrow"><?php echo $villa['spa']['eyebrow']; ?></p>
+            <p class="pala-ws2-box__eyebrow eyebrow"><?php echo $villa['spa']['eyebrow']; ?></p>
             <h2 class="pala-ws2-box__title"><?php echo $villa['spa']['title']; ?></h2>
             <ul class="pala-ws2-box__list">
               <?php foreach ($villa['spa']['items'] as $item): ?>

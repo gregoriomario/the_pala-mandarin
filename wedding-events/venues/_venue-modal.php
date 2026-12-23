@@ -25,7 +25,7 @@ $modal_venue = trim(($venue['place_cn'] ?? '') . ' ' . ($venue['name_cn'] ?? '')
       <div class="pala-mod__form-wrap" data-mod-form-wrap>
 
          <div class="pala-mod__top">
-            <p class="pala-mod__eyebrow">活动咨询</p>
+            <p class="pala-mod__eyebrow eyebrow">活动咨询</p>
             <h2 class="pala-mod__title" id="pala-mod-title">规划您的专属活动</h2>
             <p class="pala-mod__desc">请填写下方表单，我们的团队将尽快与您联系。</p>
          </div>
@@ -98,7 +98,7 @@ $modal_venue = trim(($venue['place_cn'] ?? '') . ' ' . ($venue['name_cn'] ?? '')
       <!-- ==================== BERHASIL ==================== -->
       <div class="pala-mod__done" data-mod-done hidden>
          <div class="pala-mod__done-icon" aria-hidden="true">✓</div>
-         <p class="pala-mod__eyebrow">咨询已收到</p>
+         <p class="pala-mod__eyebrow eyebrow">咨询已收到</p>
          <h3 class="pala-mod__title">感谢您</h3>
          <p class="pala-mod__done-desc">
             您的咨询已成功提交，我们的团队将尽快与您联系。

@@ -156,10 +156,12 @@ function tpr_on($k, $active) { return $k === $active ? 'active' : ''; }
 
 .tpr-hdr-mobile a {
   display: block;
-  font-family: var(--tpr-serif);
+  font-family: var(--tpr-sans);
   color: #043323;
   text-decoration: none; padding: 14px 24px;
-  font-size: 17px; letter-spacing: .5px;
+  font-size: 16px; 
+  line-height: 1.4;
+  letter-spacing: 0.05em;
   text-transform: uppercase; border-bottom: 1px solid rgba(4,51,35,.07);
 }
 .tpr-hdr-mobile a:not(.tpr-hdr-mobile-book):hover { color: #b08d4f; }

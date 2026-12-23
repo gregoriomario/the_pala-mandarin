@@ -53,7 +53,7 @@ $of_link = 'mailto:enquiry@thepalaubudresort.com'
     </button>
 
     <div class="pala-of__body">
-      <p class="pala-of__eyebrow"><?php echo $of_name; ?>别墅</p>
+      <p class="pala-of__eyebrow eyebrow"><?php echo $of_name; ?>别墅</p>
 
       <p class="pala-of__title" id="pala-of-title">
         通过官网直接预订，享受我们为您保留的专属条件。

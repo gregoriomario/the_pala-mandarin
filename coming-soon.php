@@ -57,7 +57,7 @@ if (!isset($tpr_progress))   { $tpr_progress   = '60%'; }
         </svg>
       </div>
 
-      <p class="pala-soon__eyebrow"><?php echo $tpr_page_latin; ?></p>
+      <p class="pala-soon__eyebrow eyebrow"><?php echo $tpr_page_latin; ?></p>
 
       <h1 class="pala-soon__title"><?php echo $tpr_page_title; ?></h1>
 

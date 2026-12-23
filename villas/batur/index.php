@@ -232,7 +232,7 @@ $villa_book = 'mailto:enquiry@thepalaubudresort.com'
          <div class="pala-gal__inner">
 
             <div class="pala-gal__head">
-               <p class="pala-gal__eyebrow">Gallery</p>
+               <p class="pala-gal__eyebrow eyebrow">Gallery</p>
                <h2 class="pala-gal__title" id="pala-gal-title">图片集</h2>
             </div>
 

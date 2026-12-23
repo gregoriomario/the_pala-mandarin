@@ -34,7 +34,7 @@ $tpr_active = 'resort';   // sesuaikan per halaman
          decoding="async">
 
     <div class="pala-rs-hero__content">
-      <p class="pala-rs-hero__eyebrow">The Pala Ubud Resort</p>
+      <p class="pala-rs-hero__eyebrow eyebrow">The Pala Ubud Resort</p>
 
       <h1 class="pala-rs-hero__title" id="pala-rs-hero-title">静谧之乐</h1>
 
@@ -88,7 +88,7 @@ $tpr_active = 'resort';   // sesuaikan per halaman
 
   <!-- ---------- Judul ---------- -->
   <div class="pala-mp__head">
-    <p class="pala-mp__eyebrow">Masterplan</p>
+    <p class="pala-mp__eyebrow eyebrow">Masterplan</p>
     <h2 class="pala-mp__title" id="pala-mp-title">度假村平面图</h2>
     <p class="pala-mp__lead">点击地图上的标记，查看别墅与活动场地的详细信息。</p>
   </div>
@@ -263,7 +263,7 @@ $tpr_active = 'resort';   // sesuaikan per halaman
 <section class="pala-wv" aria-labelledby="pala-wv-title">
 
   <div class="pala-wv__content">
-    <p class="pala-wv__eyebrow">Within Your Villa</p>
+    <p class="pala-wv__eyebrow eyebrow">Within Your Villa</p>
     <h2 class="pala-wv__title" id="pala-wv-title">别墅内的服务</h2>
     <p class="pala-wv__subtitle">在您开口之前，一切已然备妥。</p>
 
@@ -294,7 +294,7 @@ $tpr_active = 'resort';   // sesuaikan per halaman
   <!-- ---------- Header ---------- -->
   <div class="pala-ae__header">
     <div class="pala-ae__head-left">
-      <p class="pala-ae__eyebrow">Around the Estate</p>
+      <p class="pala-ae__eyebrow eyebrow">Around the Estate</p>
       <h2 class="pala-ae__title" id="pala-ae-title">庄园周边体验</h2>
       <p class="pala-ae__subtitle">源自巴厘岛日常生活的文化体验</p>
     </div>
@@ -415,7 +415,7 @@ $tpr_active = 'resort';   // sesuaikan per halaman
 
   <!-- ---------- Kanan: teks ---------- -->
   <div class="pala-rv__content">
-    <p class="pala-rv__eyebrow">By the Riverside</p>
+    <p class="pala-rv__eyebrow eyebrow">By the Riverside</p>
     <h2 class="pala-rv__title" id="pala-rv-title">河畔时光</h2>
     <p class="pala-rv__subtitle">静止、修习，以及流水之声。</p>
 
@@ -435,7 +435,7 @@ $tpr_active = 'resort';   // sesuaikan per halaman
 <section class="pala-gk" aria-labelledby="pala-gk-title">
 
   <div class="pala-gk__head">
-    <p class="pala-gk__eyebrow">Good to Know</p>
+    <p class="pala-gk__eyebrow eyebrow">Good to Know</p>
     <h2 class="pala-gk__title" id="pala-gk-title">实用信息</h2>
   </div>
 

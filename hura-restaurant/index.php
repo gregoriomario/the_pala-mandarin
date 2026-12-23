@@ -33,7 +33,7 @@ $tpr_active = 'hura';   // sesuaikan per halaman
          decoding="async">
 
     <div class="pala-hr-hero__content">
-      <p class="pala-hr-hero__eyebrow">The Hura Restaurant</p>
+      <p class="pala-hr-hero__eyebrow eyebrow">The Hura Restaurant</p>
 
       <h1 class="pala-hr-hero__title">
         家常滋味<br>
@@ -164,7 +164,7 @@ $tpr_active = 'hura';   // sesuaikan per halaman
                      11.webp, 12.webp, 13.webp, 14.webp, 15.webp, 16.webp">
 
   <div class="pala-menu__head">
-    <p class="pala-menu__eyebrow">Our Menu</p>
+    <p class="pala-menu__eyebrow eyebrow">Our Menu</p>
     <h2 class="pala-menu__title" id="pala-menu-title">菜单</h2>
   </div>
 
@@ -201,7 +201,7 @@ $tpr_active = 'hura';   // sesuaikan per halaman
   <div class="pala-gal__inner">
 
     <div class="pala-gal__head">
-      <p class="pala-gal__eyebrow">Gallery</p>
+      <p class="pala-gal__eyebrow eyebrow">Gallery</p>
       <h2 class="pala-gal__title" id="pala-gal-title">图片集</h2>
     </div>
 
@@ -295,7 +295,7 @@ $tpr_active = 'hura';   // sesuaikan per halaman
   <div class="pala-reviews__inner">
 
     <div class="pala-reviews__head">
-      <p class="pala-reviews__eyebrow">Words From Our Guests</p>
+      <p class="pala-reviews__eyebrow eyebrow">Words From Our Guests</p>
       <h2 class="pala-reviews__title" id="pala-reviews-title">宾客之声</h2>
     </div>
 
@@ -463,7 +463,7 @@ $tpr_active = 'hura';   // sesuaikan per halaman
   <div class="pala-vp-faq__inner">
 
     <div class="pala-vp-faq__head">
-      <p class="pala-vp-faq__eyebrow">Frequently Asked Questions</p>
+      <p class="pala-vp-faq__eyebrow eyebrow">Frequently Asked Questions</p>
       <h2 class="pala-vp-faq__title" id="pala-hfaq-title">常见问题</h2>
     </div>
 

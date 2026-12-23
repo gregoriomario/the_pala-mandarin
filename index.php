@@ -166,7 +166,7 @@ $tpr_active = 'home';
       <?php require TPR_ROOT . '/booking.php'; ?>
     </div>
     <div class="pala-welcome__head">
-      <p class="pala-welcome__eyebrow">欢迎来到</p>
+      <p class="pala-welcome__eyebrow eyebrow">欢迎来到</p>
       <h2 class="pala-welcome__title" id="pala-welcome-title">The Pala Ubud Resort</h2>
       <p class="pala-welcome__location">印度尼西亚 · 巴厘岛</p>
     </div>
@@ -241,7 +241,7 @@ $tpr_active = 'home';
 
   <div class="pala-villas__inner">
 
-    <p class="pala-villas__eyebrow">别墅</p>
+    <p class="pala-villas__eyebrow eyebrow">别墅</p>
     <h2 class="pala-villas__title" id="pala-villas-title">静享其乐</h2>
 
     <div class="pala-villas__grid">
@@ -390,7 +390,7 @@ $tpr_active = 'home';
     <!-- KANAN: teks -->
     <div class="pala-events__text">
 
-      <p class="pala-events__eyebrow">活动与庆典</p>
+      <p class="pala-events__eyebrow eyebrow">活动与庆典</p>
 
       <h2 class="pala-events__title" id="pala-events-title">值得相聚的日子</h2>
 
@@ -424,7 +424,7 @@ $tpr_active = 'home';
   <div class="pala-hura__content">
     <div class="pala-hura__inner">
 
-      <p class="pala-hura__eyebrow">Hura 餐厅</p>
+      <p class="pala-hura__eyebrow eyebrow">Hura 餐厅</p>
 
       <h2 class="pala-hura__title" id="pala-hura-title">
         家常滋味,
@@ -464,7 +464,7 @@ $tpr_active = 'home';
     <!-- KIRI: teks -->
     <div class="pala-beyond__text">
 
-      <p class="pala-beyond__eyebrow">体验</p>
+      <p class="pala-beyond__eyebrow eyebrow">体验</p>
 
       <h2 class="pala-beyond__title" id="pala-beyond-title">
         <span class="pala-beyond__line pala-beyond__line--1">走出乌布</span>
@@ -534,7 +534,7 @@ $tpr_active = 'home';
   <div class="pala-reviews__inner">
 
     <div class="pala-reviews__head">
-      <p class="pala-reviews__eyebrow">Words From Our Guests</p>
+      <p class="pala-reviews__eyebrow eyebrow">Words From Our Guests</p>
       <h2 class="pala-reviews__title" id="pala-reviews-title">宾客之声</h2>
     </div>
 

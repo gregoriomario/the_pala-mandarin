@@ -267,7 +267,7 @@ $rt_book = 'mailto:enquiry@thepalaubudresort.com'
     <!-- ==================== 1. 页首 ==================== -->
     <section class="pala-rt-hero">
       <div class="pala-rt__wrap">
-        <p class="pala-rt-eyebrow">Main Rates</p>
+        <p class="pala-rt-eyebrow eyebrow">Main Rates</p>
         <h1 class="pala-rt-title">官方房价</h1>
         <p class="pala-rt-lead">
           别墅住宿与活动场地价格一览。所有价格均以印尼盾（IDR）计价，已含税及服务费。
