@@ -92,9 +92,11 @@ function tpr_on($k, $active) { return $k === $active ? 'active' : ''; }
 .tpr-hdr-nav { display: flex; align-items: center; gap: 32px; }
 
 .tpr-hdr-nav a {
-  font-family: var(--tpr-serif);
+  font-family: var(--tpr-sans);
   color: #043323; text-decoration: none;
-  font-size: 16px;
+  font-size: 15px;
+  line-spacing: 1.4;
+  letter-spacing: 0.05em;
   font-weight: 400;
   letter-spacing: .5px;
   text-transform: uppercase; white-space: nowrap;

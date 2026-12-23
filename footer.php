@@ -47,16 +47,21 @@ if (!defined('TPR_BASE')) { require $_SERVER['DOCUMENT_ROOT'] . '/cn/config.php'
 .tpr-ftr-col ul li { margin-bottom: 12px; }
 
 .tpr-ftr-col ul a {
-  font-family: var(--tpr-serif);
-  font-size: 17px; line-height: 1.4;
+  font-family: var(--tpr-sans);
+  font-size: 15px; 
+  line-height: 1.4;
+  letter-spacing: 0.05em;
   color: #043323; text-decoration: none; opacity: .88;
   transition: color .2s, opacity .2s;
 }
 .tpr-ftr-col ul a:hover { color: #b08d4f; opacity: 1; }
 
 .tpr-ftr-contact p {
-  font-family: var(--tpr-serif);
-  font-size: 16px; line-height: 1.55; color: #043323;
+  font-family: var(--tpr-sans);
+  font-size: 15px; 
+  line-height: 1.4; 
+  letter-spacing: 0.05em;
+  color: #043323;
   opacity: .88; margin-bottom: 16px;
 }
 .tpr-ftr-contact a { color: #043323; text-decoration: none; transition: color .2s; }
@@ -129,7 +134,7 @@ if (!defined('TPR_BASE')) { require $_SERVER['DOCUMENT_ROOT'] . '/cn/config.php'
 
       <div class="tpr-ftr-col tpr-ftr-contact">
         <h4>联系方式</h4>
-        <p>印度尼西亚 巴厘岛 吉安雅县 塔曼西林<br>Jl. Kelusu， Pejeng Kelod， Bali 80552</p>
+        <p>印度尼西亚 巴厘岛 吉安雅县 塔曼西林<br>Jl. Kelusu, Pejeng Kelod, Bali 80552</p>
         <p><a href="tel:+628113888565">+62 811-3888-565</a></p>
         <p><a href="mailto:enquiry@thepalaubudresort.com">enquiry@thepalaubudresort.com</a></p>
       </div>
