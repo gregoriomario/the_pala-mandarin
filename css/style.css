@@ -14681,6 +14681,14 @@ a.pala-cm__item:focus-visible {
 	letter-spacing: 0.08em;
 }
 
+.tagline{
+	font-family: var(--tpr-serif);
+	font-size: 20px;
+	line-height: 1.7;
+	letter-spacing: 0;
+}
+
+
 /* ------------------------------------------------------ mobile */
 
 @media (max-width: 768px) {
@@ -14699,6 +14707,10 @@ a.pala-cm__item:focus-visible {
 
 	.section-title{
 		font-size: 32px;
+	}
+
+	.tagline{
+		font-size: 18px;
 	}
 
 	.pala-mod__box {

@@ -40,7 +40,7 @@ $tpr_active = 'wedding';   // sesuaikan per halaman
         私密举行
       </h1>
 
-      <p class="pala-we-hero__subtitle">
+      <p class="pala-we-hero__subtitle tagline">
         在静谧之中，承载每一场庆典的喜悦。
       </p>
     </div>
@@ -58,7 +58,7 @@ $tpr_active = 'wedding';   // sesuaikan per halaman
 
     <div class="pala-wp__divider" aria-hidden="true"></div>
 
-    <p class="pala-wp__sub">
+    <p class="pala-wp__sub tagline">
       一处温柔容纳您的地方：所爱之人齐聚，温暖发自真心，
       每一刻都从容展开，自成节奏。
     </p>
@@ -85,7 +85,7 @@ $tpr_active = 'wedding';   // sesuaikan per halaman
 
   <p class="pala-wvid__eyebrow eyebrow" id="pala-wvid-title">先睹为快</p>
 
-  <p class="pala-wvid__caption">
+  <p class="pala-wvid__caption tagline">
     这里的每一场庆典都不相同。<br>
     这是其中之一。
   </p>

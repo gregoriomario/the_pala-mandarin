@@ -40,7 +40,7 @@ $tpr_active = 'hura';   // sesuaikan per halaman
         温暖人心
       </h1>
 
-      <p class="pala-hr-hero__subtitle">
+      <p class="pala-hr-hero__subtitle tagline">
         本地种植 · 简单烹调 · 慢慢品尝
       </p>
     </div>

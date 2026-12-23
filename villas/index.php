@@ -305,7 +305,7 @@ $tpr_active = 'villas';   // sesuaikan per halaman
 
       <p class="pala-vp-fac__eyebrow eyebrow">Facilities &amp; Amenities</p>
       <h2 class="pala-vp-fac__title section-title" id="pala-vp-fac-title">设施与服务</h2>
-      <p class="pala-vp-fac__lead">以下设施与服务，六栋别墅均已包含，无需额外付费。</p>
+      <p class="pala-vp-fac__lead tagline">以下设施与服务，六栋别墅均已包含，无需额外付费。</p>
 
       <ul class="pala-vp-fac__list">
         <li><svg class="pala-vp-ico-facilities" viewBox="0 0 24 24"><use href="#i-wifi"/></svg>免费 Starlink 卫星 Wi-Fi</li>

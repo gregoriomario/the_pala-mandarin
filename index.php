@@ -168,7 +168,7 @@ $tpr_active = 'home';
     <div class="pala-welcome__head">
       <p class="pala-welcome__eyebrow eyebrow">欢迎来到</p>
       <h2 class="pala-welcome__title section-title" id="pala-welcome-title">The Pala Ubud Resort</h2>
-      <p class="pala-welcome__location">印度尼西亚 · 巴厘岛</p>
+      <p class="pala-welcome__location tagline">印度尼西亚 · 巴厘岛</p>
     </div>
 
     <div class="pala-welcome__body">
@@ -245,7 +245,7 @@ $tpr_active = 'home';
     <h2 class="pala-villas__title section-title" id="pala-villas-title">静享其乐</h2>
 
     <div class="pala-villas__grid">
-      <div class="pala-villas__meta">
+      <div class="pala-villas__meta pala-welcome__location">
         五栋私人别墅，<br>俯临乌布 Pakerisan 圣河
       </div>
 
@@ -394,7 +394,7 @@ $tpr_active = 'home';
 
       <h2 class="pala-events__title section-title" id="pala-events-title">值得相聚的日子</h2>
 
-      <div class="pala-events__meta">
+      <div class="pala-events__meta tagline">
         <p>私密，无扰，温情相待。</p>
       </div>
 
@@ -433,7 +433,7 @@ $tpr_active = 'home';
 
       <div class="pala-hura__divider"></div>
 
-      <p class="pala-hura__subtitle">取自一方土地，烹其天然本味，享一席悠然时光。</p>
+      <p class="pala-hura__subtitle tagline">取自一方土地，烹其天然本味，享一席悠然时光。</p>
 
       <p class="pala-hura__text">
         Hura 并非一间需要盛装赴约的餐厅。它更像是一个让人不经意间反复归来的地方，晨起时，暮色里，一切自然而然。食物向来如此，承载着人们的来处、土地的馈赠，以及一方水土滋养生命的方式。
@@ -476,7 +476,7 @@ $tpr_active = 'home';
 
       <div class="pala-beyond__rule"></div>
 
-      <p class="pala-beyond__subtitle">被时光留住的巴厘岛</p>
+      <p class="pala-beyond__subtitle tagline">被时光留住的巴厘岛</p>
 
       <p class="pala-beyond__body">
         巴厘岛的北部与东部，有着另一种步调：庙宇仍有人照料，仪式依旧举行，山川大地仍保留着古老的轮廓。巴厘文化在这里成形，也在这里静静延续。
