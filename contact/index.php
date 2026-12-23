@@ -60,7 +60,7 @@ $tpr_active = 'contact';   // sesuaikan per halaman
 <section class="pala-cm" aria-labelledby="pala-cm-title">
   <div class="pala-cm__inner">
 
-    <h2 class="pala-cm__title" id="pala-cm-title">我们的位置</h2>
+    <h2 class="pala-cm__title section-title" id="pala-cm-title">我们的位置</h2>
 
     <p class="pala-cm__sub">
       欢迎联系我们的团队，我们会为您提供一对一的协助与解答。
@@ -188,7 +188,7 @@ $tpr_active = 'contact';   // sesuaikan per halaman
   <div class="pala-cf__inner">
 
     <div class="pala-cf__head">
-      <h2 class="pala-cf__title" id="pala-cf-title">在线咨询</h2>
+      <h2 class="pala-cf__title section-title" id="pala-cf-title">在线咨询</h2>
     </div>
 
     <!-- ---------- Tab ---------- -->

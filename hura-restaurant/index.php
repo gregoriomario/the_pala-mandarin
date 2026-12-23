@@ -51,7 +51,7 @@ $tpr_active = 'hura';   // sesuaikan per halaman
 <section class="pala-hp" aria-labelledby="pala-hp-title">
   <div class="pala-hp__inner">
 
-    <h2 class="pala-hp__title" id="pala-hp-title">Hura 餐厅</h2>
+    <h2 class="pala-hp__title section-title" id="pala-hp-title">Hura 餐厅</h2>
 
     <div class="pala-hp__divider" aria-hidden="true"></div>
 
@@ -82,7 +82,7 @@ $tpr_active = 'hura';   // sesuaikan per halaman
 <section class="pala-hres" aria-labelledby="pala-hres-title">
   <div class="pala-hres__inner">
 
-    <h2 class="pala-hres__title" id="pala-hres-title">预订餐位</h2>
+    <h2 class="pala-hres__title section-title" id="pala-hres-title">预订餐位</h2>
 
     <p class="pala-hres__desc">
       Hura 餐厅是别墅群的中心所在，选用新鲜的本地食材，提供传统与国际风味兼备的菜单，带来独特的用餐体验。
@@ -165,7 +165,7 @@ $tpr_active = 'hura';   // sesuaikan per halaman
 
   <div class="pala-menu__head">
     <p class="pala-menu__eyebrow eyebrow">Our Menu</p>
-    <h2 class="pala-menu__title" id="pala-menu-title">菜单</h2>
+    <h2 class="pala-menu__title section-title" id="pala-menu-title">菜单</h2>
   </div>
 
   <div class="pala-menu__scene">
@@ -202,7 +202,7 @@ $tpr_active = 'hura';   // sesuaikan per halaman
 
     <div class="pala-gal__head">
       <p class="pala-gal__eyebrow eyebrow">Gallery</p>
-      <h2 class="pala-gal__title" id="pala-gal-title">图片集</h2>
+      <h2 class="pala-gal__title section-title" id="pala-gal-title">图片集</h2>
     </div>
 
     <div class="pala-gal__grid">
@@ -296,7 +296,7 @@ $tpr_active = 'hura';   // sesuaikan per halaman
 
     <div class="pala-reviews__head">
       <p class="pala-reviews__eyebrow eyebrow">Words From Our Guests</p>
-      <h2 class="pala-reviews__title" id="pala-reviews-title">宾客之声</h2>
+      <h2 class="pala-reviews__title section-title" id="pala-reviews-title">宾客之声</h2>
     </div>
 
     <div class="pala-reviews__slider">
@@ -464,7 +464,7 @@ $tpr_active = 'hura';   // sesuaikan per halaman
 
     <div class="pala-vp-faq__head">
       <p class="pala-vp-faq__eyebrow eyebrow">Frequently Asked Questions</p>
-      <h2 class="pala-vp-faq__title" id="pala-hfaq-title">常见问题</h2>
+      <h2 class="pala-vp-faq__title section-title" id="pala-hfaq-title">常见问题</h2>
     </div>
 
     <details class="pala-vp-faq__item">

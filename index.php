@@ -167,7 +167,7 @@ $tpr_active = 'home';
     </div>
     <div class="pala-welcome__head">
       <p class="pala-welcome__eyebrow eyebrow">欢迎来到</p>
-      <h2 class="pala-welcome__title" id="pala-welcome-title">The Pala Ubud Resort</h2>
+      <h2 class="pala-welcome__title section-title" id="pala-welcome-title">The Pala Ubud Resort</h2>
       <p class="pala-welcome__location">印度尼西亚 · 巴厘岛</p>
     </div>
 
@@ -242,7 +242,7 @@ $tpr_active = 'home';
   <div class="pala-villas__inner">
 
     <p class="pala-villas__eyebrow eyebrow">别墅</p>
-    <h2 class="pala-villas__title" id="pala-villas-title">静享其乐</h2>
+    <h2 class="pala-villas__title section-title" id="pala-villas-title">静享其乐</h2>
 
     <div class="pala-villas__grid">
       <div class="pala-villas__meta">
@@ -392,7 +392,7 @@ $tpr_active = 'home';
 
       <p class="pala-events__eyebrow eyebrow">活动与庆典</p>
 
-      <h2 class="pala-events__title" id="pala-events-title">值得相聚的日子</h2>
+      <h2 class="pala-events__title section-title" id="pala-events-title">值得相聚的日子</h2>
 
       <div class="pala-events__meta">
         <p>私密，无扰，温情相待。</p>
@@ -426,7 +426,7 @@ $tpr_active = 'home';
 
       <p class="pala-hura__eyebrow eyebrow">Hura 餐厅</p>
 
-      <h2 class="pala-hura__title" id="pala-hura-title">
+      <h2 class="pala-hura__title section-title" id="pala-hura-title">
         家常滋味,
         <span>温暖人心</span>
       </h2>
@@ -467,11 +467,11 @@ $tpr_active = 'home';
       <p class="pala-beyond__eyebrow eyebrow">体验</p>
 
       <h2 class="pala-beyond__title" id="pala-beyond-title">
-        <span class="pala-beyond__line pala-beyond__line--1">走出乌布</span>
+        <span class="pala-beyond__line pala-beyond__line--1 section-title">走出乌布</span>
         <br>
-        <span class="pala-beyond__line pala-beyond__line--2">向北</span>
+        <span class="pala-beyond__line pala-beyond__line--2 section-title">向北</span>
         <br>
-        <span class="pala-beyond__line pala-beyond__line--3">向东</span>
+        <span class="pala-beyond__line pala-beyond__line--3 section-title">向东</span>
       </h2>
 
       <div class="pala-beyond__rule"></div>
@@ -535,7 +535,7 @@ $tpr_active = 'home';
 
     <div class="pala-reviews__head">
       <p class="pala-reviews__eyebrow eyebrow">Words From Our Guests</p>
-      <h2 class="pala-reviews__title" id="pala-reviews-title">宾客之声</h2>
+      <h2 class="pala-reviews__title section-title" id="pala-reviews-title">宾客之声</h2>
     </div>
 
     <div class="pala-reviews__slider">

@@ -304,7 +304,7 @@ $tpr_active = 'villas';   // sesuaikan per halaman
     <div class="pala-vp-fac__inner">
 
       <p class="pala-vp-fac__eyebrow eyebrow">Facilities &amp; Amenities</p>
-      <h2 class="pala-vp-fac__title" id="pala-vp-fac-title">设施与服务</h2>
+      <h2 class="pala-vp-fac__title section-title" id="pala-vp-fac-title">设施与服务</h2>
       <p class="pala-vp-fac__lead">以下设施与服务，六栋别墅均已包含，无需额外付费。</p>
 
       <ul class="pala-vp-fac__list">

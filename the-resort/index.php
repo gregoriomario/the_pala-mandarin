@@ -89,7 +89,7 @@ $tpr_active = 'resort';   // sesuaikan per halaman
   <!-- ---------- Judul ---------- -->
   <div class="pala-mp__head">
     <p class="pala-mp__eyebrow eyebrow">Masterplan</p>
-    <h2 class="pala-mp__title" id="pala-mp-title">度假村平面图</h2>
+    <h2 class="pala-mp__title section-title" id="pala-mp-title">度假村平面图</h2>
     <p class="pala-mp__lead">点击地图上的标记，查看别墅与活动场地的详细信息。</p>
   </div>
 
@@ -264,7 +264,7 @@ $tpr_active = 'resort';   // sesuaikan per halaman
 
   <div class="pala-wv__content">
     <p class="pala-wv__eyebrow eyebrow">Within Your Villa</p>
-    <h2 class="pala-wv__title" id="pala-wv-title">别墅内的服务</h2>
+    <h2 class="pala-wv__title section-title" id="pala-wv-title">别墅内的服务</h2>
     <p class="pala-wv__subtitle">在您开口之前，一切已然备妥。</p>
 
     <ul class="pala-wv__list">
@@ -295,7 +295,7 @@ $tpr_active = 'resort';   // sesuaikan per halaman
   <div class="pala-ae__header">
     <div class="pala-ae__head-left">
       <p class="pala-ae__eyebrow eyebrow">Around the Estate</p>
-      <h2 class="pala-ae__title" id="pala-ae-title">庄园周边体验</h2>
+      <h2 class="pala-ae__title section-title" id="pala-ae-title">庄园周边体验</h2>
       <p class="pala-ae__subtitle">源自巴厘岛日常生活的文化体验</p>
     </div>
 
@@ -416,7 +416,7 @@ $tpr_active = 'resort';   // sesuaikan per halaman
   <!-- ---------- Kanan: teks ---------- -->
   <div class="pala-rv__content">
     <p class="pala-rv__eyebrow eyebrow">By the Riverside</p>
-    <h2 class="pala-rv__title" id="pala-rv-title">河畔时光</h2>
+    <h2 class="pala-rv__title section-title" id="pala-rv-title">河畔时光</h2>
     <p class="pala-rv__subtitle">静止、修习，以及流水之声。</p>
 
     <ul class="pala-rv__list">

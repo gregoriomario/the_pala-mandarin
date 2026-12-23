@@ -139,7 +139,7 @@ $rt_book = 'mailto:enquiry@thepalaubudresort.com'
 
         <div class="pala-rt-head">
           <div>
-            <h2 class="pala-rt-h2" id="rt-villas">别墅住宿</h2>
+            <h2 class="pala-rt-h2 section-title" id="rt-villas">别墅住宿</h2>
             <p class="pala-rt-sub">每晚价格 · 印尼盾 · 共 15 间客房 · 整座庄园</p>
           </div>
           <a class="pala-rt-link" href="<?php echo tpr_url('the-resort'); ?>">了解度假村 →</a>
@@ -179,7 +179,7 @@ $rt_book = 'mailto:enquiry@thepalaubudresort.com'
 
         <div class="pala-rt-head">
           <div>
-            <h2 class="pala-rt-h2" id="rt-venues">活动场地费</h2>
+            <h2 class="pala-rt-h2 section-title" id="rt-venues">活动场地费</h2>
             <p class="pala-rt-sub">每场活动 · 印尼盾 · 4 处场地 · 整座庄园</p>
           </div>
           <a class="pala-rt-link" href="<?php echo tpr_url('wedding-events'); ?>">查看婚礼与活动 →</a>
@@ -231,7 +231,7 @@ $rt_book = 'mailto:enquiry@thepalaubudresort.com'
         <!-- ---- 班扎村社费 ---- -->
         <div class="pala-rt-banjar">
           <div>
-            <h3 class="pala-rt-h2" style="font-size:28px;margin-bottom:14px">班扎（Banjar）村社费</h3>
+            <h3 class="pala-rt-h2 section-title" style="font-size:28px;margin-bottom:14px">班扎（Banjar）村社费</h3>
             <p>
               所有活动均需向当地巴厘村社（Banjar）缴纳一笔捐助费，用于支持社区事务。费用按宾客人数分档如下。
             </p>

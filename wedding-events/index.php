@@ -51,7 +51,7 @@ $tpr_active = 'wedding';   // sesuaikan per halaman
 <section class="pala-wp" aria-labelledby="pala-wp-title">
   <div class="pala-wp__inner">
 
-    <h2 class="pala-wp__main" id="pala-wp-title">
+    <h2 class="pala-wp__main section-title"  id="pala-wp-title">
       最好的庆典<br>
       宛如归家
     </h2>
@@ -129,7 +129,7 @@ $tpr_active = 'wedding';   // sesuaikan per halaman
 
     <p class="pala-vn__eyebrow eyebrow">The Venues</p>
 
-    <h2 class="pala-vn__title" id="pala-vn-title">
+    <h2 class="pala-vn__title section-title" id="pala-vn-title">
       一座庄园
       <span class="pala-vn__indent">四处场地</span>
     </h2>
@@ -345,7 +345,7 @@ $tpr_active = 'wedding';   // sesuaikan per halaman
 
   <div class="pala-ws__head">
     <p class="pala-ws__eyebrow eyebrow">Ready When You Are</p>
-    <h2 class="pala-ws__title" id="pala-ws-title">我们已准备就绪</h2>
+    <h2 class="pala-ws__title section-title" id="pala-ws-title">我们已准备就绪</h2>
   </div>
 
   <!-- 01 -->
@@ -397,7 +397,7 @@ $tpr_active = 'wedding';   // sesuaikan per halaman
 
    <div class="pala-cp__head">
      <p class="pala-cp__eyebrow eyebrow">Capacity &amp; Dimensions</p>
-     <h2 class="pala-cp__title" id="pala-cp-title">容纳人数与尺寸</h2>
+     <h2 class="pala-cp__title section-title" id="pala-cp-title">容纳人数与尺寸</h2>
    </div>
    
    <div class="pala-cp__wrap" tabindex="0" role="region" aria-labelledby="pala-cp-title">

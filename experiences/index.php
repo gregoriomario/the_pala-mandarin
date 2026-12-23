@@ -47,7 +47,7 @@ $tpr_active = 'experiences';   // sesuaikan per halaman
 
   <div class="pala-cal__intro">
     <p class="pala-cal__eyebrow eyebrow">When to Visit Bali</p>
-    <h2 class="pala-cal__title" id="pala-cal-title">何时来巴厘岛</h2>
+    <h2 class="pala-cal__title section-title" id="pala-cal-title">何时来巴厘岛</h2>
     <p class="pala-cal__sub">
       巴厘岛只有两个季节。但在这两季之中，每个月都有各自的样子。
     </p>
@@ -305,7 +305,7 @@ $tpr_active = 'experiences';   // sesuaikan per halaman
 
   <div class="pala-fest__intro">
     <p class="pala-fest__eyebrow eyebrow">Bali Festival Calendar</p>
-    <h2 class="pala-fest__title" id="pala-fest-title">巴厘岛节庆日历</h2>
+    <h2 class="pala-fest__title section-title" id="pala-fest-title">巴厘岛节庆日历</h2>
     <p class="pala-fest__sub">
       三个值得为之安排行程的理由。
     </p>
@@ -554,7 +554,7 @@ $tpr_active = 'experiences';   // sesuaikan per halaman
 
   <p class="pala-cta__eyebrow eyebrow">Plan Your Journey</p>
 
-  <h2 class="pala-cta__title" id="pala-cta-title">
+  <h2 class="pala-cta__title section-title" id="pala-cta-title">
     每个季节<br>
     都有前来的理由
   </h2>
