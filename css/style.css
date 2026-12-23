@@ -10147,6 +10147,10 @@ a.pala-hres__card:focus-visible {
 	margin: 0 auto 3rem;
 }
 
+.pala-cta__cards figure.pala-cta__card{
+	margin: 0;
+}
+
 .pala-cta__card {
 	position: relative;
 	overflow: hidden;
