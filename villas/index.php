@@ -156,8 +156,8 @@ $tpr_active = 'villas';   // sesuaikan per halaman
             </ul>
 
             <div class="pala-vp-card__actions">
-              <a class="pala-vp-btn pala-vp-btn--ghost" href="<?php echo tpr_url('villas/catur'); ?>">查看详情</a>
-              <a class="pala-vp-btn pala-vp-btn--solid" href="mailto:enquiry@thepalaubudresort.com?subject=%E9%A2%84%E8%AE%A2%E5%92%A8%E8%AF%A2%20%C2%B7%20%E5%8D%A1%E5%9B%BE%E5%B0%94%E5%88%AB%E5%A2%85&body=%E6%82%A8%E5%A5%BD%EF%BC%8C%E6%88%91%E6%83%B3%E5%92%A8%E8%AF%A2%E5%8D%A1%E5%9B%BE%E5%B0%94%E5%88%AB%E5%A2%85%E7%9A%84%E9%A2%84%E8%AE%A2%EF%BC%9A%0D%0A%0D%0A%E5%85%A5%E4%BD%8F%E6%97%A5%E6%9C%9F%EF%BC%9A%0D%0A%E9%80%80%E6%88%BF%E6%97%A5%E6%9C%9F%EF%BC%9A%0D%0A%E5%85%A5%E4%BD%8F%E4%BA%BA%E6%95%B0%EF%BC%9A%0D%0A%E8%81%94%E7%B3%BB%E7%94%B5%E8%AF%9D%EF%BC%9A%0D%0A%0D%0A">咨询预订</a>
+              <a class="pala-vp-btn pala-vp-btn--ghost new-button" href="<?php echo tpr_url('villas/catur'); ?>">查看详情</a>
+              <a class="pala-vp-btn pala-vp-btn--solid new-button" href="mailto:enquiry@thepalaubudresort.com?subject=%E9%A2%84%E8%AE%A2%E5%92%A8%E8%AF%A2%20%C2%B7%20%E5%8D%A1%E5%9B%BE%E5%B0%94%E5%88%AB%E5%A2%85&body=%E6%82%A8%E5%A5%BD%EF%BC%8C%E6%88%91%E6%83%B3%E5%92%A8%E8%AF%A2%E5%8D%A1%E5%9B%BE%E5%B0%94%E5%88%AB%E5%A2%85%E7%9A%84%E9%A2%84%E8%AE%A2%EF%BC%9A%0D%0A%0D%0A%E5%85%A5%E4%BD%8F%E6%97%A5%E6%9C%9F%EF%BC%9A%0D%0A%E9%80%80%E6%88%BF%E6%97%A5%E6%9C%9F%EF%BC%9A%0D%0A%E5%85%A5%E4%BD%8F%E4%BA%BA%E6%95%B0%EF%BC%9A%0D%0A%E8%81%94%E7%B3%BB%E7%94%B5%E8%AF%9D%EF%BC%9A%0D%0A%0D%0A">咨询预订</a>
             </div>
           </div>
         </article>
@@ -182,8 +182,8 @@ $tpr_active = 'villas';   // sesuaikan per halaman
             </ul>
 
             <div class="pala-vp-card__actions">
-              <a class="pala-vp-btn pala-vp-btn--ghost" href="<?php echo tpr_url('villas/batur'); ?>">查看详情</a>
-              <a class="pala-vp-btn pala-vp-btn--solid" href="mailto:enquiry@thepalaubudresort.com?subject=%E9%A2%84%E8%AE%A2%E5%92%A8%E8%AF%A2%20%C2%B7%20%E5%B7%B4%E5%9B%BE%E5%B0%94%E5%88%AB%E5%A2%85&body=%E6%82%A8%E5%A5%BD%EF%BC%8C%E6%88%91%E6%83%B3%E5%92%A8%E8%AF%A2%E5%B7%B4%E5%9B%BE%E5%B0%94%E5%88%AB%E5%A2%85%E7%9A%84%E9%A2%84%E8%AE%A2%EF%BC%9A%0D%0A%0D%0A%E5%85%A5%E4%BD%8F%E6%97%A5%E6%9C%9F%EF%BC%9A%0D%0A%E9%80%80%E6%88%BF%E6%97%A5%E6%9C%9F%EF%BC%9A%0D%0A%E5%85%A5%E4%BD%8F%E4%BA%BA%E6%95%B0%EF%BC%9A%0D%0A%E8%81%94%E7%B3%BB%E7%94%B5%E8%AF%9D%EF%BC%9A%0D%0A%0D%0A">咨询预订</a>
+              <a class="pala-vp-btn pala-vp-btn--ghost new-button" href="<?php echo tpr_url('villas/batur'); ?>">查看详情</a>
+              <a class="pala-vp-btn pala-vp-btn--solid new-button" href="mailto:enquiry@thepalaubudresort.com?subject=%E9%A2%84%E8%AE%A2%E5%92%A8%E8%AF%A2%20%C2%B7%20%E5%B7%B4%E5%9B%BE%E5%B0%94%E5%88%AB%E5%A2%85&body=%E6%82%A8%E5%A5%BD%EF%BC%8C%E6%88%91%E6%83%B3%E5%92%A8%E8%AF%A2%E5%B7%B4%E5%9B%BE%E5%B0%94%E5%88%AB%E5%A2%85%E7%9A%84%E9%A2%84%E8%AE%A2%EF%BC%9A%0D%0A%0D%0A%E5%85%A5%E4%BD%8F%E6%97%A5%E6%9C%9F%EF%BC%9A%0D%0A%E9%80%80%E6%88%BF%E6%97%A5%E6%9C%9F%EF%BC%9A%0D%0A%E5%85%A5%E4%BD%8F%E4%BA%BA%E6%95%B0%EF%BC%9A%0D%0A%E8%81%94%E7%B3%BB%E7%94%B5%E8%AF%9D%EF%BC%9A%0D%0A%0D%0A">咨询预订</a>
             </div>
           </div>
         </article>
@@ -207,8 +207,8 @@ $tpr_active = 'villas';   // sesuaikan per halaman
             </ul>
 
             <div class="pala-vp-card__actions">
-              <a class="pala-vp-btn pala-vp-btn--ghost" href="<?php echo tpr_url('villas/seraya-a'); ?>">查看详情</a>
-              <a class="pala-vp-btn pala-vp-btn--solid" href="mailto:enquiry@thepalaubudresort.com?subject=%E9%A2%84%E8%AE%A2%E5%92%A8%E8%AF%A2%20%C2%B7%20%E5%A1%9E%E6%8B%89%E9%9B%85%20A%20%E5%88%AB%E5%A2%85&body=%E6%82%A8%E5%A5%BD%EF%BC%8C%E6%88%91%E6%83%B3%E5%92%A8%E8%AF%A2%E5%A1%9E%E6%8B%89%E9%9B%85%20A%20%E5%88%AB%E5%A2%85%E7%9A%84%E9%A2%84%E8%AE%A2%EF%BC%9A%0D%0A%0D%0A%E5%85%A5%E4%BD%8F%E6%97%A5%E6%9C%9F%EF%BC%9A%0D%0A%E9%80%80%E6%88%BF%E6%97%A5%E6%9C%9F%EF%BC%9A%0D%0A%E5%85%A5%E4%BD%8F%E4%BA%BA%E6%95%B0%EF%BC%9A%0D%0A%E8%81%94%E7%B3%BB%E7%94%B5%E8%AF%9D%EF%BC%9A%0D%0A%0D%0A">咨询预订</a>
+              <a class="pala-vp-btn pala-vp-btn--ghost new-button" href="<?php echo tpr_url('villas/seraya-a'); ?>">查看详情</a>
+              <a class="pala-vp-btn pala-vp-btn--solid new-button" href="mailto:enquiry@thepalaubudresort.com?subject=%E9%A2%84%E8%AE%A2%E5%92%A8%E8%AF%A2%20%C2%B7%20%E5%A1%9E%E6%8B%89%E9%9B%85%20A%20%E5%88%AB%E5%A2%85&body=%E6%82%A8%E5%A5%BD%EF%BC%8C%E6%88%91%E6%83%B3%E5%92%A8%E8%AF%A2%E5%A1%9E%E6%8B%89%E9%9B%85%20A%20%E5%88%AB%E5%A2%85%E7%9A%84%E9%A2%84%E8%AE%A2%EF%BC%9A%0D%0A%0D%0A%E5%85%A5%E4%BD%8F%E6%97%A5%E6%9C%9F%EF%BC%9A%0D%0A%E9%80%80%E6%88%BF%E6%97%A5%E6%9C%9F%EF%BC%9A%0D%0A%E5%85%A5%E4%BD%8F%E4%BA%BA%E6%95%B0%EF%BC%9A%0D%0A%E8%81%94%E7%B3%BB%E7%94%B5%E8%AF%9D%EF%BC%9A%0D%0A%0D%0A">咨询预订</a>
             </div>
           </div>
         </article>
@@ -232,8 +232,8 @@ $tpr_active = 'villas';   // sesuaikan per halaman
             </ul>
 
             <div class="pala-vp-card__actions">
-              <a class="pala-vp-btn pala-vp-btn--ghost" href="<?php echo tpr_url('villas/seraya-b'); ?>">查看详情</a>
-              <a class="pala-vp-btn pala-vp-btn--solid" href="mailto:enquiry@thepalaubudresort.com?subject=%E9%A2%84%E8%AE%A2%E5%92%A8%E8%AF%A2%20%C2%B7%20%E5%A1%9E%E6%8B%89%E9%9B%85%20B%20%E5%88%AB%E5%A2%85&body=%E6%82%A8%E5%A5%BD%EF%BC%8C%E6%88%91%E6%83%B3%E5%92%A8%E8%AF%A2%E5%A1%9E%E6%8B%89%E9%9B%85%20B%20%E5%88%AB%E5%A2%85%E7%9A%84%E9%A2%84%E8%AE%A2%EF%BC%9A%0D%0A%0D%0A%E5%85%A5%E4%BD%8F%E6%97%A5%E6%9C%9F%EF%BC%9A%0D%0A%E9%80%80%E6%88%BF%E6%97%A5%E6%9C%9F%EF%BC%9A%0D%0A%E5%85%A5%E4%BD%8F%E4%BA%BA%E6%95%B0%EF%BC%9A%0D%0A%E8%81%94%E7%B3%BB%E7%94%B5%E8%AF%9D%EF%BC%9A%0D%0A%0D%0A">咨询预订</a>
+              <a class="pala-vp-btn pala-vp-btn--ghost new-button" href="<?php echo tpr_url('villas/seraya-b'); ?>">查看详情</a>
+              <a class="pala-vp-btn pala-vp-btn--solid new-button" href="mailto:enquiry@thepalaubudresort.com?subject=%E9%A2%84%E8%AE%A2%E5%92%A8%E8%AF%A2%20%C2%B7%20%E5%A1%9E%E6%8B%89%E9%9B%85%20B%20%E5%88%AB%E5%A2%85&body=%E6%82%A8%E5%A5%BD%EF%BC%8C%E6%88%91%E6%83%B3%E5%92%A8%E8%AF%A2%E5%A1%9E%E6%8B%89%E9%9B%85%20B%20%E5%88%AB%E5%A2%85%E7%9A%84%E9%A2%84%E8%AE%A2%EF%BC%9A%0D%0A%0D%0A%E5%85%A5%E4%BD%8F%E6%97%A5%E6%9C%9F%EF%BC%9A%0D%0A%E9%80%80%E6%88%BF%E6%97%A5%E6%9C%9F%EF%BC%9A%0D%0A%E5%85%A5%E4%BD%8F%E4%BA%BA%E6%95%B0%EF%BC%9A%0D%0A%E8%81%94%E7%B3%BB%E7%94%B5%E8%AF%9D%EF%BC%9A%0D%0A%0D%0A">咨询预订</a>
             </div>
           </div>
         </article> -->
@@ -260,8 +260,8 @@ $tpr_active = 'villas';   // sesuaikan per halaman
             </ul>
 
             <div class="pala-vp-card__actions">
-              <a class="pala-vp-btn pala-vp-btn--ghost" href="<?php echo tpr_url('villas/sanghyang'); ?>">查看详情</a>
-              <a class="pala-vp-btn pala-vp-btn--solid" href="mailto:enquiry@thepalaubudresort.com?subject=%E9%A2%84%E8%AE%A2%E5%92%A8%E8%AF%A2%20%C2%B7%20%E6%A1%91%E9%A6%99%E5%88%AB%E5%A2%85&body=%E6%82%A8%E5%A5%BD%EF%BC%8C%E6%88%91%E6%83%B3%E5%92%A8%E8%AF%A2%E6%A1%91%E9%A6%99%E5%88%AB%E5%A2%85%E7%9A%84%E9%A2%84%E8%AE%A2%EF%BC%9A%0D%0A%0D%0A%E5%85%A5%E4%BD%8F%E6%97%A5%E6%9C%9F%EF%BC%9A%0D%0A%E9%80%80%E6%88%BF%E6%97%A5%E6%9C%9F%EF%BC%9A%0D%0A%E5%85%A5%E4%BD%8F%E4%BA%BA%E6%95%B0%EF%BC%9A%0D%0A%E8%81%94%E7%B3%BB%E7%94%B5%E8%AF%9D%EF%BC%9A%0D%0A%0D%0A">咨询预订</a>
+              <a class="pala-vp-btn pala-vp-btn--ghost new-button" href="<?php echo tpr_url('villas/sanghyang'); ?>">查看详情</a>
+              <a class="pala-vp-btn pala-vp-btn--solid new-button" href="mailto:enquiry@thepalaubudresort.com?subject=%E9%A2%84%E8%AE%A2%E5%92%A8%E8%AF%A2%20%C2%B7%20%E6%A1%91%E9%A6%99%E5%88%AB%E5%A2%85&body=%E6%82%A8%E5%A5%BD%EF%BC%8C%E6%88%91%E6%83%B3%E5%92%A8%E8%AF%A2%E6%A1%91%E9%A6%99%E5%88%AB%E5%A2%85%E7%9A%84%E9%A2%84%E8%AE%A2%EF%BC%9A%0D%0A%0D%0A%E5%85%A5%E4%BD%8F%E6%97%A5%E6%9C%9F%EF%BC%9A%0D%0A%E9%80%80%E6%88%BF%E6%97%A5%E6%9C%9F%EF%BC%9A%0D%0A%E5%85%A5%E4%BD%8F%E4%BA%BA%E6%95%B0%EF%BC%9A%0D%0A%E8%81%94%E7%B3%BB%E7%94%B5%E8%AF%9D%EF%BC%9A%0D%0A%0D%0A">咨询预订</a>
             </div>
           </div>
         </article>
@@ -288,8 +288,8 @@ $tpr_active = 'villas';   // sesuaikan per halaman
             </ul>
 
             <div class="pala-vp-card__actions">
-              <a class="pala-vp-btn pala-vp-btn--ghost" href="<?php echo tpr_url('villas/agung'); ?>">查看详情</a>
-              <a class="pala-vp-btn pala-vp-btn--solid" href="mailto:enquiry@thepalaubudresort.com?subject=%E9%A2%84%E8%AE%A2%E5%92%A8%E8%AF%A2%20%C2%B7%20%E9%98%BF%E8%B4%A1%E5%88%AB%E5%A2%85&body=%E6%82%A8%E5%A5%BD%EF%BC%8C%E6%88%91%E6%83%B3%E5%92%A8%E8%AF%A2%E9%98%BF%E8%B4%A1%E5%88%AB%E5%A2%85%E7%9A%84%E9%A2%84%E8%AE%A2%EF%BC%9A%0D%0A%0D%0A%E5%85%A5%E4%BD%8F%E6%97%A5%E6%9C%9F%EF%BC%9A%0D%0A%E9%80%80%E6%88%BF%E6%97%A5%E6%9C%9F%EF%BC%9A%0D%0A%E5%85%A5%E4%BD%8F%E4%BA%BA%E6%95%B0%EF%BC%9A%0D%0A%E8%81%94%E7%B3%BB%E7%94%B5%E8%AF%9D%EF%BC%9A%0D%0A%0D%0A">咨询预订</a>
+              <a class="pala-vp-btn pala-vp-btn--ghost new-button" href="<?php echo tpr_url('villas/agung'); ?>">查看详情</a>
+              <a class="pala-vp-btn pala-vp-btn--solid new-button" href="mailto:enquiry@thepalaubudresort.com?subject=%E9%A2%84%E8%AE%A2%E5%92%A8%E8%AF%A2%20%C2%B7%20%E9%98%BF%E8%B4%A1%E5%88%AB%E5%A2%85&body=%E6%82%A8%E5%A5%BD%EF%BC%8C%E6%88%91%E6%83%B3%E5%92%A8%E8%AF%A2%E9%98%BF%E8%B4%A1%E5%88%AB%E5%A2%85%E7%9A%84%E9%A2%84%E8%AE%A2%EF%BC%9A%0D%0A%0D%0A%E5%85%A5%E4%BD%8F%E6%97%A5%E6%9C%9F%EF%BC%9A%0D%0A%E9%80%80%E6%88%BF%E6%97%A5%E6%9C%9F%EF%BC%9A%0D%0A%E5%85%A5%E4%BD%8F%E4%BA%BA%E6%95%B0%EF%BC%9A%0D%0A%E8%81%94%E7%B3%BB%E7%94%B5%E8%AF%9D%EF%BC%9A%0D%0A%0D%0A">咨询预订</a>
             </div>
           </div>
         </article>

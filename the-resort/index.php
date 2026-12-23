@@ -491,9 +491,9 @@ $tpr_active = 'resort';   // sesuaikan per halaman
 
   <!-- Tombol -->
   <div class="pala-sb__actions">
-    <a class="pala-sb__btn pala-sb__btn--ghost" href="<?php echo tpr_url('contact'); ?>">联系我们</a>
+    <a class="pala-sb__btn pala-sb__btn--ghost new-button" href="<?php echo tpr_url('contact'); ?>">联系我们</a>
 
-    <a class="pala-sb__btn pala-sb__btn--solid"
+    <a class="pala-sb__btn pala-sb__btn--solid new-button"
        href="mailto:enquiry@thepalaubudresort.com?subject=%E9%A2%84%E8%AE%A2%E5%92%A8%E8%AF%A2%20%C2%B7%20%E5%B8%95%E6%8B%89%E4%B9%8C%E5%B8%83%E5%BA%A6%E5%81%87%E6%9D%91&body=%E6%82%A8%E5%A5%BD%EF%BC%8C%E6%88%91%E6%83%B3%E5%92%A8%E8%AF%A2%E4%BB%A5%E4%B8%8B%E9%A2%84%E8%AE%A2%EF%BC%9A%0D%0A%0D%0A%E5%85%A5%E4%BD%8F%E6%97%A5%E6%9C%9F%EF%BC%9A%0D%0A%E9%80%80%E6%88%BF%E6%97%A5%E6%9C%9F%EF%BC%9A%0D%0A%E5%85%A5%E4%BD%8F%E4%BA%BA%E6%95%B0%EF%BC%9A%0D%0A%E6%84%8F%E5%90%91%E5%88%AB%E5%A2%85%EF%BC%9A%0D%0A%E8%81%94%E7%B3%BB%E7%94%B5%E8%AF%9D%EF%BC%9A%0D%0A%0D%0A">
       预订咨询
     </a>

@@ -107,154 +107,7 @@ $rt_book = 'mailto:enquiry@thepalaubudresort.com'
   <link rel="stylesheet" href="<?php echo tpr_asset('css/style.css'); ?>">
 
   <style>
-  /* ===== 房价页（作用域 .pala-rt） ===== */
-  .pala-rt, .pala-rt * { box-sizing: border-box; }
-  .pala-rt {
-    --rt-green: #043323;
-    --rt-cream: #f1eee4;
-    --rt-paper: #f8f6ef;
-    --rt-gold:  #b08d4f;
-    --rt-ink:   #2c241f;
-    --rt-line:  rgba(4,51,35,.16);
-    font-family: var(--tpr-sans);
-    color: var(--rt-ink);
-    background: var(--rt-cream);
-  }
-  .pala-rt__wrap { width: min(1100px, calc(100% - 80px)); margin: 0 auto; }
 
-  /* ---- 页首 ---- */
-  .pala-rt-hero { padding: 84px 0 56px; text-align: center; }
-  .pala-rt-eyebrow {
-    font-family: var(--tpr-serif); font-size: 15px; letter-spacing: 3px;
-    text-transform: uppercase; color: var(--rt-gold); margin: 0 0 14px;
-  }
-  .pala-rt-title {
-    font-family: var(--tpr-serif); font-weight: 400; color: var(--rt-green);
-    font-size: clamp(36px, 5vw, 58px); line-height: 1.15; margin: 0 0 18px;
-  }
-  .pala-rt-lead { font-size: 16px; line-height: 1.9; margin: 0 auto; max-width: 640px; opacity: .85; }
-  .pala-rt-rule { width: 56px; height: 1px; background: var(--rt-gold); margin: 28px auto 0; }
-  .pala-rt-promo {
-    display: inline-block; margin-top: 26px; padding: 9px 22px; border-radius: 999px;
-    border: 1px solid var(--rt-gold); color: var(--rt-green); font-size: 14px; letter-spacing: .5px;
-  }
-
-  /* ---- 区块 ---- */
-  .pala-rt-sec { padding: 28px 0 56px; }
-  .pala-rt-sec--alt { background: var(--rt-paper); padding-top: 56px; }
-  .pala-rt-head {
-    display: flex; justify-content: space-between; align-items: flex-end;
-    gap: 16px 32px; flex-wrap: wrap;
-    padding-bottom: 18px; border-bottom: 1px solid var(--rt-green); margin-bottom: 6px;
-  }
-  .pala-rt-h2 { font-weight: 400; font-family: var(--tpr-serif); font-weight: 400; font-size: clamp(26px, 3vw, 36px); color: var(--rt-green); margin: 0; }
-  .pala-rt-sub { font-size: 14px; letter-spacing: .5px; opacity: .7; margin: 6px 0 0; }
-  .pala-rt-link {
-    font-family: var(--tpr-serif); font-size: 16px; color: var(--rt-green);
-    text-decoration: none; border-bottom: 1px solid var(--rt-gold); padding-bottom: 2px; white-space: nowrap;
-  }
-  .pala-rt-link:hover { color: var(--rt-gold); }
-  .pala-rt-note { font-size: 13px; opacity: .65; margin: 16px 0 0; }
-
-  /* ---- 别墅价格行 ---- */
-  .pala-rt-rows { list-style: none; margin: 0; padding: 0; }
-  .pala-rt-row {
-    display: grid; grid-template-columns: 1fr 120px 220px 130px;
-    align-items: center; gap: 12px 24px; padding: 22px 0;
-    border-bottom: 1px solid var(--rt-line);
-  }
-  .pala-rt-row__type { display: block; font-size: 13px; letter-spacing: 1px; color: var(--rt-gold); margin-bottom: 4px; }
-  .pala-rt-row__name { 
-    font-weight: 400;
-    font-family: var(--tpr-serif); font-size: 24px; color: var(--rt-green); margin: 0; line-height: 1.25; }
-  .pala-rt-row__name small { font-family: var(--tpr-sans); font-size: 13px; opacity: .6; margin-left: 8px; letter-spacing: .5px; }
-  .pala-rt-row__rooms { font-size: 15px; opacity: .8; }
-  .pala-rt-price { text-align: right; font-family: var(--tpr-serif); font-size: 26px; color: var(--rt-green); white-space: nowrap; }
-  .pala-rt-price i { font-style: normal; font-family: var(--tpr-sans); font-size: 12px; letter-spacing: 1px; opacity: .6; margin-right: 6px; }
-  .pala-rt-row__go { text-align: right; }
-  .pala-rt-row--feature { background: var(--rt-green); color: var(--rt-cream); padding-left: 24px; padding-right: 24px; margin-top: 14px; border-bottom: 0; }
-  .pala-rt-row--feature .pala-rt-row__name, .pala-rt-row--feature .pala-rt-price { color: var(--rt-cream); }
-  .pala-rt-row--feature .pala-rt-row__name small { opacity: .7; }
-  .pala-rt-row--feature .pala-rt-link { color: var(--rt-cream); }
-  .pala-rt-row--feature .pala-rt-link:hover { color: #d9bf8a; }
-
-  /* ---- 活动场地费表 ---- */
-  .pala-rt-table { width: 100%; border-collapse: collapse; margin-top: 4px; }
-  .pala-rt-table th {
-    text-align: left; font-weight: 400; font-size: 13px; letter-spacing: 1px; color: var(--rt-gold);
-    padding: 18px 12px 12px 0; border-bottom: 1px solid var(--rt-line);
-  }
-  .pala-rt-table td { padding: 22px 12px 22px 0; border-bottom: 1px solid var(--rt-line); vertical-align: top; font-size: 16px; }
-  .pala-rt-table th:nth-child(n+2), .pala-rt-table td:nth-child(n+2) { text-align: right; }
-  .pala-rt-table th:last-child, .pala-rt-table td:last-child { padding-right: 0; }
-  .pala-rt-venue { font-weight: 400; font-family: var(--tpr-serif); font-size: 22px; color: var(--rt-green); line-height: 1.3; }
-  .pala-rt-venue small { display: block; font-family: var(--tpr-sans); font-size: 13px; opacity: .65; margin-top: 4px; }
-  .pala-rt-was { display: block; text-decoration: line-through; opacity: .5; font-size: 14px; }
-  .pala-rt-now { display: block; font-family: var(--tpr-serif); font-size: 21px; color: var(--rt-green); }
-  .pala-rt-na  { opacity: .35; }
-  .pala-rt-table td.pala-rt-go { white-space: nowrap; }
-
-  /* ---- 班扎费 ---- */
-  .pala-rt-banjar { display: grid; grid-template-columns: 1fr 1.3fr; gap: 40px; align-items: start; padding-top: 28px; }
-  .pala-rt-banjar p { font-size: 15px; line-height: 1.9; margin: 0; opacity: .85; }
-  .pala-rt-fees { list-style: none; margin: 0; padding: 0; }
-  .pala-rt-fees li { display: flex; justify-content: space-between; gap: 16px; padding: 14px 0; border-bottom: 1px solid var(--rt-line); font-size: 16px; }
-  .pala-rt-fees li:first-child { border-top: 1px solid var(--rt-line); }
-  .pala-rt-fees b { font-family: var(--tpr-serif); font-weight: 400; font-size: 20px; color: var(--rt-green); }
-
-  /* ---- 含 / 须知 ---- */
-  .pala-rt-two { display: grid; grid-template-columns: 1fr 1fr; gap: 56px; }
-  .pala-rt-two h3 { font-family: var(--tpr-serif); font-weight: 400; font-size: 28px; color: var(--rt-green); margin: 0 0 18px; }
-  .pala-rt-list { list-style: none; margin: 0; padding: 0; }
-  .pala-rt-list li { position: relative; padding: 11px 0 11px 26px; border-bottom: 1px solid var(--rt-line); font-size: 15.5px; line-height: 1.7; }
-  .pala-rt-list li::before {
-    content: ""; position: absolute; left: 2px; top: 20px; width: 9px; height: 5px;
-    border-left: 1.5px solid var(--rt-gold); border-bottom: 1.5px solid var(--rt-gold); transform: rotate(-45deg);
-  }
-
-  /* ---- 结尾 ---- */
-  .pala-rt-cta { background: var(--rt-green); color: var(--rt-cream); text-align: center; padding: 76px 0 80px; }
-  .pala-rt-cta h2 { font-family: var(--tpr-serif); font-weight: 400; font-size: clamp(28px, 4vw, 42px); margin: 0 0 14px; }
-  .pala-rt-cta p { max-width: 560px; margin: 0 auto; line-height: 1.9; font-size: 15.5px; opacity: .85; }
-  .pala-rt-cta__act { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; margin-top: 32px; }
-  .pala-rt-btn {
-    display: inline-block; padding: 13px 34px; border-radius: 999px;
-    font-family: var(--tpr-serif); font-size: 16px; letter-spacing: 1.5px; text-decoration: none;
-    border: 1px solid var(--rt-cream); transition: background .25s, color .25s;
-  }
-  .pala-rt-btn--solid { background: var(--rt-cream); color: var(--rt-green); }
-  .pala-rt-btn--solid:hover { background: transparent; color: var(--rt-cream); }
-  .pala-rt-btn--ghost { background: transparent; color: var(--rt-cream); }
-  .pala-rt-btn--ghost:hover { background: var(--rt-cream); color: var(--rt-green); }
-  .pala-rt-cta__sub { margin-top: 22px; font-size: 14px; opacity: .7; }
-  .pala-rt-cta__sub a { color: inherit; }
-
-  .pala-rt__wrap {
-    max-width: 900px; 
-  }
-
-  /* ---- 平板 / 手机 ---- */
-  @media (max-width: 900px) {
-    .pala-rt__wrap {  width: calc(100% - 48px);  }
-    .pala-rt-hero { padding: 56px 0 40px; }
-    .pala-rt-row { grid-template-columns: 1fr auto; padding: 20px 0; }
-    .pala-rt-row__rooms { grid-column: 1; grid-row: 2; }
-    .pala-rt-price { grid-column: 2; grid-row: 1 / span 2; align-self: center; font-size: 22px; }
-    .pala-rt-row__go { grid-column: 1 / -1; text-align: left; }
-    .pala-rt-row--feature { padding-left: 18px; padding-right: 18px; }
-    .pala-rt-banjar, .pala-rt-two { grid-template-columns: 1fr; gap: 32px; }
-
-    /* 场地费表在手机上改为卡片 */
-    .pala-rt-table thead { position: absolute; left: -9999px; }
-    .pala-rt-table, .pala-rt-table tbody, .pala-rt-table tr, .pala-rt-table td { display: block; width: 100%; }
-    .pala-rt-table tr { padding: 22px 0; border-bottom: 1px solid var(--rt-line); }
-    .pala-rt-table td { border: 0; padding: 6px 0; text-align: left !important; }
-    .pala-rt-table td[data-label]:not(.pala-rt-na)::before {
-      content: attr(data-label); display: block; font-size: 12px; letter-spacing: 1px; color: var(--rt-gold); margin-bottom: 2px;
-    }
-    .pala-rt-table td.pala-rt-na { display: none; }
-    .pala-rt-table td.pala-rt-go { padding-top: 12px; }
-  }
   </style>
 </head>
 
@@ -425,8 +278,8 @@ $rt_book = 'mailto:enquiry@thepalaubudresort.com'
         <h2>准备好规划您的旅程或活动了吗？</h2>
         <p>我们的团队乐意为您解答任何问题。直接预订，我们可以从第一次沟通起就为您量身安排行程。</p>
         <div class="pala-rt-cta__act">
-          <a class="pala-rt-btn pala-rt-btn--solid" href="<?php echo $rt_book; ?>">邮件咨询</a>
-          <a class="pala-rt-btn pala-rt-btn--ghost" href="<?php echo tpr_url('contact'); ?>">联系我们</a>
+          <a class="pala-rt-btn pala-rt-btn--solid new-button" href="<?php echo $rt_book; ?>">邮件咨询</a>
+          <a class="pala-rt-btn pala-rt-btn--ghost new-button" href="<?php echo tpr_url('contact'); ?>">联系我们</a>
         </div>
         <p class="pala-rt-cta__sub">
           微信号：Pala Ubud · 电话 <a href="tel:+628113888565">+62 811-3888-565</a>

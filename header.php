@@ -258,7 +258,7 @@ function tpr_on($k, $active) { return $k === $active ? 'active' : ''; }
       <a href="<?php echo tpr_url('contact'); ?>"     class="<?php echo tpr_on('contact',$tpr_active); ?>">联系我们</a>
     </nav>
 
-    <div class="tpr-hdr-end">
+    <div class="tpr-hdr-end new-button">
       <a href="<?php echo TPR_BOOK_URL; ?>" class="tpr-hdr-book">立即预订</a>
 
       <button class="tpr-hdr-burger" aria-label="菜单"
