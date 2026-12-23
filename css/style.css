@@ -23,8 +23,6 @@ body {
 	display: block;
 }
 
-
-
 /* ============================ BOOKING ============================ */
 .tpr-booking.is-open {
 	z-index: 100;
@@ -1940,7 +1938,7 @@ input.has-value[type="date"] {
 	font-style: normal;
 	font-weight: 400;
 	color: #7a7068;
-	letter-spacing: 0.5px;
+	letter-spacing: 0.02em;
 }
 
 .pala-welcome__title {
@@ -1959,7 +1957,7 @@ input.has-value[type="date"] {
 	font-size: 20px;
 	font-weight: 400;
 	color: #4a453f;
-	letter-spacing: 0.5px;
+	letter-spacing: 0.02em;
 }
 
 /* ---------------- Paragraf ----------------
@@ -1976,8 +1974,8 @@ input.has-value[type="date"] {
 	margin: 0 0 26px;
 	font-size: 16px;
 	font-weight: 400;
-	line-height: 2;
-	letter-spacing: 0.5px;
+	line-height: 1.9;
+	letter-spacing: 0.02em;
 	color: #6b645c;
 }
 
@@ -2042,7 +2040,7 @@ input.has-value[type="date"] {
 	margin-top: 2px;
 	font-size: 12px;
 	color: rgba(122, 112, 104, 0.85);
-	letter-spacing: 0.3px;
+	letter-spacing: 0.02em;
 }
 
 /* QR WeChat muncul saat di-hover / difokus */
@@ -2105,7 +2103,7 @@ input.has-value[type="date"] {
 	}
 	.pala-welcome__body p {
 		font-size: 15px;
-		line-height: 1.95;
+		line-height: 1.9;
 		margin-bottom: 22px;
 	}
 
@@ -2246,7 +2244,7 @@ input.has-value[type="date"] {
 	margin: 0 0 30px;
 	font-size: 16px;
 	font-weight: 400;
-	line-height: 2;
+	line-height: 1.9;
 	letter-spacing: 0.4px;
 	color: rgba(255, 255, 255, 0.92);
 }
@@ -2445,7 +2443,7 @@ input.has-value[type="date"] {
 	}
 	.pala-villas__content p {
 		font-size: 15px;
-		line-height: 1.95;
+		line-height: 1.9;
 	}
 	.pala-villas__track {
 		--cards: 1;
@@ -2632,7 +2630,7 @@ input.has-value[type="date"] {
 	margin: 0 0 35px;
 	font-size: 16px;
 	font-weight: 400;
-	line-height: 2;
+	line-height: 1.9;
 	letter-spacing: 0.4px;
 	color: #5d554d;
 }
@@ -2839,7 +2837,7 @@ input.has-value[type="date"] {
 
 	.pala-events__body {
 		font-size: 15px;
-		line-height: 1.95;
+		line-height: 1.9;
 	}
 	.pala-events__meta p {
 		font-size: 18px;
@@ -2971,7 +2969,7 @@ input.has-value[type="date"] {
 	margin: 0 0 34px;
 	font-size: 16px;
 	font-weight: 400;
-	line-height: 2;
+	line-height: 1.9;
 	letter-spacing: 0.4px;
 	color: rgba(255, 255, 255, 0.93);
 }
@@ -3029,7 +3027,7 @@ input.has-value[type="date"] {
 	/* 13px terlalu kecil untuk aksara Han — guratannya rapat dan jadi kabur */
 	.pala-hura__text {
 		font-size: 15px;
-		line-height: 1.95;
+		line-height: 1.9;
 	}
 }
 
@@ -3131,7 +3129,7 @@ input.has-value[type="date"] {
 	margin: 0 0 2rem;
 	font-size: 16px;
 	font-weight: 400;
-	line-height: 2;
+	line-height: 1.9;
 	letter-spacing: 0.02em;
 	text-align: justify;
 	color: #5a5248;
@@ -3273,7 +3271,7 @@ input.has-value[type="date"] {
 	}
 	.pala-beyond__body {
 		font-size: 15px;
-		line-height: 1.95;
+		line-height: 1.9;
 		text-align: left;
 	}
 	.pala-beyond__gallery {
@@ -3426,7 +3424,7 @@ input.has-value[type="date"] {
 	display: block;
 	margin-top: 5px;
 	font-size: 13px;
-	letter-spacing: 0.5px;
+	letter-spacing: 0.02em;
 	color: #8a8a8a;
 }
 
@@ -3456,8 +3454,8 @@ input.has-value[type="date"] {
 	margin: 0;
 	font-size: 15px;
 	font-weight: 400;
-	line-height: 1.95;
-	letter-spacing: 0.3px;
+	line-height: 1.9;
+	letter-spacing: 0.02em;
 	color: #34302b;
 }
 
@@ -3733,7 +3731,7 @@ input.has-value[type="date"] {
 	max-width: 30em;
 	font-size: 16px;
 	font-weight: 400;
-	line-height: 2;
+	line-height: 1.9;
 	letter-spacing: 0.4px;
 	color: #6b645c;
 }
@@ -3945,7 +3943,7 @@ input.has-value[type="date"] {
 	margin: 0;
 	font-size: 16px;
 	font-weight: 400;
-	line-height: 2;
+	line-height: 1.9;
 	letter-spacing: 0.4px;
 	color: rgba(255, 255, 255, 0.9);
 	text-shadow: 0 1px 8px rgba(0, 0, 0, 0.35);
@@ -4150,7 +4148,7 @@ input.has-value[type="date"] {
 	margin: 0 auto 44px;
 	font-size: 15px;
 	font-weight: 400;
-	line-height: 2;
+	line-height: 1.9;
 	color: #ffffff;
 }
 
@@ -4234,7 +4232,7 @@ input.has-value[type="date"] {
 	font-size: 20px;
 	font-weight: 400;
 	line-height: 1.5;
-	letter-spacing: 0.5px;
+	letter-spacing: 0.02em;
 	color: #2c241f;
 	cursor: pointer;
 	list-style: none;
@@ -4295,8 +4293,8 @@ input.has-value[type="date"] {
 	padding: 0 44px 26px 0;
 	font-size: 15px;
 	font-weight: 400;
-	line-height: 2;
-	letter-spacing: 0.3px;
+	line-height: 1.9;
+	letter-spacing: 0.02em;
 	color: #5d554d;
 	animation: pala-vp-faq-in 0.3s ease;
 }
@@ -4370,7 +4368,7 @@ input.has-value[type="date"] {
 	margin: 0 0 32px;
 	font-size: 15px;
 	font-weight: 400;
-	line-height: 2;
+	line-height: 1.9;
 	color: rgba(241, 238, 228, 0.82);
 }
 
@@ -4437,7 +4435,7 @@ input.has-value[type="date"] {
 	}
 	.pala-vp-hero__lead {
 		font-size: 15px;
-		line-height: 1.95;
+		line-height: 1.9;
 	}
 
 	.pala-vp-list {
@@ -4747,7 +4745,7 @@ input.has-value[type="date"] {
 	margin: 0 auto;
 	font-size: 15px;
 	font-weight: 400;
-	line-height: 2;
+	line-height: 1.9;
 	color: #6b645c;
 }
 
@@ -4849,7 +4847,7 @@ input.has-value[type="date"] {
 	white-space: nowrap;
 	font-size: 12px;
 	font-weight: 500;
-	letter-spacing: 0.5px;
+	letter-spacing: 0.02em;
 	color: #7a5c32;
 	transition: max-width 0.4s ease;
 }
@@ -5127,7 +5125,7 @@ input.has-value[type="date"] {
 	flex: 0 0 auto;
 	font-family: var(--tpr-serif);
 	font-size: 13px;
-	letter-spacing: 0.5px;
+	letter-spacing: 0.02em;
 	color: #a89080;
 	text-align: right;
 }
@@ -5734,7 +5732,7 @@ input.has-value[type="date"] {
 	margin-top: 3px;
 	font-family: var(--tpr-serif);
 	font-size: 13px;
-	letter-spacing: 0.5px;
+	letter-spacing: 0.02em;
 	color: #a89080;
 }
 
@@ -5909,8 +5907,8 @@ input.has-value[type="date"] {
 	margin: 0;
 	font-size: 15px;
 	font-weight: 400;
-	line-height: 1.95;
-	letter-spacing: 0.3px;
+	line-height: 1.9;
+	letter-spacing: 0.02em;
 	color: rgba(245, 235, 210, 0.72);
 }
 
@@ -6490,7 +6488,7 @@ input.has-value[type="date"] {
 	font-size: 20px;
 	font-weight: 400;
 	letter-spacing: 1.5px;
-	line-height: 1.95;
+	line-height: 1.9;
 	color: #7a7068;
 }
 
@@ -6507,8 +6505,8 @@ input.has-value[type="date"] {
 	margin: 0;
 	font-size: 16px;
 	font-weight: 400;
-	line-height: 2;
-	letter-spacing: 0.3px;
+	line-height: 1.9;
+	letter-spacing: 0.02em;
 	color: #5a5248;
 }
 
@@ -7087,8 +7085,8 @@ input.has-value[type="date"] {
 	margin: 0 0 1.2rem;
 	max-width: 34em;
 	font-size: 15px;
-	line-height: 1.95;
-	letter-spacing: 0.3px;
+	line-height: 1.9;
+	letter-spacing: 0.02em;
 	color: #5a5248;
 }
 
@@ -7354,8 +7352,8 @@ input.has-value[type="date"] {
 	/* max-width: 46em; */
 	font-size: 15px;
 	font-weight: 400;
-	line-height: 1.95;
-	letter-spacing: 0.3px;
+	line-height: 1.9;
+	letter-spacing: 0.02em;
 	color: #6b645c;
 }
 
@@ -8280,8 +8278,8 @@ input.has-value[type="date"] {
 	margin: 0 auto;
 	font-size: 16px;
 	font-weight: 400;
-	line-height: 2;
-	letter-spacing: 0.3px;
+	line-height: 1.9;
+	letter-spacing: 0.02em;
 	color: #5a5248;
 }
 
@@ -8317,7 +8315,7 @@ input.has-value[type="date"] {
 	}
 	.pala-hp__body {
 		font-size: 16px;
-		line-height: 1.95;
+		line-height: 1.9;
 	}
 }
 
@@ -8338,7 +8336,7 @@ input.has-value[type="date"] {
 	.pala-hp__body {
 		max-width: 100%;
 		font-size: 15px;
-		line-height: 1.95;
+		line-height: 1.9;
 	}
 }
 
@@ -8394,8 +8392,8 @@ input.has-value[type="date"] {
 	margin: 0 auto 3rem;
 	font-size: 15px;
 	font-weight: 400;
-	line-height: 1.95;
-	letter-spacing: 0.3px;
+	line-height: 1.9;
+	letter-spacing: 0.02em;
 	color: rgba(245, 240, 232, 0.8);
 }
 
@@ -8456,7 +8454,7 @@ a.pala-hres__card:focus-visible {
 	font-size: 17px;
 	font-weight: 500;
 	line-height: 1.35;
-	letter-spacing: 0.5px;
+	letter-spacing: 0.02em;
 	color: #13301f;
 }
 
@@ -9590,8 +9588,8 @@ a.pala-hres__card:focus-visible {
 	margin: 0;
 	font-size: 15px;
 	font-weight: 400;
-	line-height: 1.95;
-	letter-spacing: 0.3px;
+	line-height: 1.9;
+	letter-spacing: 0.02em;
 	color: #5a5248;
 }
 
@@ -10001,10 +9999,10 @@ a.pala-hres__card:focus-visible {
 
 .pala-fest__text-inner p {
 	margin: 0 0 1.1rem;
-	font-size: 15px;
+	font-size: 16px;
 	font-weight: 400;
-	line-height: 1.95;
-	letter-spacing: 0.3px;
+	line-height: 1.9;
+	letter-spacing: 0.02em;
 	color: #6b645c;
 }
 
@@ -10151,7 +10149,7 @@ a.pala-hres__card:focus-visible {
 	margin: 0 auto 3rem;
 }
 
-.pala-cta__cards figure.pala-cta__card{
+.pala-cta__cards figure.pala-cta__card {
 	margin: 0;
 }
 
@@ -10438,7 +10436,7 @@ a.pala-hres__card:focus-visible {
 	margin: 0;
 	font-size: 16px;
 	font-weight: 400;
-	line-height: 2;
+	line-height: 1.9;
 	letter-spacing: 0.4px;
 	color: rgba(255, 255, 255, 0.9);
 	text-shadow: 0 1px 8px rgba(0, 0, 0, 0.35);
@@ -10464,7 +10462,7 @@ a.pala-hres__card:focus-visible {
 	}
 	.pala-ct-hero__lead {
 		font-size: 15px;
-		line-height: 1.95;
+		line-height: 1.9;
 	}
 }
 
@@ -10514,8 +10512,8 @@ a.pala-hres__card:focus-visible {
 	margin: 0 auto 2.8rem;
 	font-size: 15px;
 	font-weight: 400;
-	line-height: 1.95;
-	letter-spacing: 0.3px;
+	line-height: 1.9;
+	letter-spacing: 0.02em;
 	color: rgba(245, 240, 232, 0.8);
 }
 
@@ -10669,7 +10667,7 @@ a.pala-cm__item:focus-visible {
 	font-size: 17px;
 	font-weight: 500;
 	line-height: 1.35;
-	letter-spacing: 0.5px;
+	letter-spacing: 0.02em;
 	color: #13301f;
 }
 
@@ -11208,7 +11206,7 @@ a.pala-cm__item:focus-visible {
 .pala-vd-price b {
 	font-size: 27px;
 	font-weight: 400;
-	letter-spacing: 0.5px;
+	letter-spacing: 0.02em;
 	color: #2a2520;
 }
 
@@ -11225,8 +11223,8 @@ a.pala-cm__item:focus-visible {
 	margin: 0 0 2.2rem;
 	font-size: 16px;
 	font-weight: 400;
-	line-height: 2;
-	letter-spacing: 0.3px;
+	line-height: 1.9;
+	letter-spacing: 0.02em;
 	color: #5a5248;
 }
 
@@ -11287,7 +11285,7 @@ a.pala-cm__item:focus-visible {
 	}
 	.pala-vd-desc {
 		font-size: 15px;
-		line-height: 1.95;
+		line-height: 1.9;
 	}
 }
 
@@ -11624,7 +11622,7 @@ a.pala-cm__item:focus-visible {
 	font-size: 16px;
 	font-weight: 400;
 	line-height: 1.9;
-	letter-spacing: 0.3px;
+	letter-spacing: 0.02em;
 	color: #6b645c;
 }
 
@@ -12047,7 +12045,7 @@ a.pala-cm__item:focus-visible {
 	/* line-height 1.65 — aksara Han butuh ruang antarbaris lebih lega
      daripada huruf Latin pada ukuran sekecil ini */
 	line-height: 1.65;
-	letter-spacing: 0.3px;
+	letter-spacing: 0.02em;
 	color: #3d4a41;
 }
 
@@ -12318,7 +12316,7 @@ a.pala-cm__item:focus-visible {
 .pala-vd-price b {
 	font-size: 27px;
 	font-weight: 400;
-	letter-spacing: 0.5px;
+	letter-spacing: 0.02em;
 	color: #2a2520;
 }
 
@@ -12335,8 +12333,8 @@ a.pala-cm__item:focus-visible {
 	margin: 0 0 2.2rem;
 	font-size: 16px;
 	font-weight: 400;
-	line-height: 2;
-	letter-spacing: 0.3px;
+	line-height: 1.9;
+	letter-spacing: 0.02em;
 	color: #5a5248;
 }
 
@@ -12397,7 +12395,7 @@ a.pala-cm__item:focus-visible {
 	}
 	.pala-vd-desc {
 		font-size: 15px;
-		line-height: 1.95;
+		line-height: 1.9;
 	}
 }
 
@@ -12415,8 +12413,8 @@ a.pala-cm__item:focus-visible {
 	font-weight: 400;
 	/* line-height 1.95 — aksara Han butuh ruang antarbaris lebih
      lega daripada huruf Latin pada ukuran ini */
-	line-height: 1.95;
-	letter-spacing: 0.3px;
+	line-height: 1.9;
+	letter-spacing: 0.02em;
 	color: #5a5248;
 }
 
@@ -12691,7 +12689,7 @@ a.pala-cm__item:focus-visible {
 	margin: 0 0 0.6rem;
 	font-size: 15px;
 	font-weight: 500;
-	letter-spacing: 0.5px;
+	letter-spacing: 0.02em;
 	color: #2a2520;
 }
 
@@ -12837,7 +12835,7 @@ a.pala-cm__item:focus-visible {
 .pala-ed-block__body {
 	margin: 0;
 	font-size: 16px;
-	line-height: 1.95;
+	line-height: 1.9;
 	color: var(--ed-soft);
 }
 
@@ -12895,7 +12893,7 @@ a.pala-cm__item:focus-visible {
 	background: var(--ed-callout);
 	border-left: 4px solid var(--ed-green);
 	font-size: 15px;
-	line-height: 1.95;
+	line-height: 1.9;
 	color: var(--ed-soft);
 }
 
@@ -12967,7 +12965,7 @@ a.pala-cm__item:focus-visible {
 	padding-bottom: 30px;
 	border-bottom: 1px solid var(--ed-rule);
 	font-size: 15px;
-	line-height: 1.95;
+	line-height: 1.9;
 	color: var(--ed-soft);
 }
 
@@ -13011,7 +13009,7 @@ a.pala-cm__item:focus-visible {
 .pala-ed-dance__desc {
 	margin: 0;
 	font-size: 16px;
-	line-height: 1.95;
+	line-height: 1.9;
 	color: var(--ed-soft);
 }
 
@@ -14177,158 +14175,482 @@ a.pala-cm__item:focus-visible {
 }
 
 /* ---- Rates ------*/
-  /* ===== 房价页（作用域 .pala-rt） ===== */
-  .pala-rt, .pala-rt * { box-sizing: border-box; }
-  .pala-rt {
-    --rt-green: #043323;
-    --rt-cream: #f1eee4;
-    --rt-paper: #f8f6ef;
-    --rt-gold:  #b08d4f;
-    --rt-ink:   #2c241f;
-    --rt-line:  rgba(4,51,35,.16);
-    font-family: var(--tpr-sans);
-    color: var(--rt-ink);
-    background: var(--rt-cream);
-  }
-  .pala-rt__wrap { width: min(1100px, calc(100% - 80px)); margin: 0 auto; }
+/* ===== 房价页（作用域 .pala-rt） ===== */
+.pala-rt,
+.pala-rt * {
+	box-sizing: border-box;
+}
+.pala-rt {
+	--rt-green: #043323;
+	--rt-cream: #f1eee4;
+	--rt-paper: #f8f6ef;
+	--rt-gold: #b08d4f;
+	--rt-ink: #2c241f;
+	--rt-line: rgba(4, 51, 35, 0.16);
+	font-family: var(--tpr-sans);
+	color: var(--rt-ink);
+	background: var(--rt-cream);
+}
+.pala-rt__wrap {
+	width: min(1100px, calc(100% - 80px));
+	margin: 0 auto;
+}
 
-  /* ---- 页首 ---- */
-  .pala-rt-hero { padding: 84px 0 56px; text-align: center; }
-  .pala-rt-eyebrow {
-    font-family: var(--tpr-serif); font-size: 15px; letter-spacing: 3px;
-    text-transform: uppercase; color: var(--rt-gold); margin: 0 0 14px;
-  }
-  .pala-rt-title {
-    font-family: var(--tpr-serif); font-weight: 400; color: var(--rt-green);
-    font-size: clamp(36px, 5vw, 58px); line-height: 1.15; margin: 0 0 18px;
-  }
-  .pala-rt-lead { font-size: 16px; line-height: 1.9; margin: 0 auto; max-width: 640px; opacity: .85; }
-  .pala-rt-rule { width: 56px; height: 1px; background: var(--rt-gold); margin: 28px auto 0; }
-  .pala-rt-promo {
-    display: inline-block; margin-top: 26px; padding: 9px 22px; border-radius: 999px;
-    border: 1px solid var(--rt-gold); color: var(--rt-green); font-size: 14px; letter-spacing: .5px;
-  }
+/* ---- 页首 ---- */
+.pala-rt-hero {
+	padding: 84px 0 56px;
+	text-align: center;
+}
+.pala-rt-eyebrow {
+	font-family: var(--tpr-serif);
+	font-size: 15px;
+	letter-spacing: 3px;
+	text-transform: uppercase;
+	color: var(--rt-gold);
+	margin: 0 0 14px;
+}
+.pala-rt-title {
+	font-family: var(--tpr-serif);
+	font-weight: 400;
+	color: var(--rt-green);
+	font-size: clamp(36px, 5vw, 58px);
+	line-height: 1.15;
+	margin: 0 0 18px;
+}
+.pala-rt-lead {
+	font-size: 16px;
+	line-height: 1.9;
+	margin: 0 auto;
+	max-width: 640px;
+	opacity: 0.85;
+}
+.pala-rt-rule {
+	width: 56px;
+	height: 1px;
+	background: var(--rt-gold);
+	margin: 28px auto 0;
+}
+.pala-rt-promo {
+	display: inline-block;
+	margin-top: 26px;
+	padding: 9px 22px;
+	border-radius: 999px;
+	border: 1px solid var(--rt-gold);
+	color: var(--rt-green);
+	font-size: 14px;
+	letter-spacing: 0.5px;
+}
 
-  /* ---- 区块 ---- */
-  .pala-rt-sec { padding: 28px 0 56px; }
-  .pala-rt-sec--alt { background: var(--rt-paper); padding-top: 56px; }
-  .pala-rt-head {
-    display: flex; justify-content: space-between; align-items: flex-end;
-    gap: 16px 32px; flex-wrap: wrap;
-    padding-bottom: 18px; border-bottom: 1px solid var(--rt-green); margin-bottom: 6px;
-  }
-  .pala-rt-h2 { font-weight: 400; font-family: var(--tpr-serif); font-weight: 400; font-size: clamp(26px, 3vw, 36px); color: var(--rt-green); margin: 0; }
-  .pala-rt-sub { font-size: 14px; letter-spacing: .5px; opacity: .7; margin: 6px 0 0; }
-  .pala-rt-link {
-    font-family: var(--tpr-serif); font-size: 16px; color: var(--rt-green);
-    text-decoration: none; border-bottom: 1px solid var(--rt-gold); padding-bottom: 2px; white-space: nowrap;
-  }
-  .pala-rt-link:hover { color: var(--rt-gold); }
-  .pala-rt-note { font-size: 13px; opacity: .65; margin: 16px 0 0; }
+/* ---- 区块 ---- */
+.pala-rt-sec {
+	padding: 28px 0 56px;
+}
+.pala-rt-sec--alt {
+	background: var(--rt-paper);
+	padding-top: 56px;
+}
+.pala-rt-head {
+	display: flex;
+	justify-content: space-between;
+	align-items: flex-end;
+	gap: 16px 32px;
+	flex-wrap: wrap;
+	padding-bottom: 18px;
+	border-bottom: 1px solid var(--rt-green);
+	margin-bottom: 6px;
+}
+.pala-rt-h2 {
+	font-weight: 400;
+	font-family: var(--tpr-serif);
+	font-weight: 400;
+	font-size: clamp(26px, 3vw, 36px);
+	color: var(--rt-green);
+	margin: 0;
+}
+.pala-rt-sub {
+	font-size: 14px;
+	letter-spacing: 0.5px;
+	opacity: 0.7;
+	margin: 6px 0 0;
+}
+.pala-rt-link {
+	font-family: var(--tpr-serif);
+	font-size: 16px;
+	color: var(--rt-green);
+	text-decoration: none;
+	border-bottom: 1px solid var(--rt-gold);
+	padding-bottom: 2px;
+	white-space: nowrap;
+}
+.pala-rt-link:hover {
+	color: var(--rt-gold);
+}
+.pala-rt-note {
+	font-size: 13px;
+	opacity: 0.65;
+	margin: 16px 0 0;
+}
 
-  /* ---- 别墅价格行 ---- */
-  .pala-rt-rows { list-style: none; margin: 0; padding: 0; }
-  .pala-rt-row {
-    display: grid; grid-template-columns: 1fr 120px 220px 130px;
-    align-items: center; gap: 12px 24px; padding: 22px 0;
-    border-bottom: 1px solid var(--rt-line);
-  }
-  .pala-rt-row__type { display: block; font-size: 13px; letter-spacing: 1px; color: var(--rt-gold); margin-bottom: 4px; }
-  .pala-rt-row__name { 
-    font-weight: 400;
-    font-family: var(--tpr-serif); font-size: 24px; color: var(--rt-green); margin: 0; line-height: 1.25; }
-  .pala-rt-row__name small { font-family: var(--tpr-sans); font-size: 13px; opacity: .6; margin-left: 8px; letter-spacing: .5px; }
-  .pala-rt-row__rooms { font-size: 15px; opacity: .8; }
-  .pala-rt-price { text-align: right; font-family: var(--tpr-serif); font-size: 26px; color: var(--rt-green); white-space: nowrap; }
-  .pala-rt-price i { font-style: normal; font-family: var(--tpr-sans); font-size: 12px; letter-spacing: 1px; opacity: .6; margin-right: 6px; }
-  .pala-rt-row__go { text-align: right; }
-  .pala-rt-row--feature { background: var(--rt-green); color: var(--rt-cream); padding-left: 24px; padding-right: 24px; margin-top: 14px; border-bottom: 0; }
-  .pala-rt-row--feature .pala-rt-row__name, .pala-rt-row--feature .pala-rt-price { color: var(--rt-cream); }
-  .pala-rt-row--feature .pala-rt-row__name small { opacity: .7; }
-  .pala-rt-row--feature .pala-rt-link { color: var(--rt-cream); }
-  .pala-rt-row--feature .pala-rt-link:hover { color: #d9bf8a; }
+/* ---- 别墅价格行 ---- */
+.pala-rt-rows {
+	list-style: none;
+	margin: 0;
+	padding: 0;
+}
+.pala-rt-row {
+	display: grid;
+	grid-template-columns: 1fr 120px 220px 130px;
+	align-items: center;
+	gap: 12px 24px;
+	padding: 22px 0;
+	border-bottom: 1px solid var(--rt-line);
+}
+.pala-rt-row__type {
+	display: block;
+	font-size: 13px;
+	letter-spacing: 1px;
+	color: var(--rt-gold);
+	margin-bottom: 4px;
+}
+.pala-rt-row__name {
+	font-weight: 400;
+	font-family: var(--tpr-serif);
+	font-size: 24px;
+	color: var(--rt-green);
+	margin: 0;
+	line-height: 1.25;
+}
+.pala-rt-row__name small {
+	font-family: var(--tpr-sans);
+	font-size: 13px;
+	opacity: 0.6;
+	margin-left: 8px;
+	letter-spacing: 0.5px;
+}
+.pala-rt-row__rooms {
+	font-size: 15px;
+	opacity: 0.8;
+}
+.pala-rt-price {
+	text-align: right;
+	font-family: var(--tpr-serif);
+	font-size: 26px;
+	color: var(--rt-green);
+	white-space: nowrap;
+}
+.pala-rt-price i {
+	font-style: normal;
+	font-family: var(--tpr-sans);
+	font-size: 12px;
+	letter-spacing: 1px;
+	opacity: 0.6;
+	margin-right: 6px;
+}
+.pala-rt-row__go {
+	text-align: right;
+}
+.pala-rt-row--feature {
+	background: var(--rt-green);
+	color: var(--rt-cream);
+	padding-left: 24px;
+	padding-right: 24px;
+	margin-top: 14px;
+	border-bottom: 0;
+}
+.pala-rt-row--feature .pala-rt-row__name,
+.pala-rt-row--feature .pala-rt-price {
+	color: var(--rt-cream);
+}
+.pala-rt-row--feature .pala-rt-row__name small {
+	opacity: 0.7;
+}
+.pala-rt-row--feature .pala-rt-link {
+	color: var(--rt-cream);
+}
+.pala-rt-row--feature .pala-rt-link:hover {
+	color: #d9bf8a;
+}
 
-  /* ---- 活动场地费表 ---- */
-  .pala-rt-table { width: 100%; border-collapse: collapse; margin-top: 4px; }
-  .pala-rt-table th {
-    text-align: left; font-weight: 400; font-size: 13px; letter-spacing: 1px; color: var(--rt-gold);
-    padding: 18px 12px 12px 0; border-bottom: 1px solid var(--rt-line);
-  }
-  .pala-rt-table td { padding: 22px 12px 22px 0; border-bottom: 1px solid var(--rt-line); vertical-align: top; font-size: 16px; }
-  .pala-rt-table th:nth-child(n+2), .pala-rt-table td:nth-child(n+2) { text-align: right; }
-  .pala-rt-table th:last-child, .pala-rt-table td:last-child { padding-right: 0; }
-  .pala-rt-venue { font-weight: 400; font-family: var(--tpr-serif); font-size: 22px; color: var(--rt-green); line-height: 1.3; }
-  .pala-rt-venue small { display: block; font-family: var(--tpr-sans); font-size: 13px; opacity: .65; margin-top: 4px; }
-  .pala-rt-was { display: block; text-decoration: line-through; opacity: .5; font-size: 14px; }
-  .pala-rt-now { display: block; font-family: var(--tpr-serif); font-size: 21px; color: var(--rt-green); }
-  .pala-rt-na  { opacity: .35; }
-  .pala-rt-table td.pala-rt-go { white-space: nowrap; }
+/* ---- 活动场地费表 ---- */
+.pala-rt-table {
+	width: 100%;
+	border-collapse: collapse;
+	margin-top: 4px;
+}
+.pala-rt-table th {
+	text-align: left;
+	font-weight: 400;
+	font-size: 13px;
+	letter-spacing: 1px;
+	color: var(--rt-gold);
+	padding: 18px 12px 12px 0;
+	border-bottom: 1px solid var(--rt-line);
+}
+.pala-rt-table td {
+	padding: 22px 12px 22px 0;
+	border-bottom: 1px solid var(--rt-line);
+	vertical-align: top;
+	font-size: 16px;
+}
+.pala-rt-table th:nth-child(n + 2),
+.pala-rt-table td:nth-child(n + 2) {
+	text-align: right;
+}
+.pala-rt-table th:last-child,
+.pala-rt-table td:last-child {
+	padding-right: 0;
+}
+.pala-rt-venue {
+	font-weight: 400;
+	font-family: var(--tpr-serif);
+	font-size: 22px;
+	color: var(--rt-green);
+	line-height: 1.3;
+}
+.pala-rt-venue small {
+	display: block;
+	font-family: var(--tpr-sans);
+	font-size: 13px;
+	opacity: 0.65;
+	margin-top: 4px;
+}
+.pala-rt-was {
+	display: block;
+	text-decoration: line-through;
+	opacity: 0.5;
+	font-size: 14px;
+}
+.pala-rt-now {
+	display: block;
+	font-family: var(--tpr-serif);
+	font-size: 21px;
+	color: var(--rt-green);
+}
+.pala-rt-na {
+	opacity: 0.35;
+}
+.pala-rt-table td.pala-rt-go {
+	white-space: nowrap;
+}
 
-  /* ---- 班扎费 ---- */
-  .pala-rt-banjar { display: grid; grid-template-columns: 1fr 1.3fr; gap: 40px; align-items: start; padding-top: 28px; }
-  .pala-rt-banjar p { font-size: 15px; line-height: 1.9; margin: 0; opacity: .85; }
-  .pala-rt-fees { list-style: none; margin: 0; padding: 0; }
-  .pala-rt-fees li { display: flex; justify-content: space-between; gap: 16px; padding: 14px 0; border-bottom: 1px solid var(--rt-line); font-size: 16px; }
-  .pala-rt-fees li:first-child { border-top: 1px solid var(--rt-line); }
-  .pala-rt-fees b { font-family: var(--tpr-serif); font-weight: 400; font-size: 20px; color: var(--rt-green); }
+/* ---- 班扎费 ---- */
+.pala-rt-banjar {
+	display: grid;
+	grid-template-columns: 1fr 1.3fr;
+	gap: 40px;
+	align-items: start;
+	padding-top: 28px;
+}
+.pala-rt-banjar p {
+	font-size: 15px;
+	line-height: 1.9;
+	margin: 0;
+	opacity: 0.85;
+}
+.pala-rt-fees {
+	list-style: none;
+	margin: 0;
+	padding: 0;
+}
+.pala-rt-fees li {
+	display: flex;
+	justify-content: space-between;
+	gap: 16px;
+	padding: 14px 0;
+	border-bottom: 1px solid var(--rt-line);
+	font-size: 16px;
+}
+.pala-rt-fees li:first-child {
+	border-top: 1px solid var(--rt-line);
+}
+.pala-rt-fees b {
+	font-family: var(--tpr-serif);
+	font-weight: 400;
+	font-size: 20px;
+	color: var(--rt-green);
+}
 
-  /* ---- 含 / 须知 ---- */
-  .pala-rt-two { display: grid; grid-template-columns: 1fr 1fr; gap: 56px; }
-  .pala-rt-two h3 { font-family: var(--tpr-serif); font-weight: 400; font-size: 28px; color: var(--rt-green); margin: 0 0 18px; }
-  .pala-rt-list { list-style: none; margin: 0; padding: 0; }
-  .pala-rt-list li { position: relative; padding: 11px 0 11px 26px; border-bottom: 1px solid var(--rt-line); font-size: 15.5px; line-height: 1.7; }
-  .pala-rt-list li::before {
-    content: ""; position: absolute; left: 2px; top: 20px; width: 9px; height: 5px;
-    border-left: 1.5px solid var(--rt-gold); border-bottom: 1.5px solid var(--rt-gold); transform: rotate(-45deg);
-  }
+/* ---- 含 / 须知 ---- */
+.pala-rt-two {
+	display: grid;
+	grid-template-columns: 1fr 1fr;
+	gap: 56px;
+}
+.pala-rt-two h3 {
+	font-family: var(--tpr-serif);
+	font-weight: 400;
+	font-size: 28px;
+	color: var(--rt-green);
+	margin: 0 0 18px;
+}
+.pala-rt-list {
+	list-style: none;
+	margin: 0;
+	padding: 0;
+}
+.pala-rt-list li {
+	position: relative;
+	padding: 11px 0 11px 26px;
+	border-bottom: 1px solid var(--rt-line);
+	font-size: 15.5px;
+	line-height: 1.7;
+}
+.pala-rt-list li::before {
+	content: "";
+	position: absolute;
+	left: 2px;
+	top: 20px;
+	width: 9px;
+	height: 5px;
+	border-left: 1.5px solid var(--rt-gold);
+	border-bottom: 1.5px solid var(--rt-gold);
+	transform: rotate(-45deg);
+}
 
-  /* ---- 结尾 ---- */
-  .pala-rt-cta { background: var(--rt-green); color: var(--rt-cream); text-align: center; padding: 76px 0 80px; }
-  .pala-rt-cta h2 { font-family: var(--tpr-serif); font-weight: 400; font-size: clamp(28px, 4vw, 42px); margin: 0 0 14px; }
-  .pala-rt-cta p { max-width: 560px; margin: 0 auto; line-height: 1.9; font-size: 15.5px; opacity: .85; }
-  .pala-rt-cta__act { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; margin-top: 32px; }
-  .pala-rt-btn {
-    display: inline-block; padding: 13px 34px; border-radius: 999px;
-    font-family: var(--tpr-serif); font-size: 16px; letter-spacing: 1.5px; text-decoration: none;
-    border: 1px solid var(--rt-cream); transition: background .25s, color .25s;
-  }
-  .pala-rt-btn--solid { background: var(--rt-cream); color: var(--rt-green); }
-  .pala-rt-btn--solid:hover { background: transparent; color: var(--rt-cream); }
-  .pala-rt-btn--ghost { background: transparent; color: var(--rt-cream); }
-  .pala-rt-btn--ghost:hover { background: var(--rt-cream); color: var(--rt-green); }
-  .pala-rt-cta__sub { margin-top: 22px; font-size: 14px; opacity: .7; }
-  .pala-rt-cta__sub a { color: inherit; }
+/* ---- 结尾 ---- */
+.pala-rt-cta {
+	background: var(--rt-green);
+	color: var(--rt-cream);
+	text-align: center;
+	padding: 76px 0 80px;
+}
+.pala-rt-cta h2 {
+	font-family: var(--tpr-serif);
+	font-weight: 400;
+	font-size: clamp(28px, 4vw, 42px);
+	margin: 0 0 14px;
+}
+.pala-rt-cta p {
+	max-width: 560px;
+	margin: 0 auto;
+	line-height: 1.9;
+	font-size: 15.5px;
+	opacity: 0.85;
+}
+.pala-rt-cta__act {
+	display: flex;
+	gap: 14px;
+	justify-content: center;
+	flex-wrap: wrap;
+	margin-top: 32px;
+}
+.pala-rt-btn {
+	display: inline-block;
+	padding: 13px 34px;
+	border-radius: 999px;
+	font-family: var(--tpr-serif);
+	font-size: 16px;
+	letter-spacing: 1.5px;
+	text-decoration: none;
+	border: 1px solid var(--rt-cream);
+	transition:
+		background 0.25s,
+		color 0.25s;
+}
+.pala-rt-btn--solid {
+	background: var(--rt-cream);
+	color: var(--rt-green);
+}
+.pala-rt-btn--solid:hover {
+	background: transparent;
+	color: var(--rt-cream);
+}
+.pala-rt-btn--ghost {
+	background: transparent;
+	color: var(--rt-cream);
+}
+.pala-rt-btn--ghost:hover {
+	background: var(--rt-cream);
+	color: var(--rt-green);
+}
+.pala-rt-cta__sub {
+	margin-top: 22px;
+	font-size: 14px;
+	opacity: 0.7;
+}
+.pala-rt-cta__sub a {
+	color: inherit;
+}
 
-  .pala-rt__wrap {
-    max-width: 900px; 
-  }
+.pala-rt__wrap {
+	max-width: 900px;
+}
 
-  /* ---- 平板 / 手机 ---- */
-  @media (max-width: 900px) {
-    .pala-rt__wrap {  width: calc(100% - 48px);  }
-    .pala-rt-hero { padding: 56px 0 40px; }
-    .pala-rt-row { grid-template-columns: 1fr auto; padding: 20px 0; }
-    .pala-rt-row__rooms { grid-column: 1; grid-row: 2; }
-    .pala-rt-price { grid-column: 2; grid-row: 1 / span 2; align-self: center; font-size: 22px; }
-    .pala-rt-row__go { grid-column: 1 / -1; text-align: left; }
-    .pala-rt-row--feature { padding-left: 18px; padding-right: 18px; }
-    .pala-rt-banjar, .pala-rt-two { grid-template-columns: 1fr; gap: 32px; }
+/* ---- 平板 / 手机 ---- */
+@media (max-width: 900px) {
+	.pala-rt__wrap {
+		width: calc(100% - 48px);
+	}
+	.pala-rt-hero {
+		padding: 56px 0 40px;
+	}
+	.pala-rt-row {
+		grid-template-columns: 1fr auto;
+		padding: 20px 0;
+	}
+	.pala-rt-row__rooms {
+		grid-column: 1;
+		grid-row: 2;
+	}
+	.pala-rt-price {
+		grid-column: 2;
+		grid-row: 1 / span 2;
+		align-self: center;
+		font-size: 22px;
+	}
+	.pala-rt-row__go {
+		grid-column: 1 / -1;
+		text-align: left;
+	}
+	.pala-rt-row--feature {
+		padding-left: 18px;
+		padding-right: 18px;
+	}
+	.pala-rt-banjar,
+	.pala-rt-two {
+		grid-template-columns: 1fr;
+		gap: 32px;
+	}
 
-    /* 场地费表在手机上改为卡片 */
-    .pala-rt-table thead { position: absolute; left: -9999px; }
-    .pala-rt-table, .pala-rt-table tbody, .pala-rt-table tr, .pala-rt-table td { display: block; width: 100%; }
-    .pala-rt-table tr { padding: 22px 0; border-bottom: 1px solid var(--rt-line); }
-    .pala-rt-table td { border: 0; padding: 6px 0; text-align: left !important; }
-    .pala-rt-table td[data-label]:not(.pala-rt-na)::before {
-      content: attr(data-label); display: block; font-size: 12px; letter-spacing: 1px; color: var(--rt-gold); margin-bottom: 2px;
-    }
-    .pala-rt-table td.pala-rt-na { display: none; }
-    .pala-rt-table td.pala-rt-go { padding-top: 12px; }
-  }
+	/* 场地费表在手机上改为卡片 */
+	.pala-rt-table thead {
+		position: absolute;
+		left: -9999px;
+	}
+	.pala-rt-table,
+	.pala-rt-table tbody,
+	.pala-rt-table tr,
+	.pala-rt-table td {
+		display: block;
+		width: 100%;
+	}
+	.pala-rt-table tr {
+		padding: 22px 0;
+		border-bottom: 1px solid var(--rt-line);
+	}
+	.pala-rt-table td {
+		border: 0;
+		padding: 6px 0;
+		text-align: left !important;
+	}
+	.pala-rt-table td[data-label]:not(.pala-rt-na)::before {
+		content: attr(data-label);
+		display: block;
+		font-size: 12px;
+		letter-spacing: 1px;
+		color: var(--rt-gold);
+		margin-bottom: 2px;
+	}
+	.pala-rt-table td.pala-rt-na {
+		display: none;
+	}
+	.pala-rt-table td.pala-rt-go {
+		padding-top: 12px;
+	}
+}
 /* RATES END */
 
-
-.eyebrow{
+.eyebrow {
 	font-family: var(--tpr-sans);
 	font-size: 13px;
 	line-height: 1.4;
@@ -14342,8 +14664,8 @@ a.pala-cm__item:focus-visible {
 	letter-spacing: 0;
 }
 
-.spec, 
-.pala-vp-card__features li, 
+.spec,
+.pala-vp-card__features li,
 .pala-vp-fac__list li,
 .pala-cf__group label {
 	font-family: var(--tpr-sans);
@@ -14396,5 +14718,3 @@ button.pala-vn-bar__btn {
 	letter-spacing: 0.18em;
 	cursor: pointer;
 }
-
-
