@@ -323,7 +323,7 @@ $tpr_active = 'experiences';   // sesuaikan per halaman
         <span class="pala-fest__left">
           <span class="pala-fest__date">每年三月 · 巴厘历新年</span>
           <span class="pala-fest__name">
-            宁静日与 Ogoh-Ogoh 巡游
+            宁静日与 Ogoh&minus;Ogoh 巡游
             <span class="pala-fest__name-latin">Nyepi</span>
           </span>
           <span class="pala-fest__tagline">
